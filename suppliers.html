@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-title-fa="تأمین‌کنندگان | پلیکم" data-title-en="Suppliers | Polychem">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>تأمین‌کنندگان | پلیکم</title>
+<meta name="description" content="Register as a supplier to Polychem.">
+<meta name="theme-color" content="#16181B">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="preload" href="assets/fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/yekan-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/yekan-900.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+(function(){var H=document.documentElement,L='en';try{var s=localStorage.getItem('pc-lang2');if(s==='en'||s==='fa')L=s}catch(e){}
+try{var q=new URLSearchParams(location.search).get('lang');if(q==='en'||q==='fa')L=q}catch(e){}
+H.lang=L;H.dir=L==='fa'?'rtl':'ltr';var t=H.getAttribute('data-title-'+L);if(t)document.title=t;
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)H.classList.add('motion');})();
+</script>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="suppliers">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arr" viewBox="0 0 12 12"><path d="M1 6h10M7 2l4 4-4 4"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 14 14"><path d="M7 13s4.5-4.1 4.5-7.4A4.5 4.5 0 0 0 2.5 5.6C2.5 8.9 7 13 7 13z"/><circle cx="7" cy="5.6" r="1.6"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 14 14"><rect x="4.5" y="4.5" width="8" height="8" rx="1.2"/><path d="M9.5 4.5V2.7c0-.7-.5-1.2-1.2-1.2H2.7c-.7 0-1.2.5-1.2 1.2v5.6c0 .7.5 1.2 1.2 1.2h1.8"/></symbol>
+  <symbol id="i-check" viewBox="0 0 14 14"><path d="M2.5 7.5l3 3 6-7"/></symbol>
+  <symbol id="i-dl" viewBox="0 0 14 14"><path d="M7 1.5v8M3.5 6l3.5 3.5L10.5 6M2 12.5h10"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 14 14"><circle cx="7" cy="7" r="5.5"/><path d="M7 4v3l2 1.5"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 14 14"><path d="M4.6 1.5H3A1.5 1.5 0 0 0 1.5 3c0 5.2 4.3 9.5 9.5 9.5A1.5 1.5 0 0 0 12.5 11V9.4L9.8 8.3 8.6 9.5A7 7 0 0 1 4.5 5.4l1.2-1.2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 14 14"><rect x="1.5" y="3" width="11" height="8" rx="1"/><path d="M2 3.5l5 4 5-4"/></symbol>
+  <symbol id="i-up" viewBox="0 0 14 14"><path d="M7 12V3M3 6.5L7 2.5l4 4"/></symbol>
+</svg>
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="index.html" aria-label="Polychem">
+      <img class="lw" src="assets/img/logo-white-s.png" alt="Polychem" width="520" height="112">
+      <img class="lk" src="assets/img/logo-ink-s.png" alt="" aria-hidden="true" width="520" height="112">
+    </a>
+    <nav class="nav-links" aria-label="Main"><a href="products.html"><span class="fa">محصولات</span><span class="en">Products</span></a><a href="about.html"><span class="fa">درباره ما</span><span class="en">About</span></a><a href="news.html"><span class="fa">اخبار</span><span class="en">News</span></a><a href="articles.html"><span class="fa">مقالات</span><span class="en">Insights</span></a><a href="careers.html"><span class="fa">همکاری با ما</span><span class="en">Careers</span></a></nav>
+    <div class="nav-end">
+      <button class="lang" id="langBtn" type="button" data-attrs="aria-label" data-aria-label-fa="Switch to English" data-aria-label-en="تغییر به فارسی"><span class="fa">EN</span><span class="en">فا</span></button>
+      <a class="pill pill-w nav-cta" href="contact.html"><span class="fa">تماس با ما</span><span class="en">Contact us</span><svg class="ic ar"><use href="#i-arr"/></svg></a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="mb-l"><span class="fa">منو</span><span class="en">Menu</span></span><span class="mb-c" hidden><span class="fa">بستن</span><span class="en">Close</span></span>
+        <span class="burger" aria-hidden="true"><i></i><i></i><i></i></span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="scrim" id="scrim"></div>
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="wrap menu-in">
+    <a class="mi" href="index.html"><span class="fa">صفحه اصلی</span><span class="en">Home</span><svg class="ic ar"><use href="#i-arr"/></svg></a>
+    <a class="mi" href="products.html"><span class="fa">محصولات</span><span class="en">Products</span><svg class="ic ar"><use href="#i-arr"/></svg></a><a class="mi" href="about.html"><span class="fa">درباره ما</span><span class="en">About</span><svg class="ic ar"><use href="#i-arr"/></svg></a><a class="mi" href="news.html"><span class="fa">اخبار</span><span class="en">News</span><svg class="ic ar"><use href="#i-arr"/></svg></a><a class="mi" href="articles.html"><span class="fa">مقالات</span><span class="en">Insights</span><svg class="ic ar"><use href="#i-arr"/></svg></a><a class="mi" href="careers.html"><span class="fa">همکاری با ما</span><span class="en">Careers</span><svg class="ic ar"><use href="#i-arr"/></svg></a>
+    <a class="mi" href="suppliers.html"><span class="fa">تأمین‌کنندگان</span><span class="en">Suppliers</span><svg class="ic ar"><use href="#i-arr"/></svg></a>
+    <a class="pill pill-k" href="contact.html"><span class="fa">درخواست نمونه یا قیمت</span><span class="en">Request a sample or price</span><svg class="ic ar"><use href="#i-arr"/></svg></a>
+    <div class="menu-meta"><span class="ltr">021 2289 8979</span><button class="lang" type="button" data-lang-toggle><span class="fa">English</span><span class="en">فارسی</span></button></div>
+  </div>
+</div>
+<main id="top">
+<section class="phero" data-nav="light">
+  <div class="wrap">
+    <nav class="crumbs rv" aria-label="Breadcrumb"><a href="index.html"><span class="fa">خانه</span><span class="en">Home</span></a><i></i><span aria-current="page"><span class="fa">تأمین‌کنندگان</span><span class="en">Suppliers</span></span></nav>
+    <p class="eyebrow rv"><span class="fa">تأمین‌کنندگان</span><span class="en">Suppliers</span></p>
+    <h1 class="d h1 rv"><span class="fa"><span>کیفیت ما</span><span class="mute">از مواد اولیه شروع می‌شود.</span></span><span class="en"><span>Our quality starts</span><span class="mute">with what you supply.</span></span></h1>
+    <div class="phero-foot"><p class="lead rv" style="--d:.15s"><span class="fa">اگر مواد اولیه، بسته‌بندی یا خدمات صنعتی عرضه می‌کنید، در سه مرحله کوتاه ثبت‌نام کنید. واحد بازرگانی اطلاعات شما را بررسی می‌کند و تماس می‌گیرد.</span><span class="en">If you supply raw materials, packaging or industrial services, register in three short steps. Our procurement team reviews every registration and gets in touch.</span></p><a class="pill pill-k rv" style="--d:.2s" href="#contact"><span class="fa">شروع ثبت‌نام</span><span class="en">Start registration</span><svg class="ic ar"><use href="#i-arr"/></svg></a></div>
+  </div>
+</section>
+<section class="sec-sm" style="padding-top:0" data-nav="light">
+  <div class="wrap">
+    <p class="eyebrow rv"><span class="fa">چه چیزهایی می‌خریم</span><span class="en">What we buy</span></p>
+    <div class="buy"><div class="buy-c rv" style="--d:0.00s"><span class="k"><span class="fa">۰۱</span><span class="en">01</span></span><h3><span class="fa">مواد اولیه</span><span class="en">Raw materials</span></h3><p><span class="fa">کربنات کلسیم، رزین‌های PE و PP، رنگدانه و افزودنی‌ها؛ با کیفیت ثابت و برگه آنالیز.</span><span class="en">Calcium carbonate, PE and PP resins, pigments and additives, with steady quality and a certificate of analysis.</span></p></div><div class="buy-c rv" style="--d:0.08s"><span class="k"><span class="fa">۰۲</span><span class="en">02</span></span><h3><span class="fa">بسته‌بندی و حمل</span><span class="en">Packaging & transport</span></h3><p><span class="fa">کیسه‌های ۲۵ کیلوگرمی و جامبو، پالت و حمل داخلی و صادراتی.</span><span class="en">25 kg and jumbo bags, pallets, and domestic and export freight.</span></p></div><div class="buy-c rv" style="--d:0.16s"><span class="k"><span class="fa">۰۳</span><span class="en">03</span></span><h3><span class="fa">ماشین‌آلات و خدمات</span><span class="en">Machinery & services</span></h3><p><span class="fa">قطعات اکسترودر، نگهداری و تعمیرات، تجهیزات آزمایشگاه.</span><span class="en">Extruder parts, maintenance and repair, lab equipment.</span></p></div></div>
+  </div>
+</section>
+<section class="sec dark contact" id="contact" data-nav="dark" style="padding-top:140px;background:var(--ink);color:var(--white)">
+  <div class="wrap cx">
+    <div class="cx-l">
+      <p class="eyebrow rv"><span class="fa">ثبت‌نام تأمین‌کننده</span><span class="en">Supplier registration</span></p>
+      <h2 class="d h2 rv"><span class="fa"><span>سه مرحله،</span><span class="mute">حدود دو دقیقه.</span></span><span class="en"><span>Three steps,</span><span class="mute">about two minutes.</span></span></h2>
+      <p class="lead rv" style="--d:.1s"><span class="fa">پس از ثبت، واحد بازرگانی ظرف چند روز کاری با شما تماس می‌گیرد.</span><span class="en">After you register, our procurement team will contact you within a few working days.</span></p>
+    </div>
+    <div class="wwrap rv">
+  <div class="cglow" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="wcard">
+    <i class="wedge" aria-hidden="true"></i>
+    <div class="ph"><img class="on" src="assets/img/pg/y2023.webp" alt=""></div>
+    <div class="in">
+      <h3><span class="fa">ثبت‌نام تأمین‌کننده</span><span class="en">Supplier registration</span></h3>
+      <p><span class="fa">قسمت‌های ستاره‌دار لازم است.</span><span class="en">Fields marked with a star are required.</span></p>
+      <div id="wizard">
+  <div class="wz-top"><ol class="wz-dots"><li></li><li></li><li></li></ol><span class="wz-n">1 / 3</span></div>
+  <form data-mail data-to="info@polychemmb.com" data-subj-fa="ثبت‌نام تأمین‌کننده" data-subj-en="Supplier registration" novalidate><div class="wz-step">
+  <h3><span class="fa">شما کدام هستید؟</span><span class="en">Who are you?</span></h3><p><span class="fa">بر اساس انتخاب شما، فرم بعدی را تنظیم می‌کنیم.</span><span class="en">We’ll adjust the next step to your choice.</span></p>
+  <div class="types" role="radiogroup" data-attrs="aria-label" data-aria-label-fa="نوع تأمین‌کننده" data-aria-label-en="Supplier type" aria-label="نوع تأمین‌کننده">
+    <label class="type"><input type="radio" name="stype" value="individual"><b><span class="fa">شخص حقیقی</span><span class="en">Individual</span></b><span><span class="fa">تأمین‌کننده مستقل که با نام و مشخصات شخصی خود همکاری می‌کند.</span><span class="en">An independent supplier working under their own name.</span></span></label>
+    <label class="type"><input type="radio" name="stype" value="company" checked><b><span class="fa">شخص حقوقی</span><span class="en">Company</span></b><span><span class="fa">شرکت ثبت‌شده با شناسه ملی و شماره ثبت.</span><span class="en">A registered company with a national ID and registration number.</span></span></label>
+  </div>
+  <div class="wz-nav"><button class="pill pill-k wz-next" type="button"><span class="fa">مرحله بعد</span><span class="en">Next</span><svg class="ic ar"><use href="#i-arr"/></svg></button></div>
+</div><div class="wz-step" hidden>
+  <h3><span class="fa">مشخصات و راه ارتباطی</span><span class="en">Details and contact</span></h3><p><span class="fa">حداقل یک تلفن ثابت و یک موبایل لازم است.</span><span class="en">We need at least one landline and one mobile number.</span></p>
+  <div data-for-type="company">
+    <div class="f2"><div class="f"><label for="cname"><span class="fa">نام شرکت</span><span class="en">Company name</span><span class="req" aria-hidden="true">*</span></label><input id="cname" name="cname" type="text" required autocomplete="organization"><span class="err" hidden></span></div><div class="f"><label for="nid"><span class="fa">شناسه ملی (۱۱ رقم)</span><span class="en">National ID (11 digits)</span><span class="req" aria-hidden="true">*</span></label><input id="nid" name="nid" type="text" required class="ltr" inputmode="numeric" pattern="\d{11}" maxlength="11"><span class="err" hidden></span></div></div>
+    <div class="f2"><div class="f"><label for="regno"><span class="fa">شماره ثبت</span><span class="en">Registration no.</span></label><input id="regno" name="regno" type="text" class="ltr" inputmode="numeric"><span class="err" hidden></span></div><div class="f"><label for="ctype"><span class="fa">نوع شرکت</span><span class="en">Company type</span></label><select id="ctype" name="ctype"><option value="" data-fa="انتخاب کنید" data-en="Choose one">انتخاب کنید</option><option value="pjs" data-fa="سهامی خاص" data-en="Private joint-stock">سهامی خاص</option><option value="pub" data-fa="سهامی عام" data-en="Public joint-stock">سهامی عام</option><option value="ltd" data-fa="مسئولیت محدود" data-en="Limited liability">مسئولیت محدود</option><option value="gen" data-fa="تضامنی" data-en="General partnership">تضامنی</option><option value="prop" data-fa="نسبی" data-en="Proportional partnership">نسبی</option><option value="coop" data-fa="تعاونی" data-en="Cooperative">تعاونی</option><option value="other" data-fa="سایر" data-en="Other">سایر</option></select><span class="err" hidden></span></div></div>
+    <div class="f2"><div class="f"><label for="founded"><span class="fa">سال تأسیس</span><span class="en">Year founded</span></label><input id="founded" name="founded" type="text" class="ltr" inputmode="numeric" placeholder="1395"><span class="err" hidden></span></div><div class="f"><label for="web"><span class="fa">وب‌سایت</span><span class="en">Website</span></label><input id="web" name="web" type="url" class="ltr" placeholder="https://"><span class="err" hidden></span></div></div>
+  </div>
+  <div data-for-type="individual" hidden>
+    <div class="f2"><div class="f"><label for="pfname"><span class="fa">نام</span><span class="en">First name</span><span class="req" aria-hidden="true">*</span></label><input id="pfname" name="pfname" type="text" required><span class="err" hidden></span></div><div class="f"><label for="plname"><span class="fa">نام خانوادگی</span><span class="en">Last name</span><span class="req" aria-hidden="true">*</span></label><input id="plname" name="plname" type="text" required><span class="err" hidden></span></div></div>
+    <div class="f"><label for="ncode"><span class="fa">کد ملی (۱۰ رقم)</span><span class="en">National code (10 digits)</span><span class="req" aria-hidden="true">*</span></label><input id="ncode" name="ncode" type="text" required class="ltr" inputmode="numeric" pattern="\d{10}" maxlength="10"><span class="err" hidden></span></div>
+  </div>
+  <div class="f2"><div class="f"><label for="land"><span class="fa">تلفن ثابت</span><span class="en">Landline</span><span class="req" aria-hidden="true">*</span></label><input id="land" name="land" type="tel" required class="ltr" inputmode="tel" placeholder="021 0000 0000"><span class="err" hidden></span></div><div class="f"><label for="mobile"><span class="fa">موبایل</span><span class="en">Mobile</span><span class="req" aria-hidden="true">*</span></label><input id="mobile" name="mobile" type="tel" required class="ltr" inputmode="tel" placeholder="0912 000 0000"><span class="err" hidden></span></div></div>
+  <div class="f"><label for="email"><span class="fa">ایمیل</span><span class="en">Email</span></label><input id="email" name="email" type="email" class="ltr" placeholder="name@company.com"><span class="err" hidden></span></div>
+  <div class="f"><label for="address"><span class="fa">نشانی</span><span class="en">Address</span></label><textarea id="address" name="address"></textarea><span class="err" hidden></span></div>
+  <div class="wz-nav"><button class="wz-back" type="button" aria-label="Back"><svg class="ic ar"><use href="#i-arr"/></svg></button><button class="pill pill-k wz-next" type="button"><span class="fa">مرحله بعد</span><span class="en">Next</span><svg class="ic ar"><use href="#i-arr"/></svg></button></div>
+</div><div class="wz-step" hidden>
+  <h3><span class="fa">چه چیزی تأمین می‌کنید؟</span><span class="en">What do you supply?</span></h3><p><span class="fa">هر چند مورد که لازم است انتخاب کنید.</span><span class="en">Pick as many as apply.</span></p>
+  <div class="cats" data-attrs="aria-label" data-aria-label-fa="زمینه تأمین" data-aria-label-en="Supply categories" aria-label="زمینه تأمین"><label class="cat"><input type="checkbox" name="supply" value="caco3"><span><span class="fa">کربنات کلسیم و مواد معدنی</span><span class="en">Calcium carbonate & minerals</span></span></label><label class="cat"><input type="checkbox" name="supply" value="resin"><span><span class="fa">پلیمر و رزین حامل</span><span class="en">Polymers & carrier resins</span></span></label><label class="cat"><input type="checkbox" name="supply" value="pigment"><span><span class="fa">رنگدانه و TiO₂</span><span class="en">Pigments & TiO₂</span></span></label><label class="cat"><input type="checkbox" name="supply" value="additive"><span><span class="fa">افزودنی‌ها</span><span class="en">Additives</span></span></label><label class="cat"><input type="checkbox" name="supply" value="pack"><span><span class="fa">بسته‌بندی و کیسه</span><span class="en">Packaging & bags</span></span></label><label class="cat"><input type="checkbox" name="supply" value="logistics"><span><span class="fa">حمل و لجستیک</span><span class="en">Transport & logistics</span></span></label><label class="cat"><input type="checkbox" name="supply" value="machine"><span><span class="fa">ماشین‌آلات و قطعات</span><span class="en">Machinery & parts</span></span></label><label class="cat"><input type="checkbox" name="supply" value="service"><span><span class="fa">خدمات</span><span class="en">Services</span></span></label></div>
+  <div class="f"><label for="capacity"><span class="fa">ظرفیت ماهانه (تقریبی)</span><span class="en">Monthly capacity (approx.)</span></label><input id="capacity" name="capacity" type="text" data-attrs="placeholder" data-placeholder-fa="مثلاً ۵۰۰ تن" data-placeholder-en="e.g. 500 tonnes" placeholder="مثلاً ۵۰۰ تن"><span class="err" hidden></span></div>
+  <div class="f"><label for="details"><span class="fa">توضیح کوتاه درباره محصول یا خدمت شما</span><span class="en">A short description of your product or service</span><span class="req" aria-hidden="true">*</span></label><textarea id="details" name="details" required></textarea><span class="err" hidden></span></div>
+  <div class="f ck"><input type="checkbox" id="agree" name="agree" required><label for="agree"><span class="fa">اطلاعات وارد شده درست است و پلیکم می‌تواند برای همکاری با من تماس بگیرد.</span><span class="en">The details are correct and Polychem may contact me about working together.</span></label><span class="err" hidden></span></div>
+  <div class="wz-nav"><button class="wz-back" type="button" aria-label="Back"><svg class="ic ar"><use href="#i-arr"/></svg></button><button class="pill pill-k" type="submit"><span class="fa">ثبت درخواست</span><span class="en">Submit</span><svg class="ic ar"><use href="#i-arr"/></svg></button></div>
+  <p class="privacy"><span class="fa">اطلاعات شما فقط برای پاسخ به همین درخواست استفاده می‌شود.</span><span class="en">We only use your details to answer this request.</span></p>
+</div></form>
+</div>
+      <div class="done" hidden>
+  <h4><i><svg class="ic"><use href="#i-check"/></svg></i><span class="done-t"></span></h4>
+  <p class="done-p"></p>
+  <pre></pre>
+  <div class="row">
+    <button class="pill pill-k copyReq" type="button"><svg class="ic"><use href="#i-copy"/></svg><span class="cl"><span class="fa">کپی متن</span><span class="en">Copy text</span></span></button>
+    <a class="pill pill-o mailReq" href="mailto:Sales@polychemmb.com"><span class="fa">باز کردن ایمیل</span><span class="en">Open email app</span></a>
+  </div>
+  <button class="clink again" type="button"><span class="fa">یک پیام دیگر</span><span class="en">Send another</span><i class="circ"><svg class="ic ar"><use href="#i-arr"/></svg></i></button>
+</div>
+      <div class="direct"><span><span class="fa">یا مستقیم ایمیل بزنید:</span><span class="en">Or email us directly:</span></span><span class="mail ltr">info@polychemmb.com</span><button class="copy" type="button" data-copy="info@polychemmb.com"><svg class="ic"><use href="#i-copy"/></svg><span class="cl"><span class="fa">کپی</span><span class="en">Copy</span></span></button></div>
+    </div>
+  </div>
+</div>
+  </div>
+</section>
+</main>
+<footer class="foot dark" data-nav="dark">
+  <img class="foot-art" src="assets/img/footer-drawing.webp" alt="" loading="lazy" width="1800" height="990">
+  <div class="wrap foot-in">
+    <div class="foot-top foot-5">
+      <div class="foot-brand">
+        <img src="assets/img/logo-white-s.png" alt="Polychem" width="520" height="112" loading="lazy">
+        <p><span class="fa">پلیمر شیمی ارس (پلیکم)؛ از سال ۱۳۹۴ در منطقه آزاد ارس مستربچ فیلر، رنگ و افزودنی و کامپاند پلیمری می‌سازیم.</span><span class="en">Polymer Shimi Aras Co. (Polychem) makes filler, color and additive masterbatch and polymer compounds in the Aras Free Zone, since 2015.</span></p>
+      </div>
+      <div>
+        <h4><span class="fa">محصولات</span><span class="en">Products</span></h4>
+        <a class="fl" href="products.html?f=filler"><span class="fa">فیلر</span><span class="en">Filler</span></a><a class="fl" href="products.html?f=color"><span class="fa">رنگ</span><span class="en">Color</span></a><a class="fl" href="products.html?f=additive"><span class="fa">افزودنی</span><span class="en">Additive</span></a><a class="fl" href="products.html?f=compound"><span class="fa">کامپاند</span><span class="en">Compound</span></a><a class="fl" href="polybuy.html"><span class="fa">پورتال مشتریان</span><span class="en">Customer portal</span></a>
+      </div>
+      <div>
+        <h4><span class="fa">شرکت</span><span class="en">Company</span></h4>
+        <a class="fl" href="about.html"><span class="fa">درباره ما</span><span class="en">About us</span></a><a class="fl" href="news.html"><span class="fa">اخبار</span><span class="en">News</span></a><a class="fl" href="articles.html"><span class="fa">مقالات</span><span class="en">Insights</span></a><a class="fl" href="careers.html"><span class="fa">همکاری با ما</span><span class="en">Careers</span></a><a class="fl" href="suppliers.html"><span class="fa">تأمین‌کنندگان</span><span class="en">Suppliers</span></a><a class="fl" href="contact.html"><span class="fa">تماس با ما</span><span class="en">Contact</span></a>
+      </div>
+      <div>
+        <h4><span class="fa">تماس</span><span class="en">Contact</span></h4>
+        <a class="fl ltr" href="tel:+982122898979">021 2289 8979</a>
+        <a class="fl ltr" href="tel:+989144605066">0914 460 5066</a>
+        <span class="fl ltr" style="user-select:all">Sales@polychemmb.com</span>
+        <span class="fl ltr" style="user-select:all">info@polychemmb.com</span>
+        <p class="addr"><span class="fa">شنبه تا چهارشنبه، ۸ صبح تا ۵ عصر<br>پنجشنبه و جمعه، ۸ صبح تا ۴ عصر</span><span class="en">Sat–Wed 08:00–17:00<br>Thu–Fri 08:00–16:00</span></p>
+      </div>
+      <div>
+        <h4><span class="fa">نشانی</span><span class="en">Addresses</span></h4>
+        <p class="addr" style="margin-top:0"><span class="fa"><b>دفتر تهران</b><br>خیابان شریعتی، بالاتر از میرداماد، کوچه منظرنژاد، ساختمان یاس، پلاک ۴۵</span><span class="en"><b>Tehran office</b><br>Yas Building No. 45, Manzar Nejad St, Shariati St (above Mirdamad)</span></p>
+        <p class="addr"><span class="fa"><b>کارخانه</b><br>منطقه آزاد ارس، جلفا، شهرک صنعتی فاز ۲، خیابان C1 جنوبی، قطعه ۴۳۷ و ۴۳۸</span><span class="en"><b>Factory</b><br>Aras Free Zone, Jolfa, Industrial Town Phase 2, C1 South St, plots 437 &amp; 438</span></p>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span><span class="fa">© ۱۴۰۵ پلیمر شیمی ارس. همه حقوق محفوظ است.</span><span class="en">© 2026 Polymer Shimi Aras Co. All rights reserved.</span></span>
+      <div class="social">
+        <a href="https://www.instagram.com/polychemmb/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.linkedin.com/company/polychem-turkey" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://wa.me/989144605066" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+<script src="assets/login-chooser.js" defer></script>
+</body>
+</html>

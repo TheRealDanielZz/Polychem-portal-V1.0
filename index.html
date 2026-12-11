@@ -1,0 +1,1473 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<meta charset="utf-8">
+<title>Polychem Website Preview</title>
+<meta name="description" content="Polychem (Polymer Shimi Aras Co.) makes filler, color and additive masterbatch and ready-to-run compounds in the Aras Free Zone, Iran.">
+<meta name="theme-color" content="#16181B">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="preload" href="assets/fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/yekan-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/yekan-900.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+(function(){var H=document.documentElement,L='en';try{var s=localStorage.getItem('pc-lang2');if(s==='en'||s==='fa')L=s}catch(e){}
+if(location.hash==='#en')L='en';else if(location.hash==='#fa')L='fa';H.lang=L;H.dir=L==='fa'?'rtl':'ltr';
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)H.classList.add('motion');})();
+</script>
+<style>
+@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:600;font-display:swap;src:url(assets/fonts/barlow-condensed-600.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:700;font-display:swap;src:url(assets/fonts/barlow-condensed-700.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Instrument Sans';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/instrument-sans-var.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Instrument Sans';font-style:normal;font-weight:500;font-display:swap;src:url(assets/fonts/instrument-sans-var.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Instrument Sans';font-style:normal;font-weight:600;font-display:swap;src:url(assets/fonts/instrument-sans-var.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Yekan';src:url(assets/fonts/yekan-400.woff2) format('woff2');font-weight:400;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:'Yekan';src:url(assets/fonts/yekan-500.woff2) format('woff2');font-weight:500;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:'Yekan';src:url(assets/fonts/yekan-700.woff2) format('woff2');font-weight:600 700;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:'Yekan';src:url(assets/fonts/yekan-900.woff2) format('woff2');font-weight:800 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200F,U+FB50-FDFF,U+FE70-FEFF}
+:root{
+  --paper:#F1EFE9; --paper-d:#E6E2D8; --white:#FFFFFF;
+  --ink:#16181B; --ink-2:#26292E;
+  --soft:#585959; --mute:#848482; --line:rgba(22,24,27,.14); 
+  --w-soft:#BEBEBF; --w-mute:#8B8C8D; --w-line:rgba(255,255,255,.18);
+  --yellow:#FFCD05; --stone:#E2DDD1; --stone-2:#CDC5B4;
+  --f-disp:'Barlow Condensed','Arial Narrow','Roboto Condensed',sans-serif;
+  --f-body:'Instrument Sans','Helvetica Neue',Arial,sans-serif;
+  --f-fa:'Yekan','Instrument Sans',Tahoma,'Segoe UI',sans-serif;
+  --gut:32px; --navh:77px; --dir:1;
+  --ease:cubic-bezier(.16,1,.3,1); --ease-io:cubic-bezier(.65,0,.25,1);
+  color-scheme:light;
+}
+:root[dir=rtl]{--dir:-1}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.55;font-weight:500;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:clip}
+html[lang=fa] body{font-family:var(--f-fa);font-weight:400;line-height:1.85}
+html[lang=fa] .en,html[lang=en] .fa{display:none!important}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;text-align:inherit}
+p{margin:0}
+:focus-visible{outline:2px solid var(--yellow);outline-offset:3px}
+.wrap{width:100%;max-width:1800px;margin-inline:auto;padding-left:max(var(--gut),env(safe-area-inset-left,0px));padding-right:max(var(--gut),env(safe-area-inset-right,0px))}
+.sec{padding-block:200px 100px}
+.d{font-family:var(--f-disp);font-weight:700;text-transform:uppercase;letter-spacing:-.005em;line-height:.94;margin:0;text-wrap:balance}
+html[lang=fa] .d{font-family:var(--f-fa);font-weight:900;text-transform:none;letter-spacing:0;line-height:1.32}
+.h1{font-size:clamp(56px,calc(29px + 6.86vw),128px);line-height:.9;letter-spacing:-.01em}
+html[lang=fa] .h1{font-size:clamp(40px,calc(20px + 5.2vw),96px);line-height:1.22}
+.h2{font-size:clamp(36px,calc(22.6px + 3.43vw),72px)}
+html[lang=fa] .h2{font-size:clamp(27px,calc(16.6px + 2.67vw),54px)}
+.h2 > span > span{display:block}
+.h2.run > span > span{display:inline}
+.mute{color:var(--mute)}
+.dark .mute{color:var(--w-mute)}
+.num{font-family:var(--f-disp);font-weight:700;letter-spacing:-.01em;font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:isolate;display:inline-block}
+.code{font-family:var(--f-disp);font-weight:700;text-transform:uppercase;letter-spacing:.01em;direction:ltr;unicode-bidi:isolate}
+.lead{font-size:16px;color:var(--soft);max-width:400px}
+.dark .lead{color:var(--w-soft)}
+.eyebrow{font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+html[lang=fa] .eyebrow{letter-spacing:0;text-transform:none;font-size:14px}
+html.motion .rv{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease) var(--d,0s),transform 1.15s var(--ease) var(--d,0s)}
+html.motion .rv.in{opacity:1;transform:none}
+html.motion .d.h2.lr{opacity:1;transform:none;transition:none}
+.lr .lm{overflow:hidden;padding-block:.06em;margin-block:-.06em}
+.lr .li{display:block}
+html.motion .lr .li{transform:translate3d(0,108%,0);transition:transform 1.25s var(--ease) calc(var(--d,0s) + var(--k,0)*.11s)}
+html.motion .lr.in .li{transform:none}
+html.motion .cards.rv{opacity:1;transform:none}
+html.motion .cards.rv .card .ph{clip-path:inset(100% 0 0 0)}
+html.motion .cards.rv .card .ph img{scale:1.2}
+html.motion .cards.rv .card .meta,html.motion .cards.rv .card h3{opacity:0;transform:translateY(14px)}
+html.motion .cards.rv.in .card .ph{clip-path:inset(0 0 0 0);transition:clip-path 1.2s var(--ease) var(--cd,0s)}
+html.motion .cards.rv.in .card .ph img{scale:1;transition:transform 1.3s var(--ease),scale 1.6s var(--ease) var(--cd,0s)}
+html.motion .cards.rv.in .card .meta,html.motion .cards.rv.in .card h3{opacity:1;transform:none;transition:opacity .9s var(--ease) calc(var(--cd,0s) + .35s),transform 1s var(--ease) calc(var(--cd,0s) + .35s)}
+.cards .card:nth-child(2){--cd:.1s}.cards .card:nth-child(3){--cd:.2s}.cards .card:nth-child(4){--cd:.3s}
+.ic{width:12px;height:12px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.ar{transition:transform .45s var(--ease)}
+html[dir=rtl] .ar{transform:scaleX(-1)}
+.clink{display:inline-flex;align-items:center;gap:12px;font-size:14px;font-weight:600}
+.circ{width:32px;height:32px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:background-color .45s var(--ease),border-color .45s,color .45s}
+.dark .circ{border-color:var(--w-line)}
+.clink:hover .circ{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.dark .clink:hover .circ{background:var(--yellow);border-color:var(--yellow);color:var(--ink)}
+.clink:hover .ar{transform:translateX(3px)}
+html[dir=rtl] .clink:hover .ar{transform:scaleX(-1) translateX(3px)}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:45px;padding-inline:22px;border-radius:999px;font-size:14px;font-weight:600;white-space:nowrap;transition:background-color .4s var(--ease),color .4s,border-color .4s}
+.pill-w{background:var(--white);color:var(--ink)}
+.pill-w:hover{background:var(--yellow)}
+.pill-k{background:var(--ink);color:var(--white)}
+.pill-k:hover{background:var(--ink-2)}
+.pill-o{border:1px solid currentColor}
+.pill-o:hover{background:var(--ink);color:var(--white);border-color:var(--ink)}
+.dark .pill-o:hover{background:var(--white);color:var(--ink);border-color:var(--white)}
+.pill:hover .ar{transform:translateX(4px)}
+html[dir=rtl] .pill:hover .ar{transform:scaleX(-1) translateX(4px)}
+.nav{position:fixed;inset:0 0 auto;z-index:50;padding-top:env(safe-area-inset-top,0px);color:var(--white);transition:transform .7s var(--ease),background-color .45s,color .45s,box-shadow .45s}
+.nav-in{height:var(--navh);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px}
+.nav.hide{transform:translateY(-101%)}
+.nav.light{background:rgba(241,239,233,.88);color:var(--ink);-webkit-backdrop-filter:blur(16px) saturate(1.2);backdrop-filter:blur(16px) saturate(1.2);box-shadow:0 1px 0 var(--line)}
+.nav.solid{background:rgba(22,24,27,.82);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+.logo{position:relative;display:block;height:24px;width:112px;justify-self:start}
+.logo img{position:absolute;inset:0;height:100%;width:auto;transition:opacity .45s}
+.logo .lk{opacity:0}
+.nav.light .logo .lw{opacity:0}
+.nav.light .logo .lk{opacity:1}
+.nav-links{display:flex;gap:32px}
+.nav-links a{position:relative;font-size:14px;font-weight:500;padding-block:8px}
+.nav-links a::after{content:"";position:absolute;inset-inline:0;bottom:0;height:2px;background:var(--yellow);transform:scaleX(0);transform-origin:right;transition:transform .5s var(--ease)}
+html[dir=ltr] .nav-links a::after{transform-origin:left}
+.nav-links a:hover::after,.nav-links a.cur::after{transform:scaleX(1)}
+.nav-end{display:flex;align-items:center;gap:10px;justify-self:end}
+.lang{height:45px;min-width:45px;padding-inline:14px;border-radius:999px;border:1px solid rgba(255,255,255,.35);font-size:13px;font-weight:600;letter-spacing:.04em;transition:border-color .45s,background-color .4s}
+.lang:hover{background:rgba(255,255,255,.12)}
+.lang .en{font-family:var(--f-fa);font-size:14px;letter-spacing:0}
+.nav.light .lang{border-color:var(--line)}
+.nav.light .lang:hover{background:rgba(22,24,27,.06)}
+.nav.light .nav-cta{background:var(--ink);color:var(--white)}
+.nav.light .nav-cta:hover{background:var(--ink-2)}
+.menu-btn{display:none;align-items:center;gap:12px;height:45px;padding-inline:18px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.35);font-size:15px;font-weight:600;transition:border-color .45s}
+.nav.light .menu-btn{border-color:var(--line)}
+.burger{position:relative;width:14px;height:10px}
+.burger i{position:absolute;inset-inline:0;height:1.5px;background:currentColor;border-radius:2px;transition:transform .45s var(--ease),opacity .3s,top .45s var(--ease)}
+.burger i:nth-child(1){top:0}.burger i:nth-child(2){top:4.25px}.burger i:nth-child(3){top:8.5px}
+.menu-open .burger i:nth-child(1){top:4.25px;transform:rotate(45deg)}
+.menu-open .burger i:nth-child(2){opacity:0}
+.menu-open .burger i:nth-child(3){top:4.25px;transform:rotate(-45deg)}
+.menu{position:fixed;inset:0 0 auto;z-index:49;background:var(--paper);color:var(--ink);padding-top:calc(env(safe-area-inset-top,0px) + var(--navh));max-height:100svh;overflow:auto;transform:translateY(-101%);visibility:hidden;transition:transform .75s var(--ease),visibility 0s linear .75s}
+.menu.open{transform:none;visibility:visible;transition:transform .75s var(--ease),visibility 0s}
+.menu-in{padding-block:8px 24px;display:flex;flex-direction:column}
+.mi{display:flex;align-items:center;justify-content:space-between;padding-block:14px;border-bottom:1px solid var(--line);font-size:20px;font-weight:500}
+.mi .ic{width:14px;height:14px}
+.menu .pill{height:52px;margin-top:24px;width:100%;font-size:15px}
+.menu-meta{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:18px;font-size:14px;color:var(--soft)}
+.menu-meta .lang{border-color:var(--line);color:var(--ink)}
+.scrim{position:fixed;inset:0;z-index:48;background:rgba(22,24,27,.4);opacity:0;pointer-events:none;transition:opacity .6s var(--ease)}
+.scrim.on{opacity:1;pointer-events:auto}
+.hero{position:relative;height:100svh;min-height:620px;color:var(--white);background:var(--ink);overflow:hidden}
+.hero-media{position:absolute;inset:-2% 0 0;will-change:transform}
+.slide{position:absolute;inset:0;margin:0;opacity:0;transition:opacity 1.6s var(--ease-io)}
+.slide img{width:100%;height:100%;object-fit:cover;transform:scale(1.1);transition:transform 8s cubic-bezier(.2,.6,.3,1)}
+.slide.on{opacity:1}
+.slide.on img{transform:scale(1.02)}
+.hero::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(14,15,17,.62) 0%,rgba(14,15,17,.22) 20%,rgba(14,15,17,.18) 42%,rgba(14,15,17,.7) 74%,rgba(14,15,17,.9) 100%)}
+.hero-in{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-block:calc(var(--navh) + 16px) 40px}
+.h1 .ln{display:block;overflow:hidden;padding-block:.02em .06em;margin-block:-.02em -.06em}
+html[lang=fa] .h1 .ln{padding-block:.1em .14em;margin-block:-.1em -.14em}
+.h1 .ln>span{display:block}
+.h1 .ln.mute{color:#fff;opacity:.55}
+html.motion .h1 .ln>span{transform:translateY(110%);transition:transform 1.3s var(--ease) var(--d,0s)}
+html.motion.ready .h1 .ln>span{transform:none}
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:48px}
+.tab{position:relative;padding-top:16px;font-size:16px;font-weight:500;color:var(--w-mute);transition:color .5s var(--ease)}
+.tab .bar{position:absolute;inset:0 0 auto;height:2px;background:rgba(255,255,255,.25);overflow:hidden}
+.tab .bar b{position:absolute;inset:0;background:var(--yellow);transform:scaleX(0);transform-origin:right}
+html[dir=ltr] .tab .bar b{transform-origin:left}
+.tab.on,.tab:hover{color:var(--white)}
+.tab.on .bar b{animation:fill var(--dur,6.5s) linear forwards}
+.hero.paused .tab.on .bar b{animation-play-state:paused}
+@keyframes fill{to{transform:scaleX(1)}}
+html.motion .tabs{opacity:0;transition:opacity 1s var(--ease) .9s}
+html.motion.ready .tabs{opacity:1}
+.statement{max-width:1376px}
+html.motion .statement .w{color:#D3CEC3;transition:color .6s var(--ease)}
+html.motion .statement .w.on{color:var(--ink)}
+html.motion .statement .mute .w.on{color:var(--mute)}
+.glance .clink{margin-top:40px}
+.terr{--s:107px;--ind:180px;position:relative;height:calc(var(--s)*4);margin-top:120px;overflow:hidden}
+.bench{position:absolute;inset-inline-end:0;bottom:0;top:calc(var(--i)*var(--s));width:calc(100% - var(--i)*var(--ind));background:var(--bg);color:var(--fg,var(--ink))}
+html.motion .bench{transform:translateX(calc(var(--dir)*101%));transition:transform 1.4s var(--ease)}
+html.motion .bench.in{transform:none}
+.face{height:var(--s);display:flex;align-items:center;justify-content:space-between;gap:24px;padding-inline:24px}
+.face .fig{display:flex;flex-direction:column;gap:4px}
+.face .n{font-size:64px;line-height:.9}
+.face .l{font-size:14px;font-weight:500}
+.face .note{max-width:330px;font-size:16px;line-height:1.45;opacity:.78;text-align:end}
+.cu{display:inline-grid}.cu>*{grid-area:1/1}.cu .g{visibility:hidden}
+.ops{--cw:160px;--gap:16px;display:flex;gap:var(--gap);height:560px;margin-top:80px}
+.op{position:relative;flex:0 0 var(--cw);overflow:hidden;background:var(--ink);color:var(--white);cursor:pointer;transition:flex-basis .9s var(--ease-io)}
+.op.open{flex-basis:calc(100% - 3*var(--cw) - 3*var(--gap));cursor:default}
+.op>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 1.4s var(--ease)}
+.op.open>img{transform:scale(1)}
+.op .sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,24,27,.2) 0%,rgba(22,24,27,.3) 40%,rgba(22,24,27,.9) 100%)}
+.op .veil{position:absolute;inset:0;background:rgba(22,24,27,.55);transition:opacity .8s var(--ease)}
+.op.open .veil{opacity:0}
+.op:not(.open):hover .veil{opacity:.7}
+.op .idx{position:absolute;top:24px;inset-inline-start:24px;font-size:14px;color:var(--w-soft);z-index:2}
+.op .vlab{position:absolute;bottom:28px;inset-inline-start:22px;z-index:2;writing-mode:vertical-rl;transform:rotate(180deg);font:700 36px/1 var(--f-disp);text-transform:uppercase;letter-spacing:.01em;transition:opacity .45s var(--ease)}
+html[lang=fa] .op .vlab{font:900 30px/1.2 var(--f-fa);transform:none}
+.op.open .vlab{opacity:0}
+.op .body{position:absolute;bottom:0;inset-inline-start:0;z-index:2;width:min(800px,100vw);padding:32px;opacity:0;transform:translateY(18px);transition:opacity .4s var(--ease),transform .6s var(--ease)}
+.op.open .body{opacity:1;transform:none;transition:opacity .8s var(--ease) .3s,transform 1s var(--ease) .3s}
+.op h3{font:700 64px/.9 var(--f-disp);text-transform:uppercase;margin:0}
+html[lang=fa] .op h3{font:900 44px/1.3 var(--f-fa)}
+.op .body p{max-width:470px;margin-top:14px;color:#fff;opacity:.86}
+.op-stats{display:flex;gap:40px;margin-top:24px}
+.op-stats div{display:flex;align-items:baseline;gap:10px}
+.op-stats .num{font-size:36px;line-height:1}
+.op-stats span{font-size:12px;color:var(--w-soft);max-width:130px;line-height:1.35}
+.op-foot{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:26px;padding-top:16px;border-top:1px solid rgba(255,255,255,.25);max-width:736px}
+.op-foot .pin{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--w-soft)}
+.op-foot .pin .ic{width:14px;height:14px}
+.op-foot a{display:inline-flex;align-items:center;gap:10px;font-size:15px;font-weight:600;white-space:nowrap}
+.op-foot a:hover .ar{transform:translateX(4px)}
+html[dir=rtl] .op-foot a:hover .ar{transform:scaleX(-1) translateX(4px)}
+.dark{background:var(--ink);color:var(--white)}
+.prod-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:56px}
+.chip{height:35px;padding-inline:16px;border-radius:999px;border:1px solid var(--w-line);font-size:14px;font-weight:500;color:var(--w-soft);display:inline-flex;align-items:center;gap:8px;transition:background-color .4s var(--ease),color .4s,border-color .4s}
+.chip:hover{border-color:rgba(255,255,255,.5);color:var(--white)}
+.chip.on{background:var(--white);border-color:var(--white);color:var(--ink)}
+.chip .c{opacity:.5;font-size:13px}
+.pgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;margin-top:32px;align-items:start}
+.plist{border-top:1px solid var(--w-line)}
+.prow{border-bottom:1px solid var(--w-line)}
+.prow-h{width:100%;display:grid;grid-template-columns:10px minmax(0,1fr) auto 16px;gap:18px;align-items:center;min-height:64px;padding-block:12px}
+.prow-h .dot{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.3);transition:background-color .4s,transform .4s var(--ease)}
+.prow-h .code{font-size:26px;line-height:1;color:#D5D5D6;transition:color .4s,transform .6s var(--ease);justify-self:start}
+.prow-h .app{font-size:14px;color:var(--w-mute);text-align:end}
+.prow-h .new{display:inline-block;margin-inline-start:10px;font:600 11px/1 var(--f-body);letter-spacing:.06em;text-transform:uppercase;color:var(--ink);background:var(--yellow);padding:4px 7px;border-radius:99px;vertical-align:middle}
+.pm{position:relative;width:12px;height:12px}
+.pm::before,.pm::after{content:"";position:absolute;inset:5.25px 0 auto;height:1.5px;background:currentColor;transition:transform .5s var(--ease)}
+.pm::after{transform:rotate(90deg)}
+.prow.open .pm::after{transform:rotate(0)}
+.prow:hover .code,.prow.open .code{color:var(--white)}
+.prow:hover .code{transform:translateX(calc(var(--dir)*6px))}
+.prow.open .dot{background:var(--yellow);transform:scale(1.25)}
+.prow-b{display:grid;grid-template-rows:0fr;transition:grid-template-rows .75s var(--ease)}
+.prow.open .prow-b{grid-template-rows:1fr}
+.prow-b>div{overflow:hidden;min-height:0}
+.prow-c{padding-block:4px 30px;padding-inline-start:28px;display:flex;flex-direction:column;gap:18px}
+.prow-c .m-img{display:none;width:100%;aspect-ratio:16/9;object-fit:cover}
+.prow-c p{color:var(--w-soft);max-width:560px}
+.spec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px;margin:0;max-width:600px}
+.spec div{display:flex;justify-content:space-between;gap:12px;padding-block:9px;border-top:1px solid var(--w-line);font-size:14px}
+.spec dt{color:var(--w-mute)}
+.spec dd{margin:0;text-align:end;font-variant-numeric:tabular-nums}
+.prow-act{display:flex;gap:10px;flex-wrap:wrap}
+.pvis{position:sticky;top:calc(var(--navh) + 24px);aspect-ratio:1/1.05;max-height:calc(100svh - var(--navh) - 48px);width:100%;overflow:hidden;background:#202328}
+.pvis img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .9s var(--ease),transform 1.6s var(--ease)}
+.pvis img.on{opacity:1;transform:none}
+.pvis::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,24,27,0) 50%,rgba(22,24,27,.35));pointer-events:none}
+.pcard{position:absolute;z-index:2;inset-inline-start:24px;bottom:24px;width:min(360px,calc(100% - 48px));background:var(--paper);color:var(--ink);padding:20px 22px 18px;transition:opacity .4s,transform .6s var(--ease)}
+.pcard.swap{opacity:0;transform:translateY(8px)}
+.pcard .fam{font-size:12px;color:var(--mute);letter-spacing:.06em;text-transform:uppercase}
+html[lang=fa] .pcard .fam{letter-spacing:0;font-size:13px}
+.pcard .code{display:block;font-size:34px;line-height:1;margin-top:6px}
+.pcard .app{font-size:14px;color:var(--soft);margin-top:6px}
+.pcard .hl{display:flex;align-items:baseline;gap:12px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+.pcard .hl .num{font-size:48px;line-height:.9}
+.pcard .hl .num sub{font-size:.5em;vertical-align:baseline;position:relative;top:.15em}
+.pcard .hl span:last-child{font-size:13px;color:var(--soft);line-height:1.35}
+.sav-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap}
+.sav-head .h2{max-width:640px}
+.sav-head .lead{max-width:360px}
+.giant{display:block;font-family:var(--f-disp);font-weight:700;font-size:clamp(150px,39vw,560px);line-height:.8;letter-spacing:-.02em;margin-top:72px;padding-top:.04em;direction:ltr;text-align:left;
+  background:linear-gradient(rgba(22,24,27,.28),rgba(22,24,27,.28)),url(assets/img/p-126.webp) center 40%/cover;-webkit-background-clip:text;background-clip:text;color:transparent;font-variant-numeric:tabular-nums}
+html[dir=rtl] .giant{text-align:right}
+.sav-row{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,1fr);gap:32px 48px;align-items:end;margin-top:28px}
+.sav-cap{font-size:20px;line-height:1.4;max-width:420px}
+html[lang=fa] .sav-cap{font-size:19px;line-height:1.7}
+.rng label{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:14px;color:var(--soft);margin-bottom:10px}
+.rng output{font:700 22px/1 var(--f-disp);color:var(--ink);direction:ltr;unicode-bidi:isolate}
+html[lang=fa] .rng output{font-family:var(--f-fa);font-size:18px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:28px;background:transparent;margin:0;cursor:pointer;--p:50%}
+input[type=range]::-webkit-slider-runnable-track{height:2px;background:linear-gradient(90deg,var(--ink) var(--p),var(--line) var(--p))}
+html[dir=rtl] input[type=range]::-webkit-slider-runnable-track{background:linear-gradient(270deg,var(--ink) var(--p),var(--line) var(--p))}
+input[type=range]::-moz-range-track{height:2px;background:var(--line)}
+input[type=range]::-moz-range-progress{height:2px;background:var(--ink)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;border-radius:50%;background:var(--ink);border:4px solid var(--yellow);margin-top:-9px;transition:transform .3s var(--ease)}
+input[type=range]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;background:var(--ink);border:4px solid var(--yellow)}
+input[type=range]:active::-webkit-slider-thumb{transform:scale(1.2)}
+.stats{display:grid;grid-template-columns:minmax(0,1.1fr) repeat(3,minmax(0,1fr));gap:32px;margin-top:110px}
+.stats>p{font-size:20px;line-height:1.4;max-width:360px}
+html[lang=fa] .stats>p{font-size:19px;line-height:1.7}
+.stat{border-top:1px solid var(--line);padding-top:14px}
+.stat .num{font-size:36px;line-height:1}
+.stat .l{font-size:14px;color:var(--soft);margin-top:6px}
+.foot-note{font-size:13px;color:var(--mute);margin-top:28px;max-width:640px}
+.plant{padding-bottom:100px}
+.plant-photo{position:relative;height:clamp(420px,55vw,820px);overflow:hidden}
+.plant-photo img{width:100%;height:100%;object-fit:cover;transform:scale(var(--sc,1.18));transform-origin:50% 60%;will-change:transform}
+.plant-photo::before{content:"";position:absolute;inset:0;z-index:1;background:rgba(190,140,40,.12);mix-blend-mode:multiply}
+.plant-photo::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(241,239,233,0) 35%,rgba(241,239,233,.55) 70%,var(--paper) 100%)}
+.plant-body{position:relative;z-index:2;margin-top:-150px;display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap}
+.plant-body .h2{max-width:760px}
+.plant-body .h2>span>span:first-child{opacity:.72}
+.plant-side{max-width:380px;display:flex;flex-direction:column;gap:22px;align-items:flex-start}
+.plant-side p{color:var(--soft)}
+.logos-h{margin-top:96px}
+.logos{margin-top:20px;--tw:248px;--tg:16px;--mdur:48s}
+.lg-track{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+html.motion .logos.marq{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}
+html.motion .logos.marq .lg-track{display:flex;gap:0;width:max-content;animation:marq-l var(--mdur) linear infinite;will-change:transform}
+html[dir=rtl].motion .logos.marq .lg-track{animation-name:marq-r}
+html.motion .logos.marq .lg{flex:0 0 auto;width:var(--tw);margin-inline-end:var(--tg)}
+.logos.marq:hover .lg-track,.logos.marq.off .lg-track{animation-play-state:paused}
+@keyframes marq-l{to{transform:translateX(-33.3333%)}}
+@keyframes marq-r{to{transform:translateX(33.3333%)}}
+.lg{height:120px;background:var(--white);display:grid;place-items:center;padding:22px}
+.lg img{max-height:64px;max-width:100%;width:auto;object-fit:contain;filter:grayscale(1);opacity:.7;transition:filter .6s var(--ease),opacity .6s}
+.lg:hover img{filter:none;opacity:1}
+.reach{padding-bottom:110px;overflow-x:clip}
+.reach-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap}
+.reach-head .h2{max-width:820px}
+.dark .plant-side p{color:var(--w-soft)}
+.dark .eyebrow{color:var(--w-mute)}
+.reach-grid{display:grid;grid-template-columns:minmax(0,460px) minmax(0,1fr);gap:56px;align-items:center;margin-top:72px}
+.sites{border-top:1px solid var(--w-line)}
+.site{border-bottom:1px solid var(--w-line);opacity:.6;transition:opacity .4s var(--ease)}
+.site:hover,.site.on{opacity:1}
+.site-h{width:100%;display:grid;grid-template-columns:10px minmax(0,1fr) auto;gap:16px;align-items:center;min-height:60px;padding-block:12px}
+.site-dot{width:9px;height:9px;border-radius:50%;border:1.5px solid var(--yellow);transition:background-color .4s,transform .5s var(--ease)}
+.site.on .site-dot{background:var(--yellow);transform:scale(1.2)}
+.site-n{font-family:var(--f-disp);font-weight:700;font-size:26px;line-height:1;text-transform:uppercase}
+html[lang=fa] .site-n{font-family:var(--f-fa);font-weight:800;font-size:19px;line-height:1.4;text-transform:none}
+.site-km{font-size:22px;color:var(--w-soft);white-space:nowrap}
+.site-km small{font-family:var(--f-body);font-size:12px;font-weight:500;margin-inline-start:4px;color:var(--w-mute)}
+html[lang=fa] .site-km small{font-family:var(--f-fa)}
+.site-b{display:grid;grid-template-rows:0fr;transition:grid-template-rows .75s var(--ease)}
+.site.on .site-b{grid-template-rows:1fr}
+.site-b>div{overflow:hidden;min-height:0}
+.site-c{padding-inline-start:26px;padding-bottom:20px}
+.site-pl{font-size:13px;color:var(--w-mute)}
+.site-d{font-size:15px;color:var(--w-soft);margin-top:6px;max-width:400px}
+.site-a{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-size:14px;font-weight:600;color:var(--yellow)}
+.site-a:hover .ar{transform:translateX(4px)}
+html[dir=rtl] .site-a:hover .ar{transform:scaleX(-1) translateX(4px)}
+.globe-wrap{position:relative;width:100%;max-width:760px;aspect-ratio:1/1;justify-self:end;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+.globe-wrap.drag{cursor:grabbing}
+.g-hint{white-space:nowrap}
+@media (max-width:809px){.g-hint .gz{display:none}}
+.g-zoom{position:absolute;bottom:3%;inset-inline-end:3%;z-index:3;display:flex;flex-direction:column;border:1px solid var(--w-line);background:#1B1D21}
+.g-zoom button{width:44px;height:44px;display:grid;place-items:center;color:var(--white);border-radius:0;transition:background-color .3s var(--ease),color .3s}
+.g-zoom button+button{border-top:1px solid var(--w-line)}
+.g-zoom button:hover{background:var(--yellow);color:var(--ink)}
+.g-zoom button:disabled{opacity:.35;pointer-events:none}
+.g-zoom svg{width:14px;height:14px;stroke:currentColor;stroke-width:1.6;fill:none}
+.globe-wrap canvas{position:absolute;inset:0;width:100%;height:100%;-webkit-mask-image:radial-gradient(closest-side,#000 86%,transparent 100%);mask-image:radial-gradient(closest-side,#000 86%,transparent 100%)}
+.g-labs{position:absolute;inset:0;pointer-events:none}
+.g-lab{position:absolute;left:0;top:0;opacity:0;transition:opacity .4s var(--ease)}
+.g-lab.on{opacity:1}
+.g-lab>span{display:block;transform:translate(14px,-50%);white-space:nowrap;font-size:13px;font-weight:600;color:var(--white);padding:5px 10px;border-radius:99px;background:rgba(22,24,27,.72);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.12)}
+.g-lab.l>span{transform:translate(calc(-100% - 14px),-50%)}
+.gcard{position:absolute;left:0;top:0;z-index:2;width:272px;background:var(--paper);color:var(--ink);box-shadow:0 24px 50px rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .45s var(--ease)}
+.gcard.on{opacity:1;pointer-events:auto}
+.gcard img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.gc-b{padding:14px 16px 16px}
+.gcard h3{margin:0;font-family:var(--f-disp);font-weight:700;font-size:26px;line-height:.95;text-transform:uppercase}
+html[lang=fa] .gcard h3{font-family:var(--f-fa);font-weight:800;font-size:18px;line-height:1.45;text-transform:none}
+.gc-pl{font-size:13px;color:var(--soft);margin-top:6px}
+.gc-stat{margin-top:14px}
+.gc-stat b{display:block;font-size:32px;line-height:.92}
+.gc-stat b small{font-family:var(--f-body);font-size:12px;font-weight:500;margin-inline-start:4px;color:var(--soft)}
+html[lang=fa] .gc-stat b small{font-family:var(--f-fa)}
+.gc-stat span{display:block;font-size:12px;color:var(--soft);margin-top:6px}
+.gc-a{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:14px;padding-top:12px;border-top:1px solid #DAD6CC;font-size:13px;font-weight:600}
+.gc-a .ar{transition:transform .4s var(--ease)}
+.gc-a:hover .ar{transform:translateX(4px)}
+html[dir=rtl] .gc-a .ar{transform:scaleX(-1)}
+html[dir=rtl] .gc-a:hover .ar{transform:scaleX(-1) translateX(4px)}
+.g-hint{position:absolute;bottom:4%;left:50%;transform:translateX(-50%);font-size:12px;color:var(--w-mute);letter-spacing:.04em;pointer-events:none}
+.reach .logos-h{margin-top:110px}
+@media (max-width:1199px){.reach-grid{grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:40px}.gcard{display:none}}
+.news-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.ntabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:40px}
+.ntab{height:35px;padding-inline:16px;border-radius:999px;border:1px solid var(--line);font-size:14px;font-weight:500;transition:background-color .4s var(--ease),color .4s,border-color .4s}
+.ntab:hover{border-color:var(--ink)}
+.ntab.on{background:var(--ink);border-color:var(--ink);color:var(--white)}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:40px;transition:opacity .35s}
+.cards.out{opacity:0}
+.card{display:block;min-width:0}
+.card .ph{aspect-ratio:4/5;overflow:hidden;background:var(--paper-d)}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.3s var(--ease)}
+.card:hover .ph img{transform:scale(1.05)}
+.card .meta{display:flex;align-items:center;gap:10px;margin-top:16px;font-size:13px;color:var(--soft)}
+.card .cat{border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-size:12px;color:var(--ink)}
+.card h3{margin:10px 0 0;font-size:20px;line-height:1.25;font-weight:600;text-wrap:balance}
+html[lang=fa] .card h3{font-size:17px;line-height:1.75;font-weight:700}
+.card h3 span{background:linear-gradient(currentColor,currentColor) 100% 100%/0 1px no-repeat;transition:background-size .6s var(--ease)}
+html[dir=ltr] .card h3 span{background-position:0 100%}
+.card:hover h3 span{background-size:100% 1px}
+.want{display:grid;grid-template-columns:minmax(0,1fr) 452px;gap:64px;align-items:start}
+.want-l{position:sticky;top:calc(var(--navh) + 40px)}
+.wq{font-size:clamp(46px,calc(20px + 6.2vw),110px);line-height:.92}
+html[lang=fa] .wq{font-size:clamp(34px,calc(16px + 4.4vw),80px);line-height:1.3}
+.wq>.mute{display:block}
+.opts{display:flex;flex-direction:column;align-items:flex-start}
+.opt{display:inline-flex;align-items:center;gap:.18em;color:var(--mute);transition:color .5s var(--ease);font:inherit;line-height:inherit;text-transform:inherit;letter-spacing:inherit}
+.opt:hover{color:var(--soft)}
+.opt.on{color:var(--ink)}
+.opt .dot{width:.13em;height:.13em;border-radius:50%;background:var(--yellow);transform:scale(0);transition:transform .6s var(--ease);flex:none}
+.opt.on .dot{transform:scale(1)}
+.want-sub{margin-top:40px;font-size:16px;color:var(--soft);max-width:440px}
+.wcard{background:var(--white)}
+.wcard .ph{position:relative;height:220px;overflow:hidden;background:var(--paper-d)}
+.wcard .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .8s var(--ease),transform 1.4s var(--ease)}
+.wcard .ph img.on{opacity:1;transform:none}
+.wcard .in{padding:26px 24px 24px}
+.wcard h3{margin:0;font-size:22px;line-height:1.25;font-weight:600}
+html[lang=fa] .wcard h3{font-size:19px;line-height:1.6;font-weight:700}
+.wcard .in>p{margin-top:8px;font-size:15px;color:var(--soft)}
+form{display:flex;flex-direction:column;gap:14px;margin-top:22px}
+.f{display:flex;flex-direction:column;gap:6px;min-width:0}
+.f label{font-size:13px;color:var(--soft)}
+.f input,.f select,.f textarea{width:100%;height:46px;border:1px solid var(--line);border-radius:2px;background:var(--paper);color:var(--ink);font:inherit;font-size:15px;padding-inline:12px;transition:border-color .3s,background-color .3s}
+.f textarea{height:84px;padding-block:10px;resize:vertical}
+.f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--ink);background:var(--white)}
+.f input[aria-invalid=true]{border-color:#B3261E}
+.f .err{font-size:12px;color:#B3261E}
+.f2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.ltr{direction:ltr;text-align:left}
+html[dir=rtl] .ltr{text-align:right}
+form .pill{height:52px;width:100%;font-size:15px;margin-top:4px}
+.privacy{font-size:12px;color:var(--mute)}
+.direct{margin-top:18px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--soft);display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.mail{font-weight:600;color:var(--ink);user-select:all;direction:ltr;unicode-bidi:isolate}
+.copy{display:inline-flex;align-items:center;gap:6px;height:28px;padding-inline:10px;border-radius:99px;border:1px solid var(--line);font-size:12px;font-weight:600;transition:background-color .3s}
+.copy:hover{background:var(--paper)}
+.done{margin-top:22px;display:flex;flex-direction:column;gap:14px;align-items:stretch}
+.done h4{margin:0;font-size:18px;font-weight:600;display:flex;align-items:center;gap:10px}
+.done h4 i{width:26px;height:26px;border-radius:50%;background:var(--yellow);display:grid;place-items:center}
+.done pre{margin:0;padding:14px;background:var(--paper);font:13px/1.6 var(--f-body);white-space:pre-wrap;word-break:break-word;max-height:220px;overflow:auto;user-select:all}
+html[lang=fa] .done pre{font-family:var(--f-fa)}
+.done .row{display:flex;gap:8px;flex-wrap:wrap}
+.done .row .pill{height:44px;flex:1}
+.done .clink{align-self:flex-start}
+.contact{position:relative;overflow-x:clip}
+.contact::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(60% 50% at 78% 45%,rgba(255,205,5,.07),transparent 70%)}
+html[dir=rtl] .contact::before{background:radial-gradient(60% 50% at 22% 45%,rgba(255,205,5,.07),transparent 70%)}
+.contact .opt{color:#5E6064}
+.contact .opt:hover{color:var(--w-mute)}
+.contact .opt.on{color:var(--white)}
+.contact .want-sub{color:var(--w-soft)}
+.wwrap{position:relative;isolation:isolate}
+.cglow{position:absolute;inset:-12% -16% -14%;z-index:-1;pointer-events:none;filter:blur(60px);opacity:.85;transition:opacity .9s var(--ease)}
+.cglow i{position:absolute;border-radius:50%}
+.cglow i:nth-child(1){width:70%;height:46%;left:-4%;top:6%;background:radial-gradient(closest-side,rgba(255,205,5,.9),rgba(255,205,5,0))}
+.cglow i:nth-child(2){width:64%;height:44%;right:-6%;bottom:2%;background:radial-gradient(closest-side,rgba(255,150,20,.75),rgba(255,150,20,0))}
+.cglow i:nth-child(3){width:50%;height:36%;left:26%;top:38%;background:radial-gradient(closest-side,rgba(255,236,170,.55),rgba(255,236,170,0))}
+html.motion .cglow i:nth-child(1){animation:glA 13s var(--ease-io) infinite alternate}
+html.motion .cglow i:nth-child(2){animation:glB 16s var(--ease-io) infinite alternate}
+html.motion .cglow i:nth-child(3){animation:glC 10s var(--ease-io) infinite alternate}
+@keyframes glA{to{transform:translate(18%,22%) scale(1.15)}}
+@keyframes glB{to{transform:translate(-16%,-26%) scale(.9)}}
+@keyframes glC{to{transform:translate(-20%,10%) scale(1.25)}}
+.wwrap:hover .cglow,.wwrap:focus-within .cglow{opacity:1}
+.contact .wcard{position:relative;border-radius:28px;overflow:hidden;color:var(--white);background:linear-gradient(165deg,rgba(52,55,61,.72),rgba(26,28,32,.78) 55%,rgba(34,36,40,.8));-webkit-backdrop-filter:blur(26px) saturate(150%);backdrop-filter:blur(26px) saturate(150%);border:1px solid rgba(255,255,255,.13);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),inset 0 0 0 1px rgba(255,255,255,.03),0 2px 4px rgba(0,0,0,.25),0 30px 70px -24px rgba(0,0,0,.75);transition:transform .8s var(--ease),box-shadow .8s var(--ease)}
+.contact .wcard::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;border-radius:inherit;background:linear-gradient(180deg,rgba(255,255,255,.1),rgba(255,255,255,0) 18%),linear-gradient(115deg,rgba(255,255,255,0) 40%,rgba(255,255,255,.05) 48%,rgba(255,255,255,0) 56%)}
+.contact .wcard::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:radial-gradient(420px circle at var(--mx,50%) var(--my,-20%),rgba(255,214,80,.12),transparent 60%);opacity:0;transition:opacity .6s var(--ease)}
+.wedge{position:absolute;inset:0;z-index:3;pointer-events:none;border-radius:inherit;padding:1px;background:radial-gradient(260px circle at var(--mx,50%) var(--my,-20%),rgba(255,205,5,.95),rgba(255,205,5,0) 70%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);opacity:0;transition:opacity .6s var(--ease)}
+.wwrap:hover .wcard::after,.wwrap:hover .wedge{opacity:1}
+.wwrap:focus-within .wedge{opacity:.6}
+@media (hover:hover){
+ .wwrap:hover .wcard,.wwrap:focus-within .wcard{transform:translateY(-10px);box-shadow:inset 0 1px 0 rgba(255,255,255,.26),inset 0 0 0 1px rgba(255,255,255,.04),0 4px 8px rgba(0,0,0,.25),0 50px 90px -28px rgba(0,0,0,.8),0 30px 90px -40px rgba(255,190,0,.45)}
+}
+.contact .wcard .ph{height:210px}
+.contact .wcard .ph{background:transparent}
+.contact .wcard .ph img{-webkit-mask-image:linear-gradient(180deg,#000 30%,rgba(0,0,0,.35) 70%,transparent);mask-image:linear-gradient(180deg,#000 30%,rgba(0,0,0,.35) 70%,transparent)}
+.contact .wcard .in{position:relative;z-index:1;padding:4px 26px 26px;margin-top:-26px}
+.contact .wcard h3{color:var(--white)}
+.contact .wcard .in>p{color:var(--w-soft)}
+.contact .f label{color:var(--w-soft)}
+.contact .f input,.contact .f select,.contact .f textarea{color-scheme:dark;height:48px;border-radius:14px;border:1px solid rgba(255,255,255,.12);background:rgba(10,11,13,.38);color:var(--white);box-shadow:inset 0 1px 2px rgba(0,0,0,.35),0 1px 0 rgba(255,255,255,.05);transition:border-color .35s,background-color .35s,box-shadow .45s var(--ease)}
+.contact .f textarea{height:88px}
+.contact .f select option{background:#1E2024;color:var(--white)}
+.contact .f ::placeholder{color:#76787C;opacity:1}
+.contact .f input:hover,.contact .f select:hover,.contact .f textarea:hover{border-color:rgba(255,255,255,.22)}
+.contact .f input:focus,.contact .f select:focus,.contact .f textarea:focus{border-color:rgba(255,205,5,.75);background:rgba(10,11,13,.55);box-shadow:inset 0 1px 2px rgba(0,0,0,.35),0 0 0 4px rgba(255,205,5,.13),0 0 26px rgba(255,205,5,.16)}
+.contact .f input[aria-invalid=true]{border-color:#FF8A80}
+.contact .f .err{color:#FF8A80}
+.contact .wcard .pill-k{position:relative;overflow:hidden;border-radius:16px;color:var(--ink);background:linear-gradient(180deg,#FFE15C,#FFCD05 52%,#F0B400);box-shadow:inset 0 1px 0 rgba(255,255,255,.65),inset 0 -2px 0 rgba(120,80,0,.18),0 12px 30px -10px rgba(255,205,5,.6);transition:transform .45s var(--ease),box-shadow .45s var(--ease),filter .3s}
+.contact .wcard .pill-k>*{position:relative;z-index:1}
+.contact .wcard .pill-k::after{content:"";position:absolute;top:-10%;bottom:-10%;left:-45%;width:35%;background:linear-gradient(100deg,rgba(255,255,255,0),rgba(255,255,255,.6),rgba(255,255,255,0));transform:skewX(-18deg);pointer-events:none}
+html.motion .contact .wcard .pill-k::after{animation:sheen 5s var(--ease-io) 1.2s infinite}
+@keyframes sheen{0%{left:-45%}32%,100%{left:125%}}
+.contact .wcard .pill-k:hover{transform:translateY(-2px);filter:brightness(1.04);box-shadow:inset 0 1px 0 rgba(255,255,255,.7),inset 0 -2px 0 rgba(120,80,0,.18),0 18px 40px -10px rgba(255,205,5,.75)}
+.contact .wcard .pill-k:active{transform:translateY(0) scale(.99)}
+.contact .wcard .pill-o{border-radius:16px;border-color:rgba(255,255,255,.25)}
+.contact .privacy{color:var(--w-mute)}
+.contact .direct{border-top-color:rgba(255,255,255,.1);color:var(--w-soft)}
+.contact .mail{color:var(--white)}
+.contact .copy{border-color:rgba(255,255,255,.2)}
+.contact .copy:hover{background:rgba(255,255,255,.08)}
+.done-p{font-size:14px;color:var(--soft)}
+.contact .done-p{color:var(--w-soft)}
+.contact .done pre{background:rgba(10,11,13,.45);border:1px solid rgba(255,255,255,.1);border-radius:14px;color:var(--white)}
+.band{background:var(--yellow);color:var(--ink)}
+.band-in{padding-block:140px 120px;display:flex;flex-direction:column;gap:44px}
+.band .mute{color:#7F6911}
+.band .row{display:flex;gap:12px;flex-wrap:wrap}
+.band .pill-o:hover{background:var(--ink);color:var(--yellow)}
+.foot{position:relative;overflow:hidden;background:var(--ink);color:var(--white)}
+.foot-art{position:absolute;bottom:-4%;inset-inline-end:-2%;width:min(1200px,96%);height:auto;opacity:.12;pointer-events:none}
+.foot-in{position:relative;padding-block:88px 32px}
+.foot-top{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:40px 32px}
+.foot-brand img{height:30px;width:auto}
+.foot-brand p{margin-top:20px;color:var(--w-soft);max-width:320px;font-size:15px}
+.foot h4{margin:0 0 14px;font-size:13px;font-weight:500;color:var(--w-mute);letter-spacing:.06em;text-transform:uppercase}
+html[lang=fa] .foot h4{letter-spacing:0;font-size:14px}
+.fl{display:block;padding-block:4px;font-size:16px;color:#E8E8E9;transition:color .3s}
+a.fl:hover{color:var(--yellow)}
+.fl.ltr{direction:ltr;unicode-bidi:isolate}
+.addr{font-size:14px;color:var(--w-soft);line-height:1.7;margin-top:10px}
+.addr b{color:var(--white);font-weight:600}
+.foot-bot{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:96px;padding-top:20px;border-top:1px solid var(--w-line);font-size:14px;color:var(--w-soft)}
+.social{display:flex;gap:18px}
+.social a:hover{color:var(--yellow)}
+.qc{position:fixed;z-index:40;bottom:calc(20px + env(safe-area-inset-bottom,0px));right:max(20px,calc(env(safe-area-inset-right,0px) + 12px));display:flex;align-items:center;gap:6px;padding:6px;border-radius:999px;background:var(--ink);color:var(--white);box-shadow:0 0 0 1px rgba(255,255,255,.14),0 14px 40px rgba(22,24,27,.3);transform:translateY(calc(100% + 40px));transition:transform .8s var(--ease)}
+html[dir=rtl] .qc{right:auto;left:max(20px,calc(env(safe-area-inset-left,0px) + 12px))}
+.qc.show{transform:none}
+.qc-t{padding-inline:14px 6px;font-size:14px;color:var(--w-soft);white-space:nowrap}
+.qc-s,.qc-w{height:44px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding-inline:18px;border-radius:999px;font-size:14px;font-weight:600;white-space:nowrap;transition:background-color .35s var(--ease),color .35s,border-color .35s}
+.qc-s{background:var(--yellow);color:var(--ink)}
+.qc-s:hover{background:var(--white)}
+.qc-w{border:1px solid var(--w-line);color:var(--white)}
+.qc-w:hover{background:var(--white);color:var(--ink);border-color:var(--white)}
+.qc-w svg{width:20px;height:20px;fill:#25D366;flex:none}
+@media (pointer:coarse){
+  .logo::after{content:"";position:absolute;inset:-12px -10px}
+  .op-foot a{min-height:44px}
+  .site-a{min-height:44px;margin-top:4px}
+  .social a{display:inline-flex;align-items:center;min-height:44px}
+  .copy{height:40px;padding-inline:14px}
+  input[type=range]{height:44px}
+  input[type=range]::-webkit-slider-thumb{width:28px;height:28px;margin-top:-13px}
+  input[type=range]::-moz-range-thumb{width:20px;height:20px}
+}
+@media (max-width:1199px){
+  .nav-links,.nav-cta{display:none}
+  .nav-in{display:flex;justify-content:space-between}
+  .menu-btn{display:inline-flex}
+  .ops{--cw:92px;height:520px}
+  .op .vlab{font-size:28px}
+  .op .body{width:min(600px,100vw)}
+  .op h3{font-size:52px}
+  .want{grid-template-columns:minmax(0,1fr) 400px;gap:40px}
+  .stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .stats>p{grid-column:1/-1}
+  .lg-track{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-top{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:809px){
+  :root{--gut:16px;--navh:64px}
+  .sec{padding-block:96px 64px}
+  .nav-in{gap:10px}
+  .logo{height:21px;width:98px}
+  .menu-btn{height:42px}
+  .lang{height:42px;min-width:42px;padding-inline:10px}
+  .hero{min-height:560px}
+  .tabs{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px;margin-top:28px}
+  .tab{font-size:14px;padding-top:12px}
+  .terr{--s:97px;--ind:15px;margin-top:56px}
+  .face{align-items:flex-start;padding:14px 14px 0}
+  .face .n{font-size:40px}
+  .face .note{display:none}
+  .glance .clink{margin-top:28px}
+  .ops{flex-direction:column;height:auto;margin-top:40px}
+  .op,.op.open{flex:none;height:440px;cursor:default}
+  .op>img{transform:none}
+  .op .veil,.op .vlab,.op .idx{display:none}
+  .op .sh{background:linear-gradient(180deg,rgba(22,24,27,.1) 0%,rgba(22,24,27,.5) 32%,rgba(22,24,27,.9) 62%,rgba(22,24,27,.96) 100%)}
+  html.motion .ops.rv{opacity:1;transform:none}
+  html.motion .op.rv>img{transform:scale(1.2);transition:transform 1.8s var(--ease)}
+  html.motion .op.rv.in>img{transform:none}
+  .op .body{opacity:1;transform:none;width:100%;padding:20px}
+  .op h3{font-size:40px}
+  html[lang=fa] .op h3{font-size:32px}
+  .op .body p{font-size:15px}
+  .op-stats{gap:24px}
+  .op-stats .num{font-size:28px}
+  .op-foot{flex-wrap:wrap}
+  .chips{margin-top:32px}
+  .pgrid{grid-template-columns:minmax(0,1fr);margin-top:24px}
+  .pvis{display:none}
+  .prow-h{grid-template-columns:8px minmax(0,1fr) 14px;gap:14px}
+  .prow-h .app{display:none}
+  .prow-h .code{font-size:22px}
+  .prow-c{padding-inline-start:0}
+  .prow-c .m-img{display:block}
+  .spec{grid-template-columns:minmax(0,1fr)}
+  .giant{margin-top:48px;font-size:52vw}
+  .sav-row{grid-template-columns:minmax(0,1fr);gap:28px}
+  .sav-cap{font-size:18px}
+  .stats{grid-template-columns:minmax(0,1fr);gap:0;margin-top:64px}
+  .stats>p{margin-bottom:20px;font-size:18px}
+  .stat{padding-block:14px 16px}
+  .reach-grid{grid-template-columns:minmax(0,1fr);gap:28px;margin-top:40px}
+  .globe-wrap{order:-1;justify-self:center;max-width:460px}
+  .gcard{display:none}
+  .site-n{font-size:22px}
+  html[lang=fa] .site-n{font-size:17px}
+  .reach .logos-h{margin-top:72px}
+  .logos-h{margin-top:56px}
+  .logos{--tw:168px;--tg:10px;--mdur:34s}
+  .qc{left:max(12px,env(safe-area-inset-left,0px));right:max(12px,env(safe-area-inset-right,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px))}
+  html[dir=rtl] .qc{left:max(12px,env(safe-area-inset-left,0px));right:max(12px,env(safe-area-inset-right,0px))}
+  .qc-t{display:none}
+  .qc-s,.qc-w{flex:1 1 0;height:48px;padding-inline:12px}
+  .lg-track{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .lg{height:96px;padding:18px}
+  html.motion .logos.marq{-webkit-mask-image:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent);mask-image:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent)}
+  .cards{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-inline:calc(-1*var(--gut));padding-inline:var(--gut);scroll-padding-inline:var(--gut);scrollbar-width:none;padding-bottom:4px}
+  .cards::-webkit-scrollbar{display:none}
+  .card{flex:0 0 78%;scroll-snap-align:start}
+  .want{grid-template-columns:minmax(0,1fr);gap:40px}
+  .want-l{position:static}
+  .want-sub{margin-top:24px}
+  .contact .wcard .ph{height:170px}
+  .contact .wcard .in{padding:4px 18px 20px;margin-top:-14px}
+  .contact .wcard{border-radius:22px}
+  .cglow{inset:-4% -2% -6%;filter:blur(40px)}
+  .f2{grid-template-columns:minmax(0,1fr)}
+  .band-in{padding-block:88px 80px;gap:32px}
+  .band .pill{flex:1}
+  .foot-top{grid-template-columns:minmax(0,1fr)}
+  .foot-bot{margin-top:56px}
+  .foot{display:flex;flex-direction:column}
+  .foot-art{position:relative;order:2;inset:auto;width:100%;opacity:.16;margin-top:-8px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}
+  .slide img,.op>img{transform:none!important}
+}
+.foot-5{grid-template-columns:minmax(0,1.3fr) repeat(4,minmax(0,1fr))}
+@media (max-width:1199px){.foot-5{grid-template-columns:repeat(3,minmax(0,1fr))}.foot-5 .foot-brand{grid-column:1/-1}}
+@media (max-width:809px){.foot-5{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.contact .wcard,.contact .wcard::before,.wedge{border-radius:0}
+.contact .f input,.contact .f select,.contact .f textarea,.contact .done pre{border-radius:0}
+.contact .wcard .pill-k{border-radius:0}
+.contact .wcard .pill-o{border-radius:0}
+[hidden]{display:none!important}
+.fgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 12px}
+.fgrid>.f{grid-column:1/-1;margin:0}
+.fgrid>.f.half{grid-column:auto}
+#form.solo .ph-f{grid-column:1/-1}
+#form .fgrid+.pill{margin-top:20px}
+@media (max-width:809px){.fgrid{grid-template-columns:minmax(0,1fr)}.fgrid>.f.half{grid-column:1/-1}}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arr" viewBox="0 0 12 12"><path d="M1 6h10M7 2l4 4-4 4"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 14 14"><path d="M7 13s4.5-4.1 4.5-7.4A4.5 4.5 0 0 0 2.5 5.6C2.5 8.9 7 13 7 13z"/><circle cx="7" cy="5.6" r="1.6"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 14 14"><rect x="4.5" y="4.5" width="8" height="8" rx="1.2"/><path d="M9.5 4.5V2.7c0-.7-.5-1.2-1.2-1.2H2.7c-.7 0-1.2.5-1.2 1.2v5.6c0 .7.5 1.2 1.2 1.2h1.8"/></symbol>
+  <symbol id="i-check" viewBox="0 0 14 14"><path d="M2.5 7.5l3 3 6-7"/></symbol>
+</svg>
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#top" aria-label="Polychem">
+      <img class="lw" src="assets/img/logo-white-s.png" alt="Polychem" width="520" height="112">
+      <img class="lk" src="assets/img/logo-ink-s.png" alt="" aria-hidden="true" width="520" height="112">
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="products.html"><span class="fa">محصولات</span><span class="en">Products</span></a>
+      <a href="about.html"><span class="fa">درباره ما</span><span class="en">About</span></a>
+      <a href="news.html"><span class="fa">اخبار</span><span class="en">News</span></a>
+      <a href="articles.html"><span class="fa">مقالات</span><span class="en">Insights</span></a>
+      <a href="careers.html"><span class="fa">همکاری با ما</span><span class="en">Careers</span></a>
+    </nav>
+    <div class="nav-end">
+      <button class="lang" id="langBtn" type="button" data-attrs="aria-label" data-aria-label-fa="Switch to English" data-aria-label-en="تغییر به فارسی"><span class="fa">EN</span><span class="en">فا</span></button>
+      <a class="pill pill-w nav-cta" href="#contact"><span class="fa">تماس با ما</span><span class="en">Contact us</span><svg class="ic ar"><use href="#i-arr"/></svg></a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="mb-l"><span class="fa">منو</span><span class="en">Menu</span></span><span class="mb-c" hidden><span class="fa">بستن</span><span class="en">Close</span></span>
+        <span class="burger" aria-hidden="true"><i></i><i></i><i></i></span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="scrim" id="scrim"></div>
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="wrap menu-in">
+    <a class="mi" href="#families"><span class="fa">محصولات در یک نگاه</span><span class="en">Products at a glance</span><svg class="ic ar"><use href="#i-arr"/></svg></a>
+    <a class="mi" href="#savings"><span class="fa">محاسبه صرفه‌جویی</span><span class="en">Savings calculator</span><svg class="ic ar"><use href="#i-arr"/></svg></a>
+    <a class="mi" href="products.html"><span class="fa">همه محصولات</span><span class="en">All products</span><svg class="ic ar"><use href="#i-arr"/></svg></a>
+    <a class="mi" href="about.html"><span class="fa">درباره ما</span><span class="en">About</span><svg class="ic ar"><use href="#i-arr"/></svg></a>
+    <a class="mi" href="news.html"><span class="fa">اخبار</span><span class="en">News</span><svg class="ic ar"><use href="#i-arr"/></svg></a>
+    <a class="mi" href="articles.html"><span class="fa">مقالات</span><span class="en">Insights</span><svg class="ic ar"><use href="#i-arr"/></svg></a>
+    <a class="mi" href="careers.html"><span class="fa">همکاری با ما</span><span class="en">Careers</span><svg class="ic ar"><use href="#i-arr"/></svg></a>
+    <a class="mi" href="suppliers.html"><span class="fa">تأمین‌کنندگان</span><span class="en">Suppliers</span><svg class="ic ar"><use href="#i-arr"/></svg></a>
+    <a class="pill pill-k" href="#contact"><span class="fa">درخواست نمونه یا قیمت</span><span class="en">Request a sample or price</span><svg class="ic ar"><use href="#i-arr"/></svg></a>
+    <div class="menu-meta"><span class="ltr">021 2289 8979</span><button class="lang" type="button" data-lang-toggle><span class="fa">English</span><span class="en">فارسی</span></button></div>
+  </div>
+</div>
+<main id="top">
+<section class="hero" id="hero" data-nav="hero" aria-roledescription="carousel">
+  <div class="hero-media" id="heroMedia">
+    <figure class="slide on"><img src="assets/img/polyfil-wide.webp" alt="" fetchpriority="high" width="2000" height="1131"></figure>
+    <figure class="slide"><img data-src="assets/img/rotochem-wide.webp" decoding="async" alt="" width="2200" height="1233"></figure>
+    <figure class="slide"><img data-src="assets/img/hdchem-wide.webp" decoding="async" alt="" width="2000" height="1121"></figure>
+    <figure class="slide"><img data-src="assets/img/rafcolor-wide.webp" decoding="async" alt="" width="2000" height="1333"></figure>
+  </div>
+  <div class="wrap hero-in">
+    <h1 class="d h1">
+      <span class="fa"><span class="ln"><span style="--d:.1s">پلیمر کمتر.</span></span><span class="ln mute"><span style="--d:.22s">همان استحکام.</span></span></span>
+      <span class="en"><span class="ln"><span style="--d:.1s">Less polymer.</span></span><span class="ln mute"><span style="--d:.22s">Same strength.</span></span></span>
+    </h1>
+    <div class="tabs" role="tablist" aria-label="Applications">
+      <button class="tab on" role="tab" aria-selected="true" type="button"><i class="bar"><b></b></i><span class="fa">۰۱ — فیلم و نایلون</span><span class="en">01 — Film &amp; bags</span></button>
+      <button class="tab" role="tab" aria-selected="false" type="button"><i class="bar"><b></b></i><span class="fa">۰۲ — مخزن آب</span><span class="en">02 — Water tanks</span></button>
+      <button class="tab" role="tab" aria-selected="false" type="button"><i class="bar"><b></b></i><span class="fa">۰۳ — بطری و گالن</span><span class="en">03 — Bottles &amp; cans</span></button>
+      <button class="tab" role="tab" aria-selected="false" type="button"><i class="bar"><b></b></i><span class="fa">۰۴ — رافیا و گونی</span><span class="en">04 — Raffia &amp; sacks</span></button>
+    </div>
+  </div>
+</section>
+<section class="sec glance" id="about" data-nav="light">
+  <div class="wrap">
+    <h2 class="d h2 run statement rv">
+      <span class="fa"><span>ما در منطقه آزاد ارس مستربچ و کامپاند می‌سازیم؛ همان موادی که خط‌های فیلم، نایلون، مخزن و رافیای ایران هر روز با آن کار می‌کنند.</span> <span class="mute">و کمک‌تان می‌کنیم از هر کیلو پلیمر، محصول بیشتری بگیرید.</span></span>
+      <span class="en"><span>We make the masterbatch and compounds that Iran’s film, bag, tank and raffia lines run on.</span> <span class="mute">And we help you get more out of every kilo of polymer.</span></span>
+    </h2>
+    <a class="clink rv" style="--d:.12s" href="#families"><span class="fa">ببینید چه می‌سازیم</span><span class="en">See what we make</span><i class="circ"><svg class="ic ar"><use href="#i-arr"/></svg></i></a>
+    <div class="terr" id="terr">
+      <div class="bench" style="--i:0;--bg:var(--stone)"><div class="face">
+        <div class="fig"><b class="n num" data-fa="1394" data-en="2015" data-plain>1394</b><span class="l"><span class="fa">سالی که شروع کردیم</span><span class="en">Founded</span></span></div>
+        <p class="note"><span class="fa">منطقه آزاد ارس، جلفا</span><span class="en">Aras Free Zone, Jolfa</span></p>
+      </div></div>
+      <div class="bench" style="--i:1;--bg:var(--stone-2)"><div class="face">
+        <div class="fig"><b class="n num" data-fa="12" data-en="12">12</b><span class="l"><span class="fa">گرید آماده برای خط شما</span><span class="en">Grades in the range</span></span></div>
+        <p class="note"><span class="fa">از فیلر و رنگ تا افزودنی و کامپاند</span><span class="en">Filler, color, additive and compound</span></p>
+      </div></div>
+      <div class="bench" style="--i:2;--bg:var(--ink);--fg:var(--white)"><div class="face">
+        <div class="fig"><b class="n num" data-fa="82" data-en="82" data-suf="%">82%</b><span class="l"><span class="fa">کربنات کلسیم در <bdi>POLYFILL 1300 EWA</bdi></span><span class="en">Calcium carbonate in POLYFILL 1300 EWA</span></span></div>
+        <p class="note"><span class="fa">پرفیلرترین گرانولی که می‌سازیم</span><span class="en">Our highest mineral loading in one pellet</span></p>
+      </div></div>
+      <div class="bench" style="--i:3;--bg:var(--yellow)"><div class="face">
+        <div class="fig"><b class="n num" data-fa="50" data-en="50" data-suf="%">50%</b><span class="l"><span class="fa">دوز فیلر در نایلون خرید</span><span class="en">Filler share in shopping bags</span></span></div>
+        <p class="note"><span class="fa">بالاترین دوزی که برای کیسه خرید پیشنهاد می‌کنیم</span><span class="en">Top of the recommended dosage for bags</span></p>
+      </div></div>
+    </div>
+  </div>
+</section>
+<section class="sec" id="families" data-nav="light" style="padding-top:100px">
+  <div class="wrap">
+    <h2 class="d h2 rv">
+      <span class="fa"><span>چه می‌سازیم؟</span><span class="mute">چهار خانواده محصول، یک کارخانه.</span></span>
+      <span class="en"><span>What we make.</span><span class="mute">Four families, one plant.</span></span>
+    </h2>
+    <div class="ops rv" style="--d:.1s" id="ops">
+      <article class="op open" tabindex="0" data-fam="filler">
+        <img src="assets/img/p-110.webp" alt="" loading="lazy" width="1280" height="851">
+        <div class="sh"></div><div class="veil"></div>
+        <span class="idx num">01</span>
+        <span class="vlab"><span class="fa">فیلر</span><span class="en">Filler</span></span>
+        <div class="body">
+          <h3><span class="fa">فیلر</span><span class="en">Filler</span></h3>
+          <p><span class="fa">مستربچ کربنات کلسیم که جای بخشی از پلی‌اتیلن یا پلی‌پروپیلن را در فیلم، نایلون، رافیا و سفره یکبار مصرف می‌گیرد. حالا که پلیمر کم است، سریع‌ترین راه کم کردن مصرفش همین است.</span><span class="en">Calcium carbonate masterbatch that replaces part of the PE or PP in film, bags, raffia and disposable tablecloth. While resin is short, it’s the quickest way to use less of it.</span></p>
+          <div class="op-stats"><div><b class="num">82%</b><span><span class="fa">کربنات کلسیم</span><span class="en">CaCO₃ loading</span></span></div><div><b class="num">≤2&nbsp;µm</b><span><span class="fa">اندازه ذره (d50)</span><span class="en">d50 particle size</span></span></div></div>
+          <div class="op-foot"><span class="pin"><svg class="ic"><use href="#i-pin"/></svg><span class="fa">۴ گرید · CALCICHEM و POLYFILL</span><span class="en">4 grades · CALCICHEM &amp; POLYFILL</span></span><a href="#products" data-filter="filler"><span class="fa">گریدهای فیلر را ببینید</span><span class="en">Explore filler</span><svg class="ic ar"><use href="#i-arr"/></svg></a></div>
+        </div>
+      </article>
+      <article class="op" tabindex="0" data-fam="color">
+        <img src="assets/img/p-rafcolor.webp" alt="" loading="lazy" width="1600" height="897">
+        <div class="sh"></div><div class="veil"></div>
+        <span class="idx num">02</span>
+        <span class="vlab"><span class="fa">رنگ</span><span class="en">Color</span></span>
+        <div class="body">
+          <h3><span class="fa">رنگ</span><span class="en">Color</span></h3>
+          <p><span class="fa">مستربچ سفید برای رافیا، گونی بافته و نخ CF/BCF پلی‌پروپیلنی؛ با ۶۰٪ مواد معدنی و دی‌اکسید تیتانیوم تا محصول شما سفید و پرپوشش باشد.</span><span class="en">White masterbatch for PP raffia, woven bags and CF/BCF yarn, loaded with 60% mineral and TiO₂ for strong opacity.</span></p>
+          <div class="op-stats"><div><b class="num">60%</b><span><span class="fa">مواد معدنی و TiO₂</span><span class="en">mineral + TiO₂</span></span></div><div><b class="num">PP</b><span><span class="fa">رافیا، گونی و نخ</span><span class="en">raffia, sacks and yarn</span></span></div></div>
+          <div class="op-foot"><span class="pin"><svg class="ic"><use href="#i-pin"/></svg><span class="code" style="font-family:inherit;font-weight:inherit">RAFCOLOR 1560</span></span><a href="#products" data-filter="color"><span class="fa">گرید رنگ را ببینید</span><span class="en">Explore color</span><svg class="ic ar"><use href="#i-arr"/></svg></a></div>
+        </div>
+      </article>
+      <article class="op" tabindex="0" data-fam="additive">
+        <img src="assets/img/p-uv.webp" alt="" loading="lazy" width="1280" height="545">
+        <div class="sh"></div><div class="veil"></div>
+        <span class="idx num">03</span>
+        <span class="vlab"><span class="fa">افزودنی</span><span class="en">Additive</span></span>
+        <div class="body">
+          <h3><span class="fa">افزودنی</span><span class="en">Additive</span></h3>
+          <p><span class="fa">اسلیپ، ضد UV و جاذب رطوبت: فیلمی که راحت باز می‌شود، گونی‌ای که زیر آفتاب کم نمی‌آورد و فیلمی که حباب رطوبت ندارد.</span><span class="en">Slip, UV and moisture control: film that opens easily, woven fabric that survives the sun, and film without moisture bubbles.</span></p>
+          <div class="op-stats"><div><b class="num">28%</b><span><span class="fa">ماده مؤثر اسلیپ</span><span class="en">active slip agent</span></span></div><div><b class="num">90%+</b><span><span class="fa">استحکام باقی‌مانده بعد از ۵۰۰ ساعت QUV</span><span class="en">strength kept after 500 h QUV</span></span></div></div>
+          <div class="op-foot"><span class="pin"><svg class="ic"><use href="#i-pin"/></svg><span class="fa">۳ گرید · SLIPCHEM، UVCHEM و DRYCHEM</span><span class="en">3 grades · SLIPCHEM, UVCHEM, DRYCHEM</span></span><a href="#products" data-filter="additive"><span class="fa">افزودنی‌ها را ببینید</span><span class="en">Explore additives</span><svg class="ic ar"><use href="#i-arr"/></svg></a></div>
+        </div>
+      </article>
+      <article class="op" tabindex="0" data-fam="compound">
+        <img src="assets/img/p-955b.webp" alt="" loading="lazy" width="1280" height="991">
+        <div class="sh"></div><div class="veil"></div>
+        <span class="idx num">04</span>
+        <span class="vlab"><span class="fa">کامپاند</span><span class="en">Compound</span></span>
+        <div class="body">
+          <h3><span class="fa">کامپاند</span><span class="en">Compound</span></h3>
+          <p><span class="fa">کامپاند آماده مصرف برای مخزن آب روتومولدینگ، نایلون بادی و بطری و گالن؛ بدون دردسر اختلاط در کارگاه.</span><span class="en">Ready-to-run compounds for rotomolded water tanks, blown-film bags, and blow-moulded bottles and cans.</span></p>
+          <div class="op-stats"><div><b class="num">1000+&nbsp;h</b><span><span class="fa">مقاومت ESCR در POLYFIL F700</span><span class="en">ESCR, POLYFIL F700</span></span></div><div><b class="num">700%+</b><span><span class="fa">ازدیاد طول ROTOCHEM</span><span class="en">elongation, ROTOCHEM</span></span></div></div>
+          <div class="op-foot"><span class="pin"><svg class="ic"><use href="#i-pin"/></svg><span class="fa">۴ گرید · ROTOCHEM، POLYFIL و HDCHEM</span><span class="en">4 grades · ROTOCHEM, POLYFIL, HDCHEM</span></span><a href="#products" data-filter="compound"><span class="fa">کامپاندها را ببینید</span><span class="en">Explore compounds</span><svg class="ic ar"><use href="#i-arr"/></svg></a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="sec dark" id="products" data-nav="dark">
+  <div class="wrap">
+    <div class="prod-head">
+      <h2 class="d h2 rv">
+        <span class="fa"><span>گرید مناسب خط‌تان را پیدا کنید.</span><span class="mute">دوازده محصول، یک تماس.</span></span>
+        <span class="en"><span>Find your grade.</span><span class="mute">Twelve products. One call.</span></span>
+      </h2>
+      <p class="lead rv" style="--d:.1s"><span class="fa">خانواده محصول را انتخاب کنید و هر گرید را باز کنید تا مشخصات اصلی‌اش را ببینید. برگه فنی یا نمونه را هم همین‌جا بخواهید.</span><span class="en">Filter by family and open any grade for its key specs. Ask for the full data sheet or a sample from right here.</span></p>
+    </div>
+    <div class="chips rv" id="chips" role="toolbar" aria-label="Filter"></div>
+    <div class="pgrid">
+      <div class="plist" id="plist"></div>
+      <div class="pvis" id="pvis" aria-hidden="true">
+        <div class="pcard" id="pcard"></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="sec" id="savings" data-nav="light">
+  <div class="wrap">
+    <div class="sav-head">
+      <h2 class="d h2 rv">
+        <span class="fa"><span>پلی‌اتیلن کم است؟</span><span class="mute">کمتر مصرفش کنید.</span></span>
+        <span class="en"><span>PE is short.</span><span class="mute">Use less of it.</span></span>
+      </h2>
+      <p class="lead rv" style="--d:.1s"><span class="fa">این روزها پلی‌اتیلن هم کم پیدا می‌شود، هم گران است. هر کیلو <bdi>POLYFILL 1300 EWA</bdi> که به خط اضافه کنید، یعنی پلیمر کمتری که باید دنبالش بگردید. عددهای خودتان را بگذارید و ببینید چقدر صرفه‌جویی می‌کنید.</span><span class="en">Polyethylene has been scarce and expensive for months. Every kilo of POLYFILL 1300 EWA you add takes polymer off your shopping list. Enter your own output and dosage.</span></p>
+    </div>
+    <output class="giant" id="giant" for="rOut rDose" aria-live="polite">24.6</output>
+    <div class="sav-row">
+      <p class="sav-cap"><span class="fa">تن پلیمر که هر ماه دیگر لازم نیست بخرید.</span><span class="en">tonnes less polymer to buy, every month.</span></p>
+      <div class="rng">
+        <label for="rOut"><span><span class="fa">تولید ماهانه فیلم شما</span><span class="en">Monthly film output</span></span><output id="oOut" for="rOut">100 t</output></label>
+        <input type="range" id="rOut" min="10" max="1000" step="10" value="100">
+      </div>
+      <div class="rng">
+        <label for="rDose"><span><span class="fa">دوز <bdi>POLYFILL 1300 EWA</bdi></span><span class="en">POLYFILL 1300 EWA dosage</span></span><output id="oDose" for="rDose">30%</output></label>
+        <input type="range" id="rDose" min="5" max="50" step="1" value="30">
+      </div>
+    </div>
+    <div class="stats">
+      <p class="rv"><span class="fa">دوز پیشنهادی <bdi>POLYFILL 1300 EWA</bdi> برای هر کاربرد</span><span class="en">Recommended POLYFILL 1300 EWA dosage by use</span></p>
+      <div class="stat rv" style="--d:.08s"><b class="num">5–40%</b><div class="l"><span class="fa">فیلم بسته‌بندی</span><span class="en">Packaging film</span></div></div>
+      <div class="stat rv" style="--d:.16s"><b class="num">20–50%</b><div class="l"><span class="fa">نایلون خرید</span><span class="en">Shopping bags</span></div></div>
+      <div class="stat rv" style="--d:.24s"><b class="num">5–30%</b><div class="l"><span class="fa">لمینیت و پوشش‌دهی</span><span class="en">Lamination &amp; coating</span></div></div>
+    </div>
+    <p class="foot-note"><span class="fa">این عدد برآورد وزنی با ۸۲٪ کربنات کلسیم است. دوز واقعی به خط و مشخصات فیلم شما بستگی دارد؛ اولین آزمایش را با هم انجام می‌دهیم.</span><span class="en">Weight-based estimate at 82% CaCO₃. Your real dosage depends on your line and film spec, and we’ll help you run the first trial.</span></p>
+  </div>
+</section>
+<section class="sec dark reach" id="plant" data-nav="dark">
+  <div class="wrap">
+    <div class="reach-head">
+      <h2 class="d h2 rv">
+        <span class="fa"><span>ساخت منطقه آزاد ارس.</span><span class="mute">برای خط‌های تولید ایران و همسایه‌ها.</span></span>
+        <span class="en"><span>Made in the Aras Free Zone.</span><span class="mute">Shipped across Iran and next door.</span></span>
+      </h2>
+      <div class="plant-side rv" style="--d:.12s">
+        <p><span class="fa">کارخانه ما روی قطعه‌های ۴۳۷ و ۴۳۸ شهرک صنعتی فاز ۲ جلفاست؛ نزدیک مرز و سر راه صادرات به عراق، ترکیه و قفقاز. تیم فروش هم در دفتر تهران منتظر تماس شماست.</span><span class="en">Our plant sits on plots 437 and 438 of Jolfa’s Industrial Town Phase 2, close to the border and the export routes to Iraq, Turkey and the Caucasus. Sales run from our Tehran office.</span></p>
+        <a class="clink" href="https://www.google.com/maps?q=38.92111,45.64922" target="_blank" rel="noopener"><span class="fa">مسیر کارخانه روی نقشه</span><span class="en">Get directions</span><i class="circ"><svg class="ic ar"><use href="#i-arr"/></svg></i></a>
+      </div>
+    </div>
+    <div class="reach-grid">
+      <div class="sites rv" id="sites" role="list"></div>
+      <div class="globe-wrap rv" id="globeWrap" style="--d:.1s">
+        <canvas id="globe" role="img" data-attrs="aria-label" data-aria-label-fa="کره زمین با کارخانه جلفا، دفتر تهران، نمایشگاه‌ها و مسیرهای صادرات" data-aria-label-en="Globe showing the Jolfa plant, Tehran office, trade fairs and export routes" aria-label="کره زمین با کارخانه جلفا، دفتر تهران، نمایشگاه‌ها و مسیرهای صادرات"></canvas>
+        <div class="g-labs" id="gLabs" aria-hidden="true"></div>
+        <div class="gcard" id="gcard"></div>
+        <div class="g-zoom" role="group" data-attrs="aria-label" data-aria-label-fa="بزرگ‌نمایی کره" data-aria-label-en="Globe zoom" aria-label="بزرگ‌نمایی کره"><button type="button" data-z="1" data-attrs="aria-label" data-aria-label-fa="نزدیک‌تر" data-aria-label-en="Zoom in" aria-label="نزدیک‌تر"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg></button><button type="button" data-z="-1" data-attrs="aria-label" data-aria-label-fa="دورتر" data-aria-label-en="Zoom out" aria-label="دورتر"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12"/></svg></button></div>
+        <span class="g-hint" aria-hidden="true"><span class="fa">بکشید تا بچرخد<span class="gz"> · برای زوم از + و − استفاده کنید</span></span><span class="en">Drag to spin<span class="gz"> · use + and − to zoom</span></span></span>
+      </div>
+    </div>
+    <p class="eyebrow logos-h rv"><span class="fa">تولیدکنندگانی که هر روز با گریدهای ما کار می‌کنند</span><span class="en">Producers running our grades</span></p>
+    <div class="logos rv" id="logos"><div class="lg-track">
+      <div class="lg"><img src="assets/img/c-mahanplast.webp" alt="Mahan Plast" loading="lazy"></div>
+      <div class="lg"><img src="assets/img/c-saaf.webp" alt="Saaf Film" loading="lazy"></div>
+      <div class="lg"><img src="assets/img/c-olsanbaft.webp" alt="Olsanbaft" loading="lazy"></div>
+      <div class="lg"><img src="assets/img/c-paraplastic.webp" alt="Para Plastic" loading="lazy"></div>
+      <div class="lg"><img src="assets/img/c-reyhaneh.webp" alt="Reyhaneh" loading="lazy"></div>
+      <div class="lg"><img src="assets/img/c-megabiz.webp" alt="Megabiz" loading="lazy"></div></div>
+    </div>
+  </div>
+</section>
+<section class="sec" id="news" data-nav="light" style="padding-top:140px">
+  <div class="wrap">
+    <div class="news-head">
+      <h2 class="d h2 rv">
+        <span class="fa"><span>از دل کارخانه.</span><span class="mute">تازه‌ترین خبرها.</span></span>
+        <span class="en"><span>From the plant.</span><span class="mute">Latest news.</span></span>
+      </h2>
+      <a class="clink rv" href="https://www.instagram.com/polychemmb/" target="_blank" rel="noopener"><span class="fa">ما را در اینستاگرام دنبال کنید</span><span class="en">Polychem on Instagram</span><i class="circ"><svg class="ic ar"><use href="#i-arr"/></svg></i></a>
+    </div>
+    <div class="ntabs" id="ntabs" role="toolbar" aria-label="News filter"></div>
+    <div class="cards rv" id="cards"></div>
+  </div>
+</section>
+<section class="sec dark contact" id="contact" data-nav="dark" style="padding-top:140px">
+  <div class="wrap want">
+    <div class="want-l">
+      <div class="d wq">
+        <span class="mute"><span class="fa">می‌خواهم</span><span class="en">I want to</span></span>
+        <div class="opts" id="opts" role="radiogroup" aria-label="Request type">
+          <button class="opt on" type="button" role="radio" aria-checked="true" data-k="sample"><span class="fa">نمونه بگیرم.</span><span class="en">Get a sample.</span><i class="dot"></i></button>
+          <button class="opt" type="button" role="radio" aria-checked="false" data-k="price"><span class="fa">قیمت بگیرم.</span><span class="en">Get a price.</span><i class="dot"></i></button>
+          <button class="opt" type="button" role="radio" aria-checked="false" data-k="dealer"><span class="fa">نماینده شوم.</span><span class="en">Become a dealer.</span><i class="dot"></i></button>
+        </div>
+      </div>
+      <p class="want-sub"><span class="fa">در ساعت کاری معمولاً همان روز با شما تماس می‌گیریم. سؤال فنی فوری دارید؟ در واتساپ بپرسید.</span><span class="en">During working hours we usually call back the same day. For a quick technical question, message us on WhatsApp.</span></p>
+    </div>
+    <div class="wwrap rv">
+     <div class="cglow" aria-hidden="true"><i></i><i></i><i></i></div>
+     <div class="wcard" id="wcard">
+      <i class="wedge" aria-hidden="true"></i>
+      <div class="ph" id="wph"></div>
+      <div class="in">
+        <h3 id="wTitle"></h3>
+        <p id="wText"></p>
+        <form id="form" novalidate>
+          <input type="hidden" id="fIntent" name="intent" value="sample">
+          <div class="fgrid">
+            <div class="f half"><label for="fName"><span class="fa">نام و نام خانوادگی</span><span class="en">Full name</span></label><input id="fName" name="name" autocomplete="name" required><span class="err" hidden></span></div>
+            <div class="f half"><label for="fCo"><span class="fa">نام شرکت</span><span class="en">Company</span></label><input id="fCo" name="company" autocomplete="organization"></div>
+            <div class="f half ph-f"><label for="fPhone"><span class="fa">شماره تماس</span><span class="en">Phone</span></label><input id="fPhone" name="phone" type="tel" class="ltr" autocomplete="tel" inputmode="tel" required placeholder="0912 000 0000"><span class="err" hidden></span></div>
+            <div class="f half" data-for="dealer" hidden><label for="fCity"><span class="fa">در کدام شهر فعالید؟</span><span class="en">City or province</span></label><input id="fCity" name="city"></div>
+            <div class="f half" data-for="price dealer" hidden><label for="fVol"><span class="fa">حجم ماهانه، به تن</span><span class="en">Monthly volume (tonnes)</span></label><input id="fVol" name="volume" class="ltr" inputmode="decimal"></div>
+            <div class="f" data-for="sample price"><label for="fProd"><span class="fa">کدام محصول؟</span><span class="en">Product</span></label><select id="fProd" name="product"></select></div>
+            <div class="f"><label for="fMsg"><span class="fa">چه تولید می‌کنید؟</span><span class="en">What do you make?</span></label><textarea id="fMsg" name="message" data-attrs="placeholder" data-placeholder-fa="مثلاً: نایلون خرید HDPE با ۲ خط بادی" data-placeholder-en="e.g. HDPE shopping bags, 2 blown-film lines"></textarea></div>
+          </div>
+          <button class="pill pill-k" type="submit"><span class="fa">درخواست را بفرستید</span><span class="en">Send request</span><svg class="ic ar"><use href="#i-arr"/></svg></button>
+          <p class="privacy"><span class="fa">اطلاعات شما فقط برای جواب دادن به همین درخواست استفاده می‌شود.</span><span class="en">We only use your details to answer this request.</span></p>
+        </form>
+        <div class="done" id="done" hidden>
+          <h4><i><svg class="ic"><use href="#i-check"/></svg></i><span id="doneT"></span></h4>
+          <p id="doneP" class="done-p"></p>
+          <pre id="doneTxt"></pre>
+          <div class="row">
+            <button class="pill pill-k" type="button" id="copyReq"><svg class="ic"><use href="#i-copy"/></svg><span class="cl"><span class="fa">کپی متن درخواست</span><span class="en">Copy request</span></span></button>
+            <a class="pill pill-o" id="mailReq" href="mailto:Sales@polychemmb.com"><span class="fa">باز کردن ایمیل</span><span class="en">Open email app</span></a>
+          </div>
+          <button class="clink" type="button" id="again"><span class="fa">یک درخواست دیگر</span><span class="en">New request</span><i class="circ"><svg class="ic ar"><use href="#i-arr"/></svg></i></button>
+        </div>
+        <div class="direct"><span><span class="fa">یا مستقیم ایمیل بزنید:</span><span class="en">Or email us directly:</span></span><span class="mail" id="salesMail">Sales@polychemmb.com</span><button class="copy" type="button" data-copy="Sales@polychemmb.com"><svg class="ic"><use href="#i-copy"/></svg><span class="cl"><span class="fa">کپی</span><span class="en">Copy</span></span></button></div>
+      </div>
+     </div>
+    </div>
+  </div>
+</section>
+</main>
+<section class="band" data-nav="light">
+  <div class="wrap band-in">
+    <h2 class="d h2 rv">
+      <span class="fa"><span>گرید مناسب خط شما</span><span class="mute">فقط یک تماس فاصله دارد.</span></span>
+      <span class="en"><span>The right grade for your line</span><span class="mute">is one call away.</span></span>
+    </h2>
+    <div class="row rv" style="--d:.1s">
+      <a class="pill pill-k" href="#contact"><span class="fa">نمونه بگیرید</span><span class="en">Request a sample</span><svg class="ic ar"><use href="#i-arr"/></svg></a>
+      <a class="pill pill-o" href="https://wa.me/989144605066" target="_blank" rel="noopener"><span class="fa">پیام در واتساپ</span><span class="en">WhatsApp sales</span></a>
+    </div>
+  </div>
+</section>
+<footer class="foot dark" data-nav="dark">
+  <img class="foot-art" src="assets/img/footer-drawing.webp" alt="" loading="lazy" width="1800" height="990">
+  <div class="wrap foot-in">
+    <div class="foot-top foot-5">
+      <div class="foot-brand">
+        <img src="assets/img/logo-white-s.png" alt="Polychem" width="520" height="112" loading="lazy">
+        <p><span class="fa">پلیمر شیمی ارس (پلیکم)؛ از سال ۱۳۹۴ در منطقه آزاد ارس مستربچ فیلر، رنگ و افزودنی و کامپاند پلیمری می‌سازیم.</span><span class="en">Polymer Shimi Aras Co. (Polychem) makes filler, color and additive masterbatch and polymer compounds in the Aras Free Zone, since 2015.</span></p>
+      </div>
+      <div>
+        <h4><span class="fa">محصولات</span><span class="en">Products</span></h4>
+        <a class="fl" href="products.html?f=filler"><span class="fa">فیلر</span><span class="en">Filler</span></a><a class="fl" href="products.html?f=color"><span class="fa">رنگ</span><span class="en">Color</span></a><a class="fl" href="products.html?f=additive"><span class="fa">افزودنی</span><span class="en">Additive</span></a><a class="fl" href="products.html?f=compound"><span class="fa">کامپاند</span><span class="en">Compound</span></a><a class="fl" href="polybuy.html"><span class="fa">پورتال مشتریان</span><span class="en">Customer portal</span></a>
+      </div>
+      <div>
+        <h4><span class="fa">شرکت</span><span class="en">Company</span></h4>
+        <a class="fl" href="about.html"><span class="fa">درباره ما</span><span class="en">About us</span></a><a class="fl" href="news.html"><span class="fa">اخبار</span><span class="en">News</span></a><a class="fl" href="articles.html"><span class="fa">مقالات</span><span class="en">Insights</span></a><a class="fl" href="careers.html"><span class="fa">همکاری با ما</span><span class="en">Careers</span></a><a class="fl" href="suppliers.html"><span class="fa">تأمین‌کنندگان</span><span class="en">Suppliers</span></a><a class="fl" href="contact.html"><span class="fa">تماس با ما</span><span class="en">Contact</span></a>
+      </div>
+      <div>
+        <h4><span class="fa">تماس</span><span class="en">Contact</span></h4>
+        <a class="fl ltr" href="tel:+982122898979">021 2289 8979</a>
+        <a class="fl ltr" href="tel:+989144605066">0914 460 5066</a>
+        <span class="fl ltr" style="user-select:all">Sales@polychemmb.com</span>
+        <span class="fl ltr" style="user-select:all">info@polychemmb.com</span>
+        <p class="addr"><span class="fa">شنبه تا چهارشنبه، ۸ صبح تا ۵ عصر<br>پنجشنبه و جمعه، ۸ صبح تا ۴ عصر</span><span class="en">Sat–Wed 08:00–17:00<br>Thu–Fri 08:00–16:00</span></p>
+      </div>
+      <div>
+        <h4><span class="fa">نشانی</span><span class="en">Addresses</span></h4>
+        <p class="addr" style="margin-top:0"><span class="fa"><b>دفتر تهران</b><br>خیابان شریعتی، بالاتر از میرداماد، کوچه منظرنژاد، ساختمان یاس، پلاک ۴۵</span><span class="en"><b>Tehran office</b><br>Yas Building No. 45, Manzar Nejad St, Shariati St (above Mirdamad)</span></p>
+        <p class="addr"><span class="fa"><b>کارخانه</b><br>منطقه آزاد ارس، جلفا، شهرک صنعتی فاز ۲، خیابان C1 جنوبی، قطعه ۴۳۷ و ۴۳۸</span><span class="en"><b>Factory</b><br>Aras Free Zone, Jolfa, Industrial Town Phase 2, C1 South St, plots 437 &amp; 438</span></p>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span><span class="fa">© ۱۴۰۵ پلیمر شیمی ارس. همه حقوق محفوظ است.</span><span class="en">© 2026 Polymer Shimi Aras Co. All rights reserved.</span></span>
+      <div class="social">
+        <a href="https://www.instagram.com/polychemmb/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.linkedin.com/company/polychem-turkey" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://wa.me/989144605066" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<nav class="qc" id="qc" aria-label="تماس سریع" data-attrs="aria-label" data-aria-label-fa="تماس سریع" data-aria-label-en="Quick contact">
+  <span class="qc-t"><span class="fa">سؤالی دارید؟</span><span class="en">Questions?</span></span>
+  <a class="qc-s" href="#contact" data-intent="sample"><span class="fa">نمونه رایگان بگیرید</span><span class="en">Get a free sample</span></a>
+  <a class="qc-w" href="https://wa.me/989144605066" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg><span class="fa">واتساپ</span><span class="en">WhatsApp</span></a>
+</nav>
+<script>
+(function(){
+'use strict';
+var D=document,H=D.documentElement,$=function(s,r){return (r||D).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||D).querySelectorAll(s))};
+var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var L=H.lang==='en'?'en':'fa';
+var FORM_ENDPOINT='';
+var SALES='Sales@polychemmb.com';
+var faNum=function(s){return String(s).replace(/\d/g,function(d){return '۰۱۲۳۴۵۶۷۸۹'[d]})};
+function t2(f,e){return {fa:f,en:e}}
+var FAM={filler:t2('فیلر','Filler'),color:t2('رنگ','Color'),additive:t2('افزودنی','Additive'),compound:t2('کامپاند','Compound')};
+var P=[
+ {code:'POLYFILL 1300 EWA',fam:'filler',img:'p-1300.webp',app:t2('سفره یکبار مصرف و فیلم بسته‌بندی','Tablecloth & packaging film'),
+  desc:t2('مستربچ فیلر با ۸۲٪ کربنات کلسیم، مخصوص سفره یکبار مصرف و فیلم بسته‌بندی. حالا که پلی‌اتیلن کم است، سهم بزرگی از آن را برایتان جایگزین می‌کند.','Filler masterbatch with 82% calcium carbonate, made for disposable tablecloth and packaging film. While PE is short, it replaces a large share of the polymer.'),
+  hl:['82%',t2('کربنات کلسیم','calcium carbonate')],
+  sp:[[t2('کربنات کلسیم','CaCO₃'),'82%'],[t2('دوز · فیلم بسته‌بندی','Dosage · packaging film'),'5–40%'],[t2('دوز · نایلون خرید','Dosage · shopping bags'),'20–50%'],[t2('دوز · لمینیت و پوشش','Dosage · lamination'),'5–30%']]},
+ {code:'DRYCHEM 70',fam:'additive',img:'a-film.webp',app:t2('فیلم با فیلر یا مواد بازیافتی','Film with filler or recycled resin'),
+  desc:t2('جاذب رطوبت. فیلر و مواد بازیافتی رطوبت دارند و همین رطوبت در فیلم حباب و سوراخ درست می‌کند. DRYCHEM 70 رطوبت را همان موقع ذوب جذب می‌کند؛ فیلم صاف درمی‌آید و دیگر به خشک‌کن جداگانه نیازی ندارید.','Desiccant masterbatch. Filler and recycled resin carry moisture that shows up as bubbles and holes in film. DRYCHEM 70 absorbs it during melting, so the film stays smooth and you don’t need a separate dryer.'),
+  hl:['H<sub>2</sub>O',t2('در مرحله ذوب جذب می‌شود','absorbed during melting')],
+  sp:[[t2('نوع','Type'),t2('جاذب رطوبت','Desiccant')],[t2('برگه فنی','Data sheet'),t2('به درخواست','On request')]]},
+ {code:'POLYFIL F700',fam:'compound',img:'p-f700.webp',app:t2('نایلون خرید و فیلم بادی HDPE','Shopping bags & HDPE blown film'),
+  desc:t2('کامپاند HDPE برای فیلم بادی؛ از کیسه خرید و دسته‌دار تا فیلم بسته‌بندی مواد غذایی و کیسه زباله.','HDPE blown-film compound for shopping and T-shirt bags, food-contact film and garbage bags.'),
+  hl:['1000+',t2('ساعت مقاومت ESCR','hours ESCR')],
+  sp:[['MFI (190°C/5 kg)','0.19 g/10 min'],[t2('چگالی','Density'),'0.952 g/cm³'],['ESCR','>1000 h'],[t2('دمای مذاب','Melt temperature'),'190–210 °C'],[t2('نسبت دمش (BUR)','Blow-up ratio'),'3–5'],[t2('بسته‌بندی','Packing'),t2('کیسه ۲۵ کیلوگرمی','25 kg bags')]]},
+ {code:'SLIPCHEM E178',fam:'additive',img:'p-slip.webp',app:t2('فیلم بادی، CPP و لمینیت','Blown film, CPP & laminates'),
+  desc:t2('مستربچ اسلیپ با ۲۸٪ ماده مؤثر. سطح فیلم را لغزنده می‌کند تا لایه‌ها به هم نچسبند و کیسه راحت باز شود. مناسب فیلم LDPE، LLDPE و HDPE، CPP، لمینیت، فیلم کشاورزی و شرینک.','Slip masterbatch with 28% active content. Lowers surface friction so film layers don’t stick and open easily. For LDPE, LLDPE and HDPE blown film, CPP, laminates, agricultural and shrink film.'),
+  hl:['28%',t2('ماده مؤثر اسلیپ','active slip agent')],
+  sp:[[t2('ماده مؤثر','Active content'),'28%'],[t2('دوز مصرف','Dosage'),'0.5–1.5%']]},
+ {code:'CALCICHEM 110 FRF',fam:'filler',img:'p-110.webp',app:t2('فیلم، طناب، رافیا و تزریق','Film, rope, raffia & injection'),
+  desc:t2('فیلر همه‌کاره با ۸۰٪ کربنات کلسیم؛ برای فیلم، طناب، رافیا و قطعات تزریقی.','All-round filler masterbatch with 80% calcium carbonate for film, rope, raffia and injection parts.'),
+  hl:['80%',t2('کربنات کلسیم','calcium carbonate')],
+  sp:[[t2('کربنات کلسیم','CaCO₃'),'80%'],[t2('کاربرد','Uses'),t2('فیلم، طناب، رافیا، تزریق','Film, rope, raffia, injection')]]},
+ {code:'CALCICHEM 275 PM',fam:'filler',img:'p-275.webp',app:t2('فیلم BOPP، CPP و OPP','BOPP, CPP & OPP film'),
+  desc:t2('فیلر ریزدانه با ۷۵٪ ماده معدنی و ذرات d50 حداکثر ۲ میکرون؛ برای فیلم‌های نازک پلی‌پروپیلن.','Fine filler with 75% mineral and a d50 of 2 µm or less, for thin oriented and cast PP film.'),
+  hl:['≤2 µm',t2('اندازه ذره d50','d50 particle size')],
+  sp:[[t2('ماده معدنی','Mineral'),'75%'],[t2('اندازه ذره d50','d50'),'≤ 2 µm'],[t2('فیلم','Film'),'BOPP · CPP · OPP']]},
+ {code:'CALCICHEM 126 FP',fam:'filler',img:'p-126.webp',app:t2('محصولات پلی‌پروپیلن','Polypropylene products'),
+  desc:t2('مستربچ فیلر مخصوص پلی‌پروپیلن، با ۸۰٪ کربنات کلسیم.','Filler masterbatch for polypropylene, with 80% calcium carbonate.'),
+  hl:['80%',t2('کربنات کلسیم برای PP','CaCO₃ for PP')],
+  sp:[[t2('کربنات کلسیم','CaCO₃'),'80%'],[t2('پلیمر','Polymer'),'PP']]},
+ {code:'RAFCOLOR 1560',fam:'color',img:'p-rafcolor.webp',app:t2('رافیا، گونی بافته و نخ CF/BCF','Raffia, woven bags & CF/BCF yarn'),
+  desc:t2('مستربچ سفید پلی‌پروپیلن با ۶۰٪ مواد معدنی و دی‌اکسید تیتانیوم؛ برای رافیا و نخی که باید سفید و پرپوشش باشد.','PP white masterbatch with 60% mineral and TiO₂ for bright, opaque raffia and yarn.'),
+  hl:['60%',t2('مواد معدنی و TiO₂','mineral + TiO₂')],
+  sp:[[t2('مواد معدنی و TiO₂','Mineral + TiO₂'),'60%'],[t2('پلیمر','Polymer'),'PP'],[t2('کاربرد','Uses'),t2('رافیا، گونی، نخ CF/BCF','Raffia, sacks, CF/BCF yarn')]]},
+ {code:'UVCHEM MB-R18',fam:'additive',img:'p-uv.webp',app:t2('رافیا و پارچه بافته','Raffia & woven fabric'),
+  desc:t2('ترکیب HALS و جاذب UV برای محصولی که زیر آفتاب می‌ماند. بعد از ۵۰۰ ساعت آزمون QUV هنوز بیش از ۹۰٪ استحکام کششی‌اش را دارد.','HALS plus UV absorber for products that live in the sun. Keeps over 90% of tensile strength after 500 hours of QUV testing.'),
+  hl:['90%+',t2('استحکام باقی‌مانده بعد از ۵۰۰ ساعت QUV','strength kept after 500 h QUV')],
+  sp:[[t2('سیستم','System'),'HALS + UV absorber'],[t2('دوز مصرف','Dosage'),'1%'],[t2('آفتاب شدید','Strong sun'),'1.5–2%'],[t2('حفظ استحکام','Tensile retention'),'>90% · 500 h QUV']]},
+ {code:'ROTOCHEM 0955W',fam:'compound',img:'p-955w.webp',app:t2('مخزن آب روتومولدینگ','Rotomolded water tanks'),
+  desc:t2('کامپاند سفید روتومولدینگ بر پایه کوپلیمر MDPE با ۲٪ دی‌اکسید تیتانیوم روتیل؛ برای مخزن آب و مخازن ذخیره. به‌صورت پودر تحویل می‌شود.','White rotomolding compound on an MDPE copolymer with 2% rutile TiO₂, for water and storage tanks. Supplied as powder.'),
+  hl:['700%+',t2('ازدیاد طول','elongation')],
+  sp:[['MFI','3.5 ± 0.5 g/10 min'],[t2('چگالی','Density'),'0.937–0.945 g/cm³'],['ESCR','200 h'],[t2('سختی Shore D','Shore D'),'65'],[t2('ازدیاد طول','Elongation'),'>700%'],[t2('مدول خمشی','Flexural modulus'),'650 MPa'],[t2('بسته‌بندی','Packing'),t2('پودر، کیسه ۲۰ کیلوگرمی','Powder, 20 kg bags')],[t2('ماندگاری','Shelf life'),t2('۱۸ ماه','18 months')]]},
+ {code:'ROTOCHEM 0955B',fam:'compound',img:'p-955b.webp',app:t2('مخزن آب آبی','Blue water tanks'),
+  desc:t2('همان 0955W، این بار آبی؛ برای مخزن‌های آب روتومولدینگ.','The 0955W compound in blue, for rotomolded water tanks.'),
+  hl:['65',t2('سختی Shore D','Shore D hardness')],
+  sp:[['MFI','3.5 ± 0.5 g/10 min'],[t2('چگالی','Density'),'0.937–0.945 g/cm³'],[t2('سختی Shore D','Shore D'),'65'],[t2('بسته‌بندی','Packing'),t2('پودر، کیسه ۲۰ کیلوگرمی','Powder, 20 kg bags')]]},
+ {code:'HDCHEM 4760',fam:'compound',img:'p-hdchem.webp',isNew:1,app:t2('بطری و گالن بادی','Blow-moulded bottles & cans'),
+  desc:t2('تازه‌ترین محصول ما: کامپاند بادی (Blow Molding) برای بطری، گالن و ظروف پلاستیکی.','Our newest launch: a blow-moulding compound for bottles, jerrycans and containers.'),
+  hl:['0.954',t2('چگالی، g/cm³','density, g/cm³')],
+  sp:[['MFI (5 kg)','1.2 g/10 min'],[t2('چگالی','Density'),'0.954 g/cm³'],[t2('سختی Shore D','Shore D'),'62']]}
+];
+var NEWS=[
+ {img:'n-award.webp',href:'news-polychem-aras-top-industrial-unit-achievement-2026.html',cat:'co',d:t2('۱۰ تیر ۱۴۰۵','1 Jul 2026'),t:t2('پلیکم واحد صنعتی برتر منطقه شد','Polychem named the region’s top industrial unit')},
+ {img:'n-tabriz-visit.webp',href:'news-official-visit-engineer-parnian-tabriz-plast-2025.html',cat:'ev',d:t2('۲۶ آذر ۱۴۰۴','17 Dec 2025'),t:t2('بازدید رئیس سازمان صمت آذربایجان شرقی از غرفه پلیکم در تبریز پلاست','East Azerbaijan’s industry chief visits our Tabriz Plast booth')},
+ {img:'n-tabriz-plast.webp',href:'news-tabriz-plast-2025.html',cat:'ev',d:t2('۲۵ آذر ۱۴۰۴','16 Dec 2025'),t:t2('حضور پلیکم در بیست‌ودومین نمایشگاه تبریز پلاست','Polychem at the 22nd Tabriz Plast exhibition')},
+ {img:'n-eurasia.webp',href:'news-plast-eurasia-2025.html',cat:'ev',d:t2('۱۲ آذر ۱۴۰۴','3 Dec 2025'),t:t2('پلیکم در نمایشگاه Plast Eurasia استانبول ۲۰۲۵','Polychem at Plast Eurasia Istanbul 2025')},
+ {img:'n-bank.webp',href:'news-visit-of-the-ceo-of-bank-of-industry.html',cat:'co',d:t2('۳ آذر ۱۴۰۴','24 Nov 2025'),t:t2('بازدید مدیرعامل بانک صنعت و معدن از کارخانه پلیکم','Bank of Industry and Mine CEO visits the plant')},
+ {img:'n-report.webp',href:'news-global-polypropylene-and-composites-market-report-2032.html',cat:'co',d:t2('۱۰ آبان ۱۴۰۴','1 Nov 2025'),t:t2('نگاهی به بازار پلی‌پروپیلن','Polypropylene market report')}
+];
+var NCAT={all:t2('همه','All'),ev:t2('نمایشگاه‌ها','Exhibitions'),co:t2('شرکت و بازار','Company & market')};
+var INT={
+ sample:{img:'p-955w-2.webp',t:t2('یک نمونه بگیرید و روی خط خودتان امتحان کنید','A sample to trial on your own line'),p:t2('بگویید چه تولید می‌کنید؛ گرید مناسب را پیشنهاد می‌دهیم و نمونه را برایتان می‌فرستیم.','Tell us what you make. We’ll suggest the right grade and send you a sample.'),l:t2('درخواست نمونه','Sample request')},
+ price:{img:'p-275.webp',t:t2('قیمت روز، متناسب با حجم شما','Today’s price for your volume'),p:t2('گرید و مصرف ماهانه‌تان را بنویسید تا پیش‌فاکتور را برایتان بفرستیم.','Give us the grade and your monthly volume and we’ll send a quote.'),l:t2('استعلام قیمت','Price request')},
+ dealer:{img:'n-tabriz-plast.webp',t:t2('نماینده پلیکم در شهر خودتان شوید','Represent Polychem in your region'),p:t2('در پخش مواد پلیمری فعالید؟ شهر و حجم فروش‌تان را بنویسید تا تیم فروش با شما تماس بگیرد.','If you distribute polymer materials, tell us your city and volume and our sales team will call you.'),l:t2('درخواست نمایندگی','Dealer request')}
+};
+var UI={
+ all:t2('همه','All'), isNew:t2('جدید','New'),
+ sample:t2('نمونه می‌خواهم','Get a sample'), tds:t2('برگه فنی و قیمت','Data sheet & price'),
+ pick:t2('یک گرید انتخاب کنید','Choose a grade'), notsure:t2('هنوز مطمئن نیستم','Not sure yet'),
+ req:t2('این قسمت را پر کنید.','This field is required.'), badphone:t2('شماره را کامل بنویسید؛ مثلاً 0912 000 0000.','Enter the full number, e.g. 0912 000 0000.'),
+ doneT:t2('درخواست شما آماده است','Your request is ready'),
+ doneP:t2('این نسخه پیش‌نمایش هنوز به سرور وصل نیست. متن را کپی کنید و به Sales@polychemmb.com بفرستید، یا دکمه ایمیل را بزنید.','This preview isn’t connected to a server yet. Copy the text and send it to Sales@polychemmb.com, or use the email button.'),
+ sentT:t2('درخواست‌تان به دست ما رسید','Request sent'), sentP:t2('در ساعات کاری با شما تماس می‌گیریم.','We’ll call you during working hours.'),
+ copied:t2('کپی شد','Copied'),
+ title:t2('پلیکم | مستربچ و کامپاند','Polychem | Masterbatch & Compounds'),
+ F:{name:t2('نام','Name'),company:t2('شرکت','Company'),phone:t2('تلفن','Phone'),product:t2('محصول','Product'),city:t2('شهر','City'),volume:t2('حجم ماهانه (تن)','Monthly volume (t)'),message:t2('توضیحات','Details')}
+};
+var tx=function(o){return o==null?'':(typeof o==='string'?o:o[L])};
+var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+var ARR='<svg class="ic ar"><use href="#i-arr"/></svg>';
+var desk=function(){return innerWidth>=810};
+var smooth=!RM&&matchMedia('(pointer:fine)').matches;
+var tgt=scrollY,cur=scrollY,running=false,last=0,locked=false;
+function maxY(){return D.documentElement.scrollHeight-innerHeight}
+function loop(now){var dt=Math.min(64,now-(last||now-16.67));last=now;var a=1-Math.pow(.9,dt/16.67);cur+=(tgt-cur)*a;if(Math.abs(tgt-cur)<.5)cur=tgt;scrollTo(0,cur);if(cur!==tgt&&running)requestAnimationFrame(loop);else{running=false;last=0}}
+function run(){if(!running){running=true;last=0;requestAnimationFrame(loop)}}
+function scrollToY(y){y=Math.max(0,Math.min(maxY(),y));if(!smooth){scrollTo({top:y,behavior:RM?'auto':'smooth'});return}if(!running)cur=scrollY;tgt=y;run()}
+if(smooth){
+ addEventListener('wheel',function(e){
+  if(e.ctrlKey||locked)return;
+  if(Math.abs(e.deltaX)>Math.abs(e.deltaY))return;
+  if(e.target.closest&&e.target.closest('textarea,select,.done pre,.menu'))return;
+  e.preventDefault();
+  var d=e.deltaY*(e.deltaMode===1?40:e.deltaMode===2?innerHeight:1);
+  if(!running){cur=scrollY;tgt=scrollY}
+  tgt=Math.max(0,Math.min(maxY(),tgt+d));run();
+ },{passive:false});
+ addEventListener('scroll',function(){if(running&&Math.abs(scrollY-cur)>4){running=false;tgt=cur=scrollY}},{passive:true});
+}
+D.addEventListener('click',function(e){
+ var a=e.target.closest('a[href^="#"]');if(!a)return;
+ var id=a.getAttribute('href').slice(1);var el=id==='top'?D.body:D.getElementById(id);if(!el)return;
+ e.preventDefault();
+ if(a.dataset.filter)setFilter(a.dataset.filter);
+ if(a.dataset.pick)pickProduct(a.dataset.pick,a.dataset.intent);
+ else if(a.dataset.intent){setIntent(a.dataset.intent);form.hidden=false;done.hidden=true}
+ closeMenu();
+ var y=id==='top'?0:el.getBoundingClientRect().top+scrollY-(id==='contact'||id==='products'?-40:0);
+ scrollToY(y);
+});
+function setAttrs(){$$('[data-attrs]').forEach(function(el){el.dataset.attrs.split(',').forEach(function(a){var v=el.getAttribute('data-'+a+'-'+L);if(v!=null)el.setAttribute(a,v)})})}
+function setLang(l){
+ L=l;H.lang=l;H.dir=l==='fa'?'rtl':'ltr';
+ try{localStorage.setItem('pc-lang2',l)}catch(e){}
+ try{history.replaceState(null,'','#'+l)}catch(e){}
+ D.title=tx(UI.title);setAttrs();
+ renderChips();renderProducts();renderNews();renderSelect();setIntent(intent);
+ $$('.n[data-fa]').forEach(function(el){if(el.dataset.done)setNum(el)});
+ calc(true);
+ if(reach)reach.render();
+}
+$$('#langBtn,[data-lang-toggle]').forEach(function(b){b.addEventListener('click',function(){setLang(L==='fa'?'en':'fa')})});
+var nav=$('#nav'),secs=$$('[data-nav]'),links=$$('.nav-links a'),mainSecs=$$('main>section[id]'),lastY=scrollY,menuOpen=false;
+function navTone(){
+ var y=scrollY,probe=(nav.offsetHeight||70)/2,tone='light';
+ for(var i=0;i<secs.length;i++){var r=secs[i].getBoundingClientRect();if(r.top<=probe&&r.bottom>probe){tone=secs[i].dataset.nav;break}}
+ if(menuOpen)tone='light';
+ nav.classList.toggle('light',tone==='light');nav.classList.toggle('solid',tone==='dark');
+ if(!menuOpen){if(y>lastY+4&&y>140)nav.classList.add('hide');else if(y<lastY-4||y<140)nav.classList.remove('hide')}
+ lastY=y;
+ var curId='';mainSecs.forEach(function(s){var r=s.getBoundingClientRect();if(r.top<innerHeight*.4&&r.bottom>innerHeight*.4)curId=s.id});
+ links.forEach(function(a){a.classList.toggle('cur',a.getAttribute('href')==='#'+curId)});
+}
+var menu=$('#menu'),mbtn=$('#menuBtn'),scrim=$('#scrim');
+function openMenu(){menuOpen=true;menu.classList.add('open');scrim.classList.add('on');nav.classList.add('menu-open');nav.classList.remove('hide');mbtn.setAttribute('aria-expanded','true');menu.setAttribute('aria-hidden','false');$('.mb-l',mbtn).hidden=true;$('.mb-c',mbtn).hidden=false;locked=true;navTone();var f=$('.mi',menu);if(f)f.focus({preventScroll:true})}
+function closeMenu(){if(!menuOpen)return;menuOpen=false;menu.classList.remove('open');scrim.classList.remove('on');nav.classList.remove('menu-open');mbtn.setAttribute('aria-expanded','false');menu.setAttribute('aria-hidden','true');$('.mb-l',mbtn).hidden=false;$('.mb-c',mbtn).hidden=true;locked=false;navTone()}
+mbtn.addEventListener('click',function(){menuOpen?closeMenu():openMenu()});
+scrim.addEventListener('click',closeMenu);
+D.addEventListener('keydown',function(e){if(e.key==='Escape'&&menuOpen){closeMenu();mbtn.focus()}});
+addEventListener('resize',function(){if(innerWidth>=1200)closeMenu()});
+var hero=$('#hero'),slides=$$('.slide'),tabs=$$('.tab'),hi=0,DUR=6500;
+function heroLate(){$$('.slide img[data-src]').forEach(function(im){im.src=im.dataset.src;im.removeAttribute('data-src')})}
+if(D.readyState==='complete')setTimeout(heroLate,200);else addEventListener('load',function(){setTimeout(heroLate,200)});
+hero.style.setProperty('--dur',DUR+'ms');
+function go(i){if(i===hi)return;slides[hi].classList.remove('on');tabs[hi].classList.remove('on');tabs[hi].setAttribute('aria-selected','false');hi=i;slides[i].classList.add('on');var t=tabs[i];void t.offsetWidth;t.classList.add('on');t.setAttribute('aria-selected','true')}
+tabs.forEach(function(t,i){t.addEventListener('click',function(){go(i)});$('.bar b',t).addEventListener('animationend',function(){if(t.classList.contains('on'))go((hi+1)%slides.length)})});
+var heroVis=true;function heroPause(){hero.classList.toggle('paused',RM||D.hidden||!heroVis)}
+D.addEventListener('visibilitychange',heroPause);
+if('IntersectionObserver' in window)new IntersectionObserver(function(es){heroVis=es[0].isIntersecting;heroPause()}).observe(hero);
+heroPause();
+requestAnimationFrame(function(){requestAnimationFrame(function(){H.classList.add('ready')})});
+function fmtN(v,plain){return plain?String(Math.round(v)):Math.round(v).toLocaleString('en-US')}
+function setNum(el,shown){
+ var to=+el.dataset[L],suf=el.dataset.suf||'',plain=el.hasAttribute('data-plain');
+ el.innerHTML='<span class="cu"><span class="g">'+fmtN(to,plain)+suf+'</span><span class="c">'+fmtN(shown==null?to:shown,plain)+suf+'</span></span>';
+ return $('.c',el);
+}
+function countUp(el,delay){
+ var to=+el.dataset[L],suf=el.dataset.suf||'',plain=el.hasAttribute('data-plain');el.dataset.done=1;
+ if(RM){setNum(el);return}
+ var c=setNum(el,0),t0=performance.now()+delay,dur=1500;
+ (function f(now){var p=Math.min(1,Math.max(0,(now-t0)/dur)),e=1-Math.pow(1-p,4);c.textContent=fmtN(to*e,plain)+suf;if(p<1)requestAnimationFrame(f)})(performance.now());
+}
+$$('.d.h2.rv').forEach(function(h){if(h.classList.contains('run'))return;h.classList.add('lr');
+ $$('.fa,.en',h).forEach(function(lang){var k=0;Array.prototype.forEach.call(lang.children,function(ln){var li=D.createElement('span');li.className='li';li.style.setProperty('--k',k++);while(ln.firstChild)li.appendChild(ln.firstChild);ln.appendChild(li);ln.classList.add('lm')})});
+});
+var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var el=e.target;el.classList.add('in');io.unobserve(el);
+ if(el.id==='giant')calc(false,true);
+})},{rootMargin:'0px 0px -10% 0px',threshold:.01}):null;
+if(!desk())$$('.op').forEach(function(o){o.classList.add('rv')});
+if(io){$$('.rv').forEach(function(el){io.observe(el)});io.observe($('#giant'))}
+else{$$('.rv').forEach(function(el){el.classList.add('in')})}
+function wrapWords(root){var out=[],tw=D.createTreeWalker(root,NodeFilter.SHOW_TEXT),n,list=[];while((n=tw.nextNode()))list.push(n);
+ list.forEach(function(t){var f=D.createDocumentFragment();t.nodeValue.split(/(\s+)/).forEach(function(part){if(!part)return;if(/^\s+$/.test(part)){f.appendChild(D.createTextNode(part));return}var w=D.createElement('span');w.className='w';w.textContent=part;f.appendChild(w);out.push(w)});t.parentNode.replaceChild(f,t)});
+ return out}
+var stmt=$('.statement'),stW=[wrapWords($('.fa',stmt)),wrapWords($('.en',stmt))],stK=[-1,-1];
+var logos=$('#logos');
+if(!RM&&H.classList.contains('motion')){var track=$('.lg-track',logos),one=track.innerHTML;for(var k=0;k<2;k++){var tmp=D.createElement('div');tmp.innerHTML=one;$$('.lg',tmp).forEach(function(c){c.setAttribute('aria-hidden','true');$('img',c).alt='';track.appendChild(c)})}logos.classList.add('marq')}
+var benches=$$('#terr .bench');
+var ops=$$('.op'),opT;
+function openOp(o){ops.forEach(function(x){x.classList.toggle('open',x===o);x.setAttribute('aria-expanded',x===o?'true':'false')})}
+ops.forEach(function(o){
+ o.addEventListener('mouseenter',function(){if(!desk())return;clearTimeout(opT);opT=setTimeout(function(){openOp(o)},90)});
+ o.addEventListener('mouseleave',function(){clearTimeout(opT)});
+ o.addEventListener('focusin',function(){if(desk())openOp(o)});
+ o.addEventListener('click',function(e){if(desk()&&!o.classList.contains('open')){e.preventDefault();e.stopPropagation();openOp(o)}},true);
+ o.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target===o){e.preventDefault();openOp(o)}});
+});
+var filter='all',openI=0,plist=$('#plist'),chips=$('#chips'),pvis=$('#pvis'),pcard=$('#pcard'),pimgs={},visI=-1;
+function renderChips(){
+ chips.innerHTML=['all','filler','color','additive','compound'].map(function(f){var n=f==='all'?P.length:P.filter(function(p){return p.fam===f}).length;return '<button type="button" class="chip'+(f===filter?' on':'')+'" data-f="'+f+'" aria-pressed="'+(f===filter)+'">'+(f==='all'?tx(UI.all):tx(FAM[f]))+'<span class="c num">'+n+'</span></button>'}).join('');
+}
+chips.addEventListener('click',function(e){var b=e.target.closest('.chip');if(b)setFilter(b.dataset.f)});
+function renderProducts(){
+ plist.innerHTML=P.map(function(p,i){
+  var vis=filter==='all'||p.fam===filter,op=i===openI;
+  return '<div class="prow'+(op?' open':'')+'" data-i="'+i+'"'+(vis?'':' hidden')+'>'+
+   '<button type="button" class="prow-h" id="ph'+i+'" aria-expanded="'+op+'" aria-controls="pb'+i+'"><i class="dot"></i><span class="code">'+p.code+(p.isNew?'<span class="new">'+tx(UI.isNew)+'</span>':'')+'</span><span class="app">'+esc(tx(p.app))+'</span><i class="pm"></i></button>'+
+   '<div class="prow-b" id="pb'+i+'" role="region" aria-labelledby="ph'+i+'"><div><div class="prow-c">'+
+    '<img class="m-img" src="assets/img/'+p.img+'" alt="" loading="lazy">'+
+    '<p>'+esc(tx(p.desc))+'</p>'+
+    '<dl class="spec">'+p.sp.map(function(s){return '<div><dt>'+esc(tx(s[0]))+'</dt><dd><bdi>'+esc(tx(s[1]))+'</bdi></dd></div>'}).join('')+'</dl>'+
+    '<div class="prow-act"><a class="pill pill-w" href="#contact" data-pick="'+p.code+'" data-intent="sample">'+tx(UI.sample)+ARR+'</a><a class="pill pill-o" href="'+pfile(p.code)+'">'+tx(t2('مشخصات کامل','Full specs'))+'</a></div>'+
+   '</div></div></div></div>';
+ }).join('');
+ if(openI>=0)showVis(openI,true);
+}
+plist.addEventListener('click',function(e){var h=e.target.closest('.prow-h');if(h)toggleRow(+h.parentNode.dataset.i)});
+plist.addEventListener('mouseover',function(e){var r=e.target.closest('.prow');if(r&&desk())showVis(+r.dataset.i)});
+plist.addEventListener('mouseleave',function(){if(openI>=0)showVis(openI)});
+function toggleRow(i){
+ openI=(openI===i)?(desk()?i:-1):i;
+ $$('.prow',plist).forEach(function(r){var on=+r.dataset.i===openI;r.classList.toggle('open',on);$('.prow-h',r).setAttribute('aria-expanded',on)});
+ if(openI>=0)showVis(openI);
+}
+function showVis(i,force){
+ if(i<0||(i===visI&&!force))return;visI=i;var p=P[i];
+ if(!pimgs[p.img]){var im=new Image();im.src='assets/img/'+p.img;im.alt='';im.decoding='async';pvis.insertBefore(im,pcard);pimgs[p.img]=im;void im.offsetWidth}
+ Object.keys(pimgs).forEach(function(k){pimgs[k].classList.toggle('on',k===p.img)});
+ var html='<div class="fam">'+esc(tx(FAM[p.fam]))+'</div><span class="code">'+p.code+'</span><div class="app">'+esc(tx(p.app))+'</div><div class="hl"><span class="num">'+p.hl[0]+'</span><span>'+esc(tx(p.hl[1]))+'</span></div>';
+ clearTimeout(pcard._t);
+ if(force){pcard.innerHTML=html;pcard.classList.remove('swap');return}
+ pcard.classList.add('swap');pcard._t=setTimeout(function(){pcard.innerHTML=html;pcard.classList.remove('swap')},220);
+}
+function setFilter(f){
+ filter=f;renderChips();
+ if(!(f==='all'||(openI>=0&&P[openI].fam===f))){openI=-1;P.some(function(p,i){if(p.fam===f){openI=i;return true}})}
+ renderProducts();
+}
+function pfile(c){return 'product-'+c.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'.html'}
+var rOut=$('#rOut'),rDose=$('#rDose'),giant=$('#giant'),shown=0,gAnim,gSeen=false;
+function fill(r){r.style.setProperty('--p',((r.value-r.min)/(r.max-r.min)*100)+'%')}
+function fmtG(v){return v>=100?String(Math.round(v)):v.toFixed(1)}
+function calc(instant,intro){
+ var o=+rOut.value,d=+rDose.value,v=o*d/100*.82;
+ $('#oOut').textContent=(L==='fa'?faNum(o)+' تن':o+' t');$('#oDose').textContent=(L==='fa'?faNum(d)+'٪':d+'%');
+ fill(rOut);fill(rDose);
+ cancelAnimationFrame(gAnim);
+ if(intro)gSeen=true;
+ if(instant||RM||!gSeen){shown=v;giant.textContent=fmtG(v);return}
+ var from=intro?0:shown,t0=performance.now(),dur=intro?1700:550;
+ (function f(now){var p=Math.min(1,Math.max(0,(now-t0)/dur)),e=1-Math.pow(1-p,4);shown=from+(v-from)*e;giant.textContent=fmtG(shown);if(p<1)gAnim=requestAnimationFrame(f)})(t0);
+}
+rOut.addEventListener('input',function(){calc()});rDose.addEventListener('input',function(){calc()});
+var ncat='all',cards=$('#cards'),ntabs=$('#ntabs');
+function renderNews(anim){
+ ntabs.innerHTML=Object.keys(NCAT).map(function(k){return '<button type="button" class="ntab'+(k===ncat?' on':'')+'" data-k="'+k+'" aria-pressed="'+(k===ncat)+'">'+tx(NCAT[k])+'</button>'}).join('');
+ var html=NEWS.filter(function(n){return ncat==='all'||n.cat===ncat}).slice(0,4).map(function(n){return '<a class="card" href="'+n.href+'"><div class="ph"><img src="assets/img/'+n.img+'" alt="" loading="lazy"></div><div class="meta"><span class="cat">'+tx(NCAT[n.cat])+'</span><span>'+tx(n.d)+'</span></div><h3><span>'+esc(tx(n.t))+'</span></h3></a>'}).join('');
+ if(!anim){cards.innerHTML=html;return}
+ cards.classList.add('out');setTimeout(function(){cards.innerHTML=html;cards.scrollLeft=0;cards.classList.remove('out')},300);
+}
+ntabs.addEventListener('click',function(e){var b=e.target.closest('.ntab');if(!b||b.dataset.k===ncat)return;ncat=b.dataset.k;renderNews(true)});
+var intent='sample',opts=$$('.opt'),wph=$('#wph'),wimgs={},form=$('#form'),done=$('#done');
+function setIntent(k){
+ intent=k;$('#fIntent').value=k;
+ opts.forEach(function(o){var on=o.dataset.k===k;o.classList.toggle('on',on);o.setAttribute('aria-checked',on)});
+ var it=INT[k];
+ if(!wimgs[it.img]){var im=new Image();im.src='assets/img/'+it.img;im.alt='';wph.appendChild(im);wimgs[it.img]=im;void im.offsetWidth}
+ Object.keys(wimgs).forEach(function(s){wimgs[s].classList.toggle('on',s===it.img)});
+ $('#wTitle').textContent=tx(it.t);$('#wText').textContent=tx(it.p);
+ $$('[data-for]',form).forEach(function(f){f.hidden=f.dataset.for.split(' ').indexOf(k)<0});
+ form.classList.toggle('solo',k==='sample');
+}
+opts.forEach(function(o){o.addEventListener('click',function(){setIntent(o.dataset.k)})});
+form.addEventListener('input',function(e){var t=e.target;if(t.getAttribute('aria-invalid')==='true'&&t.value.trim())setErr(t,'')});
+function renderSelect(){var s=$('#fProd'),v=s.value;s.innerHTML='<option value="">'+tx(UI.pick)+'</option>'+P.map(function(p){return '<option value="'+p.code+'">'+p.code+' — '+esc(tx(p.app))+'</option>'}).join('')+'<option value="?">'+tx(UI.notsure)+'</option>';s.value=v}
+function pickProduct(code,k){setIntent(k||'sample');form.hidden=false;done.hidden=true;$('#fProd').value=code}
+function setErr(inp,msg){var e=inp.parentNode.querySelector('.err');inp.setAttribute('aria-invalid',msg?'true':'false');if(e){e.textContent=msg||'';e.hidden=!msg}}
+form.addEventListener('submit',function(e){
+ e.preventDefault();
+ var name=$('#fName'),phone=$('#fPhone'),ok=true,first=null;
+ if(!name.value.trim()){setErr(name,tx(UI.req));ok=false;first=name}else setErr(name,'');
+ var digits=phone.value.replace(/[^\d۰-۹]/g,'');
+ if(!phone.value.trim()){setErr(phone,tx(UI.req));ok=false;first=first||phone}else if(digits.length<10){setErr(phone,tx(UI.badphone));ok=false;first=first||phone}else setErr(phone,'');
+ if(!ok){first.focus();return}
+ var data={};$$('input,select,textarea',form).forEach(function(f){if(f.name&&!f.closest('[hidden]'))data[f.name]=f.value.trim()});
+ var lines=[tx(INT[intent].l)];['name','company','phone','product','city','volume','message'].forEach(function(k){if(data[k])lines.push(tx(UI.F[k])+': '+(data[k]==='?'?tx(UI.notsure):data[k]))});
+ var body=lines.join('\n'),subj='['+tx(INT[intent].l)+'] '+(data.product&&data.product!=='?'?data.product+' · ':'')+(data.company||data.name);
+ if(FORM_ENDPOINT){
+  fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.assign({_subject:subj,lang:L},data))})
+   .then(function(r){if(!r.ok)throw 0;showDone(true,body,subj)}).catch(function(){showDone(false,body,subj)});
+ }else showDone(false,body,subj);
+});
+function showDone(sent,body,subj){
+ form.hidden=true;done.hidden=false;
+ $('#doneT').textContent=tx(sent?UI.sentT:UI.doneT);$('#doneP').textContent=tx(sent?UI.sentP:UI.doneP);
+ $('#doneTxt').textContent=body;$('#doneTxt').hidden=sent;$('.row',done).hidden=sent;
+ $('#mailReq').href='mailto:'+SALES+'?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);
+}
+$('#again').addEventListener('click',function(){form.reset();renderSelect();setIntent(intent);form.hidden=false;done.hidden=true;$('#fName').focus()});
+function copyText(txt,btn,el){
+ var l=btn.querySelector('.cl');
+ var ok=function(){if(!l)return;var o=l.innerHTML;l.textContent=tx(UI.copied);setTimeout(function(){l.innerHTML=o},1600)};
+ var sel=function(){if(!el)return;var r=D.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r)};
+ try{navigator.clipboard.writeText(txt).then(ok,sel)}catch(e){sel()}
+}
+$$('[data-copy]').forEach(function(b){b.addEventListener('click',function(){copyText(b.dataset.copy,b,$('#salesMail'))})});
+$('#copyReq').addEventListener('click',function(){copyText(SALES+'\n\n'+$('#doneTxt').textContent,$('#copyReq'),$('#doneTxt'))});
+var heroMedia=$('#heroMedia'),qc=$('#qc'),contact=$('#contact'),prodSec=$('#products'),terr=$('#terr'),ticking=false;
+function onScroll(){
+ ticking=false;var y=scrollY,vh=innerHeight;
+ if(!RM&&y<vh*1.2)heroMedia.style.transform='translate3d(0,'+(y*.28).toFixed(1)+'px,0)';
+ var pr=prodSec.getBoundingClientRect();
+ qc.classList.toggle('show',y>vh*.8&&contact.getBoundingClientRect().top>vh*.6&&!(pr.top<vh*.55&&pr.bottom>vh*.45));
+ var sr=stmt.getBoundingClientRect();
+ if(sr.bottom>-200&&sr.top<vh+200){var sp=Math.min(1,Math.max(0,(vh*.9-sr.top)/(vh*.4+sr.height)));stW.forEach(function(ws,j){var k=Math.round(sp*ws.length);if(k!==stK[j]){stK[j]=k;ws.forEach(function(w,i){w.classList.toggle('on',i<k)})}})}
+ var tr=terr.getBoundingClientRect();
+ if(tr.top<vh)benches.forEach(function(b){if(b.classList.contains('in'))return;if(tr.top+b.offsetTop<vh*.88){b.classList.add('in');countUp($('.n',b),250)}});
+ var lr=logos.getBoundingClientRect();logos.classList.toggle('off',lr.bottom<0||lr.top>vh);
+ navTone();
+}
+addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
+addEventListener('resize',function(){requestAnimationFrame(onScroll)});
+var LAND="AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAACAEIASAAIAQAhACQEhACAEBASQkIASAgJCSEhACSEhIAQEAISQkNCSAgJCaExICSEhIbQEFACQkJCSAgACSExoCQE1ISSEEASQmJCSEigCSEhoCSEkISQkFATQkJCSAgICSkhoCaEgICSEBADUkJASAgBASkhoASEgIQSEBASQkBATggBASEhoASEgIScEAACQkJCTggBCSEhEATEgIQYEAoDckICDkiFATgiACbAiAQYEAoDcEYCTMiFCTAjBAbgzgCYmCITcEYITMCFATAhRCbgxAAYAAIDYGIIDACFATAgBAbAwAAcAAITcEAATACFATggBAbgwgCcABMzcGIOTASNATgQJkbgxAyYABETcGIGzMSNETgQAmbCwAwYATMzcCJOzMCNETgAZ2bixAyZiRsjcCDOzMSNGToQY0bihJgZiRsjcCDOzIQZGHIDZ0bCTJwZATMzZgDOjIQZOHMTd0bCSIwZqTMxZibujJaZPDNDZ2LJSB4ZKTP5ZibNjJ6RHDNKZmbNTJ4ZPSPxdraO1JrRPDraRm7NbB45vaP5d5TP1NrRPnraRnvvaJ+9taO99LaN5N7ZPnp6V3vvLdv5vbP99bSP9t7bNvvrZ1vrbd/tvbOs9fWO9tbTPvv6Z1vrbV/trbct9fXOtt5bnvt7f1vr61/tvbc99/XO9tbfn/tbf3vq799tvac99/fe9tbfv/tbb3vu79/trb8+9/f+9tTf/9tbb3/u7//tqb8+t/fe9tTf/9tTb3/q7f/trb+8tbf+9tTb/9tTb3vr7//trfe/t7/+/tT//9tbb3tr7/2trfe/tbf+/tT/n9tb73tqb/2tqfe/t7f+9tz+u1tb739v7/2tuf8/t7fe9tT+v1tT739v7/3tuf0/t7f+/9beu1tz/39uT/39uf0/t6fe/9yeultz+39uT/39qf19t+b+/9Se+vtz+39uT/39qb11t6b+/9ye+vtTe/tuz/39qb3396b29tye+vtTe/tuT/39qb3396b29tye+vtTe/tvT+39ub31t6b29tye+vtTe/tvTe3tub3196f29tye29tTc/tuTe39uT31t6f2/t2a2tvTc/vuTe39uT21t6f2/t2b2vtTe+tuT+39uzm1t6f29t2a2vtze2puT+39uzG196fm9t2a2vtzc2pvT+2tOTG196fm1N2e2vt3c2rvT83pOzW196f01Nye2vt3Y2rvT82tuT219+fm1Nyf2ttzY3ruT8mtuT019u/G1NyfUlNzcmruz4mpuT2lpufG1NyfUlNzc2ruz4mpuT8lpufk1NyfUlNze0rOz5mpuTulp+b0lNyfE1Nzd0pOzpmpuTulp+bklNydM1Nzd0pOzMkpuTOlp+bmlJydM1NzdkpPzIkpOTNnpubulJycM1NyZ05NyNlpOTtnpuTulJyYO1NyZk5Nyd1pOTlnpuTsnJqYs1NyZs5Nzd0pOTFnpuTMnJuYs9NyYs5Nyd1pPTF3puXMnJ+as9NyYs5MyZk5NSF3p+XMnJuSu1NyYs5Mydk5PzFnp+XEnJuSO3N6Ys5My9k5PyFn5+TEnJuSO3N+Ys7Oy4k5tyV35vTEnJmSs3N+Qs7Oy4k5NyVn5vTEnJ2Xs3N+Qs7OyYk5NyV35vyEnJmTE3NuQs7OyYk5My9n5/yEnJmTE3JuSs7O+Qk5My9n59yEnJ2TE3JmXs7O+Qk5Myc35tyMnJ2zE3NmXs7O+Rk5My8n5tysnJ3zE3JmXs7M+Tk5M28n5My8nJ3zM3Jmzu7IuRk5M+cn5MycnJnzM3J23s7I2Xk5M+cn5MycnJnzM3J23k7I2Xk5O+fn5My8nZHz83Jm3k7I2Tk5M+dn5Oy8nZqz83J2zs7J2Tk7I+fn5ey8nZCzc3J2zs/J2Xk7I2fn5ey8nZKzc3Z2zs/L2Xk7JWfn5eycnZOzc3ZWzs/L2Xk7I2fn7eycn5ez83Z6zs7L2Tk7J2fn7Kycn5ez83ZKzs7L2Tk7L2fn7KScnZez83ZOzs7ZWTk/L2fn7bScnZez83ZOzs7ZWTk/L2fn7YScnbezcnZezs7ZSTk7L2fn7Zycnbezcn5ezu7ZaTk7L2fn7JycnbOzcnZezs7ZWTk7J2fl7JycnbPzcnZezs7ZOTk7J2fl/LycnbOzcnbezsrZOTk7J+fl7LycnbOzcnZezsrZeTk7Z+fl7LycnbPzcnZOzsrZOTk7Z2fl7LydlbNzcnZOzsvZOTk7Z+fl7LydlZNzcnbOzsrZOTkrJ+fl7Jycl5NzcnZOzsrZOTsrZ+fkrJycl7NzclZOzsvZOTsrJ+fk7JyclbNzdlZOzsvZOTkvJ+flrJyclbNzdlZOzsvZOTkvp+fsrJydl7NyclbOzstZOTkrZ+fsrJycl7NzclbOztlZOTkvZ+fsrJydl7Nycl5OzttZOTkvZ+fkrJydt7NyclbOzttZOTsvZ+XkvJydt7Nycl7OytlZOTsvZ+XkrJydt7Nycl7OzslZOTtvZ+XkrJyUs7Nycl7Oysl5OTtvZ+XkvJyds7Nydl7OyslZOTtnZ+XkvJyVk7Nydt7OyslZOTknZ+XsvJ2Vk7Nydk7Oysl5OTsnZ+XsvJyVk7Nydk7Oysl5OSsn5+XsnJ2Vk7Nydk7Oytl5OysnZ+XsnJyVs/NyVk7Oi9k5OSsnZ+XsnJyVs/NiVs7Oi9k5OStnZ+XsnJyVs3NiVk7Oitk5OStn5+W8nJwVs3NyVs7Oytk5OStn58WsnJ0Vs3NyVk7Oilk5OStn58SsnJ0Vs3NyVs7Oi1k5OStm5+SsnJ2Vs3NyVs7Oi3k5Oytn5+SsnJyVM3JyVs7OiVk5Oytn5+SsnJwVs3JyXs7OyVk5Oytn5+SsnJwTs3JyVszOyVk5Oytm5OS8nJ0T83J2Vs7MyVk5Oytm5eSsmJ2Ts3JyVs7IyVk5OSdm5eSsmJmTs3J2VszKyXkxOSdm5OSsmJmTs2JyVszKyVkxOydn5eSsmJGT82JyTszIyVkxMyfn5eysmJWT82JyTszIyVkxMyfnxeSMmJWTs2JiTs7IyVkxKy/nxeScmJGTs2JmXs6LyVkxKydnxMS8mJGTs2J2Xs6JyVkxIydnxcS8nBOTs2JWXs6JiVkxIydnxey8nBOTs2JWXs6JiXkxIyZnxay8nBMTs2JGTs6KiVk5IyZnxay8nBETs2JWTM6K2Vk5JyZmxYycnBUTs3JGTM6KWXk5IyZmxaycnBWzs3JGTMyKGXk5IyZmxYyYnBWzsnJGTMyKGTk5Kydn5YyYmBUz8nJGTMyKWTE5K2dn5YyYmBUzcnJGTs7KGTE5K2dl5YyYmBUzcnJWzs7KGTExK2fk5ZycnJUzYnJWTsjKGTExK2fk5IycnJUzYnJWTsjLGTk5K2fl5IycmJUzcmJWzsjJOTk5K2bl5KyckBUzcnJWzsiJGTkxK2bkxKyckBVzMnJWzMrJGTkxK2bk5KyckRNzcnJWzsjJWTkhK2bkxKyclZMzcmJWzsiJWTkhK+Zk5KyclZMzckJWzMiJWTkjJ+dkxKyckZOzckJWzMmJWTkrJ2fkxKyckRGzckJGzMuIWTkjJ2fkhKyYkROzckZOzsiIWTkjI2blhKyYk5GzclJOzsgJWTEjI2blhIyckxGzckZGzMgJWTEjI2fljJyckRGzYkZGzMoJWTEnI2bljJyckRGy4kZGzMoJOTknI2bljIyYlROyYkZGzsoZOTkjI2TljIyYlRNyck5GzMoZOTEjJ2TFjIyYlTNyck5GyIoZGTErJ2TljIyYlTNyYk5OyooZGTErJ+TknIyUlTMyYkZOyIoZGTErJ+TknJyUlTMyYlZOyMk5OTErZ2TEjJyQFTMyYlZOyMk5GSkrZmTEnJyQFzNyYlZOyIg5OSErZmTErJyQE3NyYlbOyIgZOSEjZuTErJyUk3NyQlbMyogZOSEnZsTErJyVEXNyQkbMyIgZOSkn5sSErJiVEXNyQk7MyogZMSsn5uWEjJiVETNiQk7MigkZMSsj5uSEjJiVETNyUk7MiwlZMSsj5sSEnJiVETNiVkbMiwkZMSsjZsSknJgXEzJiVkbMiQkZMSsjZsSknJgXEzJiVkbMiQk5MSsjZMSsjJgXEzJiVkbMiUk5MSsiZMWsjJgXE3JyVkbIiVkZMS8nZMSsjJgTk3JiVkTIiVkZMS8mZOSsjJgXk3JiVkTIilkZMS8mZMSsjJAXszJiXk7IiFkZMS8m5cSsiJAXszJiVkzIiFkZISsm5cSsmJAVszJiXkzIiFkRIS8mZcSsmJARszJCVkzKiVkxIS9mZcS8mJARszJCXkzKiFkxIStmZYS8mJARs2JCVkzKiFkxISNmZYS8mJQRs2JCVszKCFkxISNmZYS8mJQRs2JCVszKCFkxKSNmxYSsmJQRsmJCRszKCHkxKSNmxYS8mJQRsmJSRszKCXkxKSNmxYS8mJURsmJSRsyKCXkxKSNkxaSsmJURsmJSRsyKCXkxKyNkxaSMmJUT8mJSRsiKSVkxKyNkxaSMnBUT8mJSRsiKSVkxKydkxaSMmBWTsmJSRsiKSRk5KyZkxaSMkBWTsmJWRsiKSRk5KyblxaSMkBWTMnJWTsiKSRkhKyZlxaSMkBWTMnJWTMqKSRkhKyZl5ayckBWTMnJWTMqLSRkhKyZl5KyclBWTMkJWTMrKSTkhKyZl5KyYlBeTMkJWTMrKWTkhKyZlpKyYlJWTMkJWTMrIWTkpKydlhKyclJWTckJWTMpIWTEpLydlhKyclJWyclJWTsoIWTkpKydlpKyYlJGzclJWTsoIWTkpK2XlpKyclJGyclJWTspIWTkpI2flpKyclBGyclJWSspIWTkpI2XlpKyclJGyclJWyspJWTkpI2XlpKyclJGyclJGzspJWTkpI2TlpKyUlJOSclJGyspJWTkpIyXlpIyclZOSclJGyspJWSkpJwXlpIyUlZOyclJGSspJWSkrJyXlpIyUlJOyclJGCspJGTkrJ2XlpIyUlJOSUlJOCspJGSkpJyXlpIyUlJOSclZOispJGSkpJyWlpIwUlJMyUlJOyspJGSkpJyXlrJwUlZMyUlJOSspJGSkoJyWlrJyUlJMyUlJOSkpJGSkoJ2WkpJyUlJMyUlBOSspZOSkpJ2WkpJyUlJIyUlBOSkpJOSkpJ2WkpJyUlLPyUlBOykhJMSkpJWWkoJyUlLJyUlJOykhJOSkpJ2WkoJyUlJJyUlJOykhBOSkpZ+WlpJyUlZJyUlJKykhBOSkpZcWkpJyUkZJyUlLOykhBOSkpJcWkpJSUkYJyUlLOiklJOSkrJeWkpJyUkYJyUlJKiklJKSkjBeWkpJyVkZJyUlJKyklJKSkjBeWkpJQVk5JyUlYKyklJOSsjJeWkpJQUk5JSUkYKyklJKSsmJeWkpBSUk5JyUkYKyklJKSkmJaWkrBSUk5JSVEZKyklJKSgnJeWkjBSUk9JSVkRKSklZKSgnJeWsjJSUk5JSUExKSklZKSgnJaWoiJSUk5JSUE5KykkZKSknJaWgiJSUkrJSUE5KSlEZKSknJaWgnJSUk7JSUk5KSkERKSklZaWgnJSUkjJSUk5KSkE5KSklZaWknJSUoiJSUk5KSkE5KSknZaWgnJSUgiJSUkrKSkE5KSlFRaSknJSUgnJQUg7KSkk5KCklRaSkFJSUgnJQUgrKSEk5KCkFZaSkFJWVgnJQUgqKSUkpKCkF5aCkHJSVgnJQUkqKSEkpKCkF5aCkFJSRklJQUgrKQEk5KCsl5aCklBSTklJQUgrKQEkpKCsl5aCklJSRklJUUgrKQUkpKCYlpaCkFJSBknJQVkrKQUkpKSYlpaCkFJSDklJQVEpKQUkpKQMl5aCslJSDklJSTEpKQUkpKQMlpaColJSCklJSRkrKQUkpKQclpaSolJSCklJSBkpKQVkpKQclpaSYlJSCklJSBkpKSVEpKQUlpaQMlJSCslJSDkpKSVEpKQUlpaQMlJSSolJSCkpKSTkoKQclpaQMlJSSolJSCkpKSRkoKQVlpaQclJSyYlBSCkpKSRkoKSVFpaQUlJSyMlBSCkpKSRkoKWVFoaQUlJSyMlBSSopKSQkqKWXloKQUlJSSMlBSyopKSQkoKSVloKSUlJWSElBSyopCSQkoKWVloKSUFZWSElBSSspASSkoKSVloKSUFZWSElBSSspASSkLKiUloKSUlIWSElBSyspQSSkrKiUloKSUlIGSUlRWSkpASSkpCyUloKSUlIGSUhZUSkpASSkJCyUlqKSUlIGSUhJUykpASSkpAyUlLKyUlICSEhIWykpASSkpQyUlJKiUlYCSEhIGykpQWSgpASUlJDyUlaCSUlIGSkpIUCkpASUlJCyUlaCSUlIGSkpIUCgrASUlJAyUlaCwUFICSkpIWCgrQSWlpEyUlJCgUFICSkpIGCgrAWWhpAyUlJCwUFaCSkpIGCgpAUGhpASUlJAwUFaCSkpJGSgpAUGhpASVlJAwUFYCgkJJGSgpIWGhrASVlJAyUFICgkJJCSgpIWGgrAQFlZIyUFJKgkJZCSgpIWGirAQEhZISVFJCwkJZCQgrIWGopBQEhZISUFJCwkBZCQgKJSWopJSEhbISUFJCwlRJCQgKJSWgpISEgbISEFRKwlBJKQgKJSWgpISEobISEBRKSkBJKQkLZSWgrISEoZISEBRKSkBJCQlDZSUgKJSEoJJSEBbKSkBJCQlDZSUgKJSUgJJSEobKSkBQCQlBZSUgKJSUgJISEobKSkBQKAkBJaUgLJSUgLASEobKSkBQKilBJSUkHJSVoKBSEoLKSkBYKCkBZSUkDJSVgKBQEgLKSkg4KCsBQaUkBJWVgLBUUgLKSkgYKCtBQaEkBJSVgPBQUgLCSkgIKCsBQaEkBJSVgHBQVgKCSkkIKCsBYaGkBJSVkBBQVgKCQkkIKCsB4aGsBASVkhBQVgLCQkkIKCsBoaCsBASFkhBQVgLCQ0kJKCohIaCsBASFkhBQVgJCQ1kJCColIaCsBISFkhBQVgJCQFkJCAolIaCsBISGkhIQVApCQFkJCAslIaCsBISCshIQFEpCQFkJCAklIaCoFISAshIQFEpCQFgJCA1lJSCoFISAshIQEkpCQFkJCAVlJSAoFISAshIQEkpCQFEpCAFlJSAklISAsBIQGspKQFAoCAFlJSAklISAglIQCspKQFAoCAFhJSAklISAoFIQAspKQEgoCQEhpSAUlIWAgFAUAspKQEgoCwEBpSAElJWAkFAWAkJKQGgoCwEBoSAElJWAkFAWAkJKQSgoCwEhoSgEhJWAkFAWAgJKQQgoKwEhoSgEhJSC0FAWAgJCUQgoKwEhoSwEBJSCEFBWAkJCUQgIKQEhoSwEBISiEFBWAkJCUQgIKQWhoSwEhISiEBBSAkJDUQgIKAUhoKwEhISiEBBSCkJDWQgICUUhoKwEhISiEBBQCkJAWQkICUUhIKQEhISiEBAQikJAWQkICUUhIKQUhIayEBASikJASQkIDUUhIKAUhICyEhASikJASCkIDUUhICQUhYCSEhAaikJAQCkIAUUhICQUhYCQEhAaikJASCgIASUlICQUhYCQUhASikJASCgKASElICQUhYCAUhACCkpgSCgKASElICQUhYCQUBQCCkpAaCgKASGlIBQEhICSUBQCQkpASCgIASGhIAQUlICQUBQCQkpBaCgIASGhKAQElIDQUBQCAkpBCAgoASGhKASElICQUBACQkJBCCgoASGhKAQElIKQEBACQkJRCAgoASGhIASEhIIQUFACQkNRCAgoASEhIASEhLIQVFACQkNRCAgpBSEgIASUhqIQEFACQkJACAgJBSGgoASEhKIQEFAKQkJACAgJRSEooASEhIIQEBIKQlBACAgJRSEgoASEgoAQEBIKQkBBCQgJJSEgoBSEgIAQEBKKQlBACQgNASEgJBSEgIISEBqKQkBACQgBASEgJBSFgIASEBJKQkBIKAhBASEgJBSFoIASEBpCQkBIKAhBBSUgJBSEoIASEIJCQkBoKgpBASUgJISEoJBQEIJCSkBIKApBASUgBIWEgJBQFIJKSkBoCAlBISEgBIWEgJBQFIICSkAICAlBIakgFIWUgJAQEIJCWkAICgkBIakoBISUgNAUEoJCQkAICgkBoaEoBIWUgBAUEgJCUlEoKikBISkgBIWkgBAUEgJCUlEICikBISgkBIWkgBAUEgJCU1AICikBISgkBISkolBQUgJCUUgICkkBISikBISkghAUUgJCUEgICklBISgkBISkgBAUkgJCUEgICE0FISCkBIWikBAUkoJCUEgICEkBISikBISgkBAUkoJCUEkJCkUBISgkBYSgkBIQkgpCUUgJCkEhISgkBYWgkhAUkgJCUEgKCEEhISg0BYSgkhAQggJCUEgKCkEhJSA0FYSgkBIUgkJCUEgKCEElISAEBYSgkBQUgkJKUGgKCEEhJSAEhYSgkBQUgkpCUGgKCEEhKSgEhYSg0BQQgkpCQCgKCEEhKSgEhZSg0BQQgkJaQAgKCUEhKSAElYSgUBQQgkJSUAgKKUGhKSAEhaSAUBQQgkJSQAgqKUGhKSAEhaSgEBQSgkJSQAgKCQEhKCAEhaSAEBRSgkJTQAgKSQEhKCAEhaSAEFQSgkJRQAgKSQEhKKQEhaaAEBSSAkJQQAgKSQEhqKQEhaKAEBSSAkJRQAgKSQEhKCQEhKCAEBSSAkJQSAkKRQEhKCQFhKCAEBSSAkJQSQgIRQEhKCQFhKCQEhSSAkJQSAoIQQEhKCQFhKCSEhSKAkJQSAoIQQEhKCQFhKCQFBCKAkJRSAoIQSUlKAQFhKCQFBCCAkJQSAoAQSEtIBQFhKKQFACCCkJQCAoAQSEpIAQFhKKQFACCSkpQKAoIRSEpIAQFpKAQFACCQlJACAoIRSEpAAQVpKAQFACCQlJACApIQSEpAASVpKAQFACKQlIACCpIQSEoAASFpIAQFJCKQlIACCpJQSEoABSFpIAQVJCCSlAACApJASEoABWFpAAQVJCCQlAAKApJASEoIBWVpAAQVIKCQlAAKApJASCoIAWFoAAQFIICQlAAKipJASCoAAWFoAAQFJICQlABKipBASAoBAWEoABUVJICQFABKgpBASAoBAWEoABUVIICQFABCgJBAaioBAWAoAJUFIICQFAICgBBAaioBAWAoAJUFIICQFAICgBBBagoBAWAoAAUBIICUFEJCgBBBagoBAWAoBAUAIICUFEJCgBBBSgIBAWgoBIUAIIKUFEICgBBASgABAWgohIUAIIKUBEICgBBISgABAWgohAUAIICUBAoCkBBJSgABBWgohAUAIICUAAICkBFISgABBWgIhBUgIJKUAAIKkBFISgABAWgIBAUgIJKUAAIKkBFICgABBWgABAUgIpCUAAICkBFIKgABZWgABBUgIpCUAAIKkAFICgAFYWgABBUgIpAUAAKKkEBIKgAFZWgABAUgIpAUAAqKkEBIKgAFYGgABBUgIpAUAAqCkEBICgAFYGgABRUggJAUAEqCkEBIKgAFYGgAFRUggJAUAAqAkEBKKgAFYGgAlQUggJAUAEqAkEBKCgABYCgAlQUggJAUAEqAkEBqCgEBYCgAlQEggJQUAAKAEEFqCgEBYCgAlQEggJQUQAqAEEBqAgEBaCgAlQEggpQUQgKAEEFqAgEBaCiAFQAggJQUSgKAEEFqAgUBaCiAFQAggpQEQgKQEEFqAgEBaCiUBQAggpQEQgKQEUFqAAEFaCiEBSAggpQESgKQEUBqAAUFaAiEBSAigJQESgKQEWhKAAUFaAiEBSAigJQASgqQEUgKAAFFaAiUBSAigJQACgqQEUgKAAFBaAiEFSAikJRACgqQEUgKAAVBaACEFSAikBQAAoKQEUgqAAVBaAAEFSAikBQAAoKQEUgqAAVhaAAFBSAikBQACoKQAEgqAAVgaAAFFSIikBQASoKRAEgqAAVgaACVBSACkBQASoCQQEoKAAVgaAAVBSAAlBQASoCQQEoKAAVgaACVBSIAlBQMCoCQQWoKAAFgKACVASCAlBQACoCRQWoKBAFoKBCVASCAlBQACpCRQWoKAQFoKBAVASCAlBRAApAQYWoCAQFoKAAVISCClBRAApARYGoCAQFoKAAVISKClBRCApAQYWoCAUVoKIAFICCClERCApAQQGoCAUVoKIAFICKAlERCipAQQEoABUVoiIQFICCAlARCipERYEoABUFoiJUFIiCAlAQCipARQEoAAUFoCIUVICKAlAAKipERSCoEAUFoCIUVICKAlAAKgpERSioAAUFoCAUVIiKAFAgCgpARSioABUFoABUFICKUFAgCgpAQSioABUFoEBUFICKUFAhKgpAAaioABUBoEIUFICKUFABKgpAhaioABWhoEIUFIACUFEhKkJAhagoABWhoEJUFIgCUVAgKkJAhSgoABWhoAJUhIACUVEAKkJBhSgoEQWiokBUhIgCUVAACkJBhagoERWioEBUhIIKUVAiCkRFhagIEQWiogAUhIIKUVACCkRFgSgIARWioEQUjIIKURECCkRFASgIBRWioAQUjIoCURAiCkRBCSgYBRWiIAQUiIICURACKkRBCSgYFRWiIgQUiIICUDAKKkRBCSgQBQWgIAQUiIISUDAqKkRBCCgQFQegIARUiIISUDAqCkBBCCgQBSegYBRUiIIQUCAKCkBBCKgQBSWgYFQUgIIQUCAqTkDBCKgQBSWgYFQUgIIQUCAKSkDBKKgABSGgQBQcgIIRUCEKSkDBKCgABSGgQBScgIJRUAEKQkCBKCgABSGgQhSUgIJRUAAKQkCBqCgBBaOgAhSEgIJRUQIKQkCBKDgBBaOgABSEgAJRUCIKRkAFKCgBBaOiABSEgAJRUQIKRkAFKBgBBaKgBBSMgAJRcAIKRkEBKBgBBaKgRFSMgAJQcAIKRkGJKAgBBaKgBBSMgAJQEAIKREEJKBgBBaDgBBSMggNQEAIKREEJKBgBBaAgBBSMghJRMAIqREEJKBgFBaAgBFSIghJQMAIKQEEJKBgFJaJgBFSIghJQMAIKQEEIKBAFJaBgBFSAghJQMQoOQEEIqBAFJaBgBBSAghBQIApKRMEIqBAFJaBiFBSAghBQIQpKQMUIKAAFJaBiFJSAghBQIQpKQMUoOAAFIaBCFJSAihFQAApKQMUoKAAFIaBCFJSAihFQAApCQIUoKAEFI6BCFJSAilFQAApCQIUoKAEFI+BAFJSAilFQAApCQIEoKAEVI6AAFISAClFQAipGRIEoKBEVo6AAFISAAlFQAipGQAEoCAEVoqAEFIyAAlFQAipCQQEoCAEFoqAEVIyAAlFQAipEQQEoGBEFoqAEVISIA1AQAgpEQQkoGAEFoKAEFISCAlARAgpERQkoCAEFoCAEFIiKAlAxAgpARQkoCAEFoCIEFIiKElAQIgpARQkoAAUFoGAEFICKElAQIgpARQgoEAUloGAEFICCElAQCgpAQQgoEAUloCBEFICCElAACgpAwQgoAAUloCBEFICCEFAACkpAQQgoAAUloAAUFICCEVAACkpAQQgoAAUjoAAUFICCEXAAKkpAQagoAAUjoAAUlICCEFAACk5AASgoAAUj4ABUlICCEFAACkJAASgoAAUhoAAUlIACUFEACkZAASgoAQUhoAAUhIACUFAACkJAASgoAQWhoAAUjIACUFAACkJAASgoAQWgogAUhIACUFACCkJAASgYAQWgoAAUhIACUFACCkBBASgIAQWgoAAUhIACUDACCkBFASgIAQWgoAQUhIICUBACDkBBASgIAQWgoAQUgIICUBACCkBBASgIAQWgIAQUgIICUBACCkBBCSgABQWgIAQUgIICUBACCkBBCCgABQWgIAQUgIICUBAKCkBBCCgQBQWgIAQUgIISUAAKCkBBCCgABQegIAQUgIIQUQAKCkBBCDgABSWgABQUgIIQUAAKCkBBCCgABSWgABQUgIJQUAAKCkRBKCgABSGgQBQUgIIQUAAKSkABKCgABSGgABQUiIIQUAAKQkABKCgQBSGgABQUiAJQUAAKQkCBKCgUBSGgABSUiAJQUCAKQkABKCgQBSGgABSEgAJRUCAKQkABKCgQBaCgABSEgAJQUCgKQkABKCgRBaCgQBSEgAJQUCAKQEEBKAgBBaKgUBSEgAJQUCAKQEEBKAgBBaCgQBSAgAJQUCIKREGBKAgBBaCgQBSAggJQEAIKREGhKAgBBaCgQBSAggJREAIKQEGBKAABBaCgRBSIgmJREAIKQEGBKAAFBaAgBBSIgkJREAIKQEGBKBAFBaIgBBSAggJRAAoKQEGIKBAFhaIgRBSAggJRAAoKQEEIKAAFhaIABBSAghJRIAoKREGIKAAFBaIAFBSAghBRIAoKRUGIKAAFBaJAFBSAghBQAAoKRQEoKAAFJaJAFBSKghBRAAoKRIEoKAAFIaAAFBSKAhBRAApKRIEoKAAFIaIAFBSKAlFQAApKRIEoKBQFIKIAFBSIAlFQAApCRAEoKBQFoKIAFJSIAlFQKApCRAEoKBQFoqAAFISIAlFQKApARAEoKBAFoqBAFISIAlBQKApARQEoKBEFoqBAHICIAlBQKApEQYEoCBEFoKBQFICIAlBQIgpEQYEoABEFoKBQFIiKAlBQIgpEQaEoABEFoKBQFIiCAlEQIgpAQaEoABEFoKBUFIiCAnEAIgpAQaEoEAUFoiBEFIiCQlEAIgpAQakoEAUF4gBEFICCQlEgIgpEQakoEAWFogBMFIiCQlEgKgpEAYgoAAWFogBEFICCUlEgKgpEAZgoAAWFokBEFIgCUlEgCgpFAZgoEAWFokAUFIgCEFEACgpFgYgoEAWkokBUFIgCEFEACgpFgYgoEAUgokAUFIoCEFEgCghFgagoEAUgogAUFIoCEVEgCkhFgSgoFAUgokAUFIoCEVEgCkBEgSgoFAViqkAUkIoCEVEgCkBEgSgoFAUiokAUkIoCUVAoCkBEgSggFAUiokAUgIgCUVAoCsREgSggFQUioEAUgIgCUVAoCkREgSgAEQWioFAUiIgCUUAoCkREgSgAEQWioFAUiIgCUUAqCkRAoSgAEQWigFAUiIgCUQAiCkRBoSgQEQWigFQUiIgCUQAiCkQBoSgQEQXiAEQUiIBCUSAiCkQBoSgQEQWiAEQUiIJCUSAiCkQBqCgQEQWiAEQUiAJCUSAiCkQBiCgQAYWiQEQUiAJCUSAiCkQBiCgQBYWiQEQUiAIQUSAiCkSBiCgQBYSiQEQUiAIQUSACCkWBiCgQBaCiQEQUiAIRUSAKCEWBiCgQBSCiQEQUigIRUSAKCEWBiCgQBSKiQEQUigIRUSAKQEWBiCgQBSKiQFQQigIRUSAKRESBiCgUBSKiQBQAikIRUSAKRESBqCAUByKiQBSAiAIRUSAKRESBqCAUBSKiQBSIiAIRUSgKRESBKAAUBSKiQBSIiAJRQSgKRESBKBARBSKiUBSIiAJRASgKRESBKBARBaKiUByIiAJRASgKRESBKBARBaKCUBSIiAJRISIKRUShOBARBaICUBSIiAJRICIKRAWhKBARBaJCUBSIiAJRICIKRAWgKBARBeJCRBSIikJRICIKRAWgKBARBapARBSICkJRICIKRIWoKBARBaJARBSICkBRICIKRIWIKBAVhKJARBSICkFRICIKxIWIKBAVgKJARBSIChFRICoKRYGIKBAVgqJARBSIChFRICoARYGIKBAVgqJARBSIAhFRICoARYGIKBAVIqJAVBSKAhFRICoERYGIKBAVIqJAVACKAhFRICoERYGIKBAFIqJAVAiKAhFRICoERIGoIBQFIqJAVAiKAhFRIAoERIGoABQFIqJAVAiIAlFRKApERIGoEBQFIqJAVAiIAlEBKApERIGoEBAFIqJAFAiIAlEhKApERIGoEBAFoqJQFAiIAlEhKApERIGoEBAFogJQFIiIAlEhIApERIEoEBAFokJQFIiIAlEhIApEBaAoEBAFokJQFIiIAlEhIApEhaAoEBEFokJAFIiKAlEgIApEhaAoEBEFokJAFIgKQVEgIApEhYAoEBEFokBAFIgKQVEgIgpEhYAoEBWDokBAFIgKQVEgIgpEhYAoEBWCokBAFIgKAVEgIgpEgYAoEBWCokBAFIgKAVEgIgRFgYAoEBUCokBEFIgCAVEgKgRFgYAoEBUCokBEHIgCAVEgKgREgYAoEBUCokBECIgCAVEgKgREgYgoEAUCokBUCIgCAVEgKgREgYgYEAUCokBUCIgCEVEgKgREgYgQEAUCokBUCIgCEXEgCgREgagQEAUCokBUCIgCESEgCgREgagQEAUiokAUCIgCESEgCgREgagQEAUiYkAUCIgCUSEgCgREgagQEAUiQkAUCIgCUSEgCkTEgSgQEAWiQkAUCIgCUSEgCkTEgCgQEAWiQkAUiIgCUSAgCkSEgCgQEAWiQkAUiIgBUSAgCkSFgCgQEAWiQkAUiAgBUSAgCkSFgCgQEQWiQEAUiAgBUSAgCkSFgCgQEQOiQEAUiAoBUSAiCkSBgCgQEQKiQEAUiAoBUSAiBkSBgCgQFQKiQEAUiAoBUSAiBkSBgCgQFQKiQEQUiAIBUSAiBESBgCgQFQKiQEQMiAIBUSAqBESBgCgQBQKiQEQIiAIBUSAqBESBiBgQBQKiQEQIiAIBUSAqBESBiBgQBQKiQFQIiAIBESAKBESBiBAQBQKiQFQIiAIRMSAKBESBiBAQBQKiQBQIiAIRMSAKBESBqBAQBQJiQBQIiAIRISAKBESBqBAQBSJiQBQIiAIRISAKBESAKBAQBSJCQBQIiAJRISAKBMSAKBAQBSJCQBQIiAJRICAKRMSAKBAQBSJCQBQIiABRICAKRISAKBAQBaJCQBQIiAFRICAKRISAKBAQAaJAQBSIiAFRICAKRISAKBAQA6JAQBSICAFRICAKRIGAKBARA6JAQBSICAFRICACRIGAKBARA6JAQBSICgFRICAGRIGAKBARAqJAQASIAgFRICAGRIGAKBARAqJAQASIAgFRICIERIGAKBAFAqJAQAyIAgFRICIERIGACBAFAqJAQAyIAgFRICIERIGACBAFAqJARAiIAgERIAoERIGAGBAFAqJARAiIAgERIAoERIGAEBAFAiJABAiIAgExIAoERIGIEAAFAiJAFAiIAgExAAoERIGIEBAFAiJAFAiIAgEhAAoERIAIEBAFAmIAFAiIAhEhAAoERIAoEBAFAmIAFAiIABEgAAoERAAoEBAFIkIAFAiIABEgAAoExAAoEBAFIkIAFAiIAFAgAAoEhAAoEBABIkAAFAiIAFAgIApEhAAoEBABIkAAFAiIAVAgIApEhAAoEBABIEAAFAAIAVAgIAJEgAAoEBABoEAAFIgIAVAgIAJAgAAoEBADoEBABIgAAVAgIAJAgAAoABACoEBABIAAAVAgIAIAgYAoEBECoEBABIAAAVAgIARAgYAIEBECoEBABIAAAVAAIARAgQAIAAECoEBABIAAAVAgIgRAgAAIAAECoEBACIAAARAAAgRAgIAIAAACoABACIAAARAAAgRAgIAYAAECIAAECIAAARAAAARAAYAQAAECIAAECIAAARAAAgRAAIAQAAECIAAACIAAACEAAgRAAAAQAAECIAAECIAAACAAAgRAAAAQAAECIAAECIAAACAAAgRAAAgQAAEAQAAECIAAACAAAgRAAAgQAAEAQAAECIEAACAAAgRAAAgQAAEAQAAECIAAECAAAgSAAAgQAgEAQAAEAIAAECAAAgCAAAgQAAEAQAAEAIABECAAAgCAAAgAAAEgQAAEAAABECAAAgCAAAgAAAEgQAAEAAABECAAAkCAAAgAAAMgQAgEAAABEAAAAkCAAAgAAAIgQAAEgAABEAAAAkCAAAgAAAIgAAAEgAABEAAABECAAAgAAAIgAAAEgAAhEAAABECAAAgAAQIgAAAMgAAhEAAABEAAAAgAAQIgAAAIgAABEAAABEAAAAgAAUIgAAAIgAAAEAACBEAAABgAAQIgAAAIgAAAEAAChEAAAAAAAQIgAAAIgQAAEAAChEAAABAAAQAgAAQIgQAAEAACBEAAABAAAQAgAAQIgQAAAAACAEAAABACAQAgAAQAgAAAIAACAEAACBACAQAAAAQAgAAAAAACAEAACAACAQAAAAQAgAAAAAQCAEAACAAAAQBAAAQAgAAAAAQCAAAAAAAAAQAAAAQAgAAAAAQCAAAACAAAAQAACAQAAAAAAAACAAAACAAAAQAACAQAAAAQAAACAAAACAAAAQAACAQAAAAQAAACAAAQCAAAAAAAAAQAAAAQAAACAAAQCAAAACAAAAQAAAAQAAACAAAACAAAACAAAAQAACAQAAAEAAAACAAAACAAAAQAAAAQAAAAQAAACAAAQCAAAAQAAAAQAAAAQAAACAAAQCAAAACAACAQAAAEQAAACAAAACAAAACAAAAQAACAQAAAAAAAACAAAAgAAAAQAACAQAAAEAAAACAAAACAAAAQAACAQAAAEAAAACAAAACAAAAgAACAQAAAEAABAAAAAACAAAAgAAAAQAAAAAABAAAAAACBAAAgAAAAQAAAAAABAEAAAACBAAAAAAIAAAAAAAABAEAABACAAAAAAAIAAAAAAAIBAEAABACAAAAAAAIAgAAAAAIBAAAABACAAAAAAAIAgAAIAAABAAAABAAAAQAABAIAAAAIAAAAAAAABAAAAQAABAIAAAAIAAABAAAABAAAAAAABAIAAAAIAAAAAAAIBAAAABAAAAAAAAAIAAACAAAIBAAAABAAAAAAABAIAAAAAAAIBAAAABAAAAAAABAIAAAAIAAABAAAABAAAAAAABAIAAAAIAAAAAAAABAAAABAABAIAAAAIAAAAAAAIBAAAABAABAAAAAAIAAAAAAAIBAAAABAAAAAAAAAIAAAAIAAIAAAAABAAAAAAABAIAAAAIAAIAAAAABAAAAAAABAIAAAAIAAAAAAAABAAAAAAABAIAAAAIAAAAAAAIBAAAAAAAFAAAAAAIAAAAAAAIBAAAAAAAEAAAAAAIAAAAAAAIBAAAAAAAEAAAAAAIEAAAAAAoAAAAAAAAEAAAAAAIEAAAAAAgAAAAAAAAEAAAAAAIEAAAAAAgAAAAAAAgEAAAAEAAAAAAAAAgAAAAAAAgEAAAAEAAAAAAAAAgAAAAgAAAAAAAAEAAAAAAAAAgAAAAgAAAAAAAAEAAAAEAAEAAAAAAgAAAAAAAAEAAAAEAAAAAAAAAgAAAAgAAAEAAAAEAAAAAAAAAgAAAAgAAAAAAAAEAAAAAAAAAgAAAAgAAAAAAAAEAAAAEAAAAgAAAAgAAAAAAAAEAAAAEAAAAgAAAAgAAAAAAAAEAAAAEAAAAAAAAAgAAAAgAAAEAAAAEAAAAAAAAAgAAAAgAAAAAAAAEAAAAAAAAAgAAAAgAAAAAAAAEAAAAAAAAAgAAAAgAAAAAAAAEAAAACAAQAAAAAAgAAAAAAAAAAAAAAAAQAAAAAAgAAAAAADAAAAAAAAAQAAAAAAgAAAAAACAAAAAAAAAQAAAAAAgAAAAAACAAAAAAAAAQAAAAQAAAAAAAACAAAAAAAAAAAAAAQAAAAAAAACAAAAAAAAAQAAAAQAAAAAAAACAAAAAAACAAAAAAQAAAAAAAACAAAACAAAAAAAAAQAAAAAAAAAAAAACAAAAAAAAAQAAAAQAAAAAAAACAABAAAAAAQAAAAQAAIAAAAACAABAAAAAAAAAAAQAAIAAAAAAAAAACAAAAAAAAAAAAIAAAAAAAAAACAAAAAAAAAQAAAAQAAAAAAAACAABAAAAAAAAAAAQAAAAAAAACAAAAAAAAAAAAAAQAAAAAAAAAAAAACAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAABAAAAAAAAAIAAAAAAAAAAAAABAAAAAAAAAAAAAAIAAAAAAAABAAAABAAAAAAAAAIAAAAAAAAAAAAABAAAAAAAAAIAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAACAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAQACAQAAAAAAAAAQAAACAAABAQACASAEAAQAAAISAAACQAgBAQECISAEAASAFAISAgBCQEgBCQEiICAEAISAlBISAgBCREgJCQEqISAEBISAlBISAlBCREhJCQEoISAEpISAlJKSAlBCQEhJCQEpISAkpISIlJKSAlJCSElJCQEpISQkpISIlpKSAlJCSElJCREpISQEpISUlpKSIlJSTElJCTEpISQEpISUlpKSYlJCSElJCTEpISTEpKSclpKSYlJCSElJSSEpISTkpKSUlpKSYlJSSUlJSXkpISTkpKS2lpKSwlJSW8lJSWlpIS3EpKS2lpaW8lJaW8lJSXlpLS3EpLS3tpaW8tJaW8lJaXlpLS3FpLS3lpaW0tJaW8tJaXtpLy3lpLS3npbW8tJaW0tJaWtpLS3lpLS/lpbW0tJeW0vJaWtpLS2lpLS/vpaX0vJeW8vJaXt7La/l5LS/t5aW8vJeX8vJaXt7LS3l5Py/l56W8vJeX8vJaXt7LS3l5Pz/t5+W8vJ+X8vN6ftrPS/l5PT/n5+X8vJ+f8/N6ft7Pz/l5Pz/v5/X8vJ+f9/N6ft7Pz+t5PT/v5/f9vJ6f1/N6fl7Pz/t5PT+v5/X9/J6f9/P6fn7P7/v5Pb/v5/f9/J7f9/f7ft7P7/v7Pb+v7/f9vJ7f9/f/fl7P7+t5PT+/7/f9vJ6f1/d6fv7f7/l5PT/v7/X8/J7f8/d6ft7f6/l7PT/v7/X8vJ/f9/P6ft7P6/t5f7/v5//9vJ/f9/P+ft/f//t5f7/v7/39vr//9/f+ft/f//t/f//v///9v7//9////t////9///////3////3////////////////////////////////";
+var SITES=[
+ {ll:[38.92111,45.64922],img:'slipchem-wide.webp',name:t2('کارخانه جلفا','Jolfa plant'),pl:t2('منطقه آزاد ارس · از ۱۳۹۴','Aras Free Zone · since 2015'),d:t2('همه گریدها همین‌جا، کنار مرز، ساخته و بسته‌بندی می‌شوند.','Every grade is made and packed here, right by the border.'),stat:['12',t2('گرید که همین‌جا ساخته می‌شود','grades made here')],a:{h:'https://www.google.com/maps?q=38.92111,45.64922',t:t2('مسیر روی نقشه','Directions'),x:1}},
+ {ll:[35.7600,51.4370],name:t2('دفتر فروش تهران','Tehran sales office'),pl:t2('خیابان شریعتی، تهران','Shariati St, Tehran'),d:t2('تیم فروش اینجاست؛ برای انتخاب گرید، قیمت و هماهنگی ارسال.','Our sales team: grade advice, quotes and delivery.'),a:{h:'#contact',t:t2('با فروش صحبت کنید','Talk to sales')}},
+ {ll:[38.0962,46.2738],img:'n-tabriz-plast.webp',name:t2('تبریز پلاست','Tabriz Plast'),pl:t2('تبریز · آذر ۱۴۰۴','Tabriz · Dec 2025'),d:t2('غرفه ما در بیست‌ودومین نمایشگاه تبریز پلاست.','Our booth at the 22nd Tabriz Plast exhibition.'),a:{h:'#news',t:t2('خبرش را بخوانید','Read the story')}},
+ {ll:[41.0082,28.9784],img:'n-eurasia.webp',name:t2('Plast Eurasia','Plast Eurasia'),pl:t2('استانبول · آذر ۱۴۰۴','Istanbul · Dec 2025'),d:t2('گریدهای‌مان را در نمایشگاه Plast Eurasia ۲۰۲۵ معرفی کردیم.','We presented our grades at Plast Eurasia 2025.'),a:{h:'#news',t:t2('خبرش را بخوانید','Read the story')}},
+ {ll:[33.3152,44.3661],name:t2('صادرات به عراق','Export: Iraq'),pl:t2('مسیر صادرات','Export route'),kmL:t2('تا بغداد، خط مستقیم','to Baghdad, straight line'),d:t2('جلفا سر راه صادرات به عراق است. برای سفارش صادراتی با ما تماس بگیرید.','Jolfa sits on the export routes to Iraq. Ask us about export orders.'),a:{h:'#contact',t:t2('سفارش صادراتی','Export enquiry')}},
+ {ll:[40.1872,44.5152],name:t2('صادرات به قفقاز','Export: Caucasus'),pl:t2('مسیر صادرات','Export route'),kmL:t2('تا ایروان، خط مستقیم','to Yerevan, straight line'),d:t2('قفقاز درست آن طرف مرز است. برای سفارش صادراتی با ما تماس بگیرید.','The Caucasus is just across the border. Ask us about export orders.'),a:{h:'#contact',t:t2('سفارش صادراتی','Export enquiry')}}
+];
+var reach=window.pcReach=(function(){
+ var wrap=$('#globeWrap'),cv=$('#globe'),list=$('#sites'),card=$('#gcard'),labs=$('#gLabs');
+ if(!wrap||!cv||!cv.getContext)return null;
+ var g=cv.getContext('2d'),DEG=Math.PI/180,KM=t2('کیلومتر','km');
+ var N=120000,bin=atob(LAND),cnt=0,i,j;
+ for(i=0;i<bin.length;i++){var c=bin.charCodeAt(i);while(c){cnt+=c&1;c>>=1}}
+ var LX=new Float32Array(cnt),LY=new Float32Array(cnt),LZ=new Float32Array(cnt),GA=Math.PI*(3-Math.sqrt(5));
+ for(i=0,j=0;i<N;i++){if((bin.charCodeAt(i>>3)>>(i&7))&1){var y=1-(i+.5)*2/N,r=Math.sqrt(1-y*y),th=i*GA;LX[j]=Math.cos(th)*r;LY[j]=y;LZ[j]=Math.sin(th)*r;j++}}
+ var dotC=null,dotG,dotI,dotP;
+ function vec(ll){var a=ll[0]*DEG,o=ll[1]*DEG;return [Math.cos(a)*Math.sin(o),Math.sin(a),Math.cos(a)*Math.cos(o)]}
+ function toLL(v){var l=Math.sqrt(v[0]*v[0]+v[1]*v[1]+v[2]*v[2]);return [Math.asin(v[1]/l)/DEG,Math.atan2(v[0],v[2])/DEG]}
+ var HV=vec(SITES[0].ll);
+ SITES.forEach(function(st){st.v=vec(st.ll);var d=HV[0]*st.v[0]+HV[1]*st.v[1]+HV[2]*st.v[2];st.ang=Math.acos(Math.max(-1,Math.min(1,d)));st.km=Math.round(st.ang*6371)});
+ var W=1,Hh=1,dpr=1,R0=1,sel=0,cam={lat:28,lon:45,R:1},tgt={lat:28,lon:45,R:1},drag={lat:0,lon:0},dragging=false,px=0,py=0,lastDrag=0;
+ var idleSkip=false,uz=1,ZMIN=.7,ZMAX=3.6,pts2={},pinch0=0,uz0=1,zin=$('.g-zoom [data-z="1"]',wrap),zout=$('.g-zoom [data-z="-1"]',wrap);
+ function zR(){return Math.max(R0*ZMIN,Math.min(R0*ZMAX,tgt.R*uz))}
+ function setZoom(z){uz=Math.max(R0*ZMIN/tgt.R,Math.min(R0*ZMAX/tgt.R,z));if(zin){zin.disabled=tgt.R*uz>=R0*ZMAX-.5;zout.disabled=tgt.R*uz<=R0*ZMIN+.5}if(RM)cam.R=zR();kick()}
+ var arcP=1,arcS=0,inView=false,raf=0,last=0,t0=performance.now(),auto=null,touched=false,cardSel=-1,cardT;
+ function fmtKm(n){return Math.round(n).toLocaleString('en-US')}
+ function render(){
+  list.innerHTML=SITES.map(function(st,k){
+   var right=k===0?'<span class="site-km">'+tx(t2('خانه','Home'))+'</span>':'<span class="site-km num">'+fmtKm(st.km)+'<small>'+tx(KM)+'</small></span>';
+   var ext=st.a.x?' target="_blank" rel="noopener"':'';
+   return '<div class="site'+(k===sel?' on':'')+'" role="listitem" data-k="'+k+'"><button type="button" class="site-h" aria-expanded="'+(k===sel)+'"><i class="site-dot"></i><span class="site-n">'+esc(tx(st.name))+'</span>'+right+'</button>'+
+    '<div class="site-b"><div><div class="site-c"><p class="site-pl">'+esc(tx(st.pl))+'</p><p class="site-d">'+esc(tx(st.d))+'</p><a class="site-a" href="'+st.a.h+'"'+ext+'>'+esc(tx(st.a.t))+ARR+'</a></div></div></div></div>';
+  }).join('');
+  labs.innerHTML=SITES.map(function(st,k){return '<span class="g-lab" data-k="'+k+'"><span>'+esc(tx(st.name))+'</span></span>'}).join('');
+  cardSel=-1;fillCard();
+ }
+ function fillCard(){
+  var st=SITES[sel];
+  var stat=st.stat?'<b class="num">'+st.stat[0]+'</b><span>'+esc(tx(st.stat[1]))+'</span>':'<b class="num">'+fmtKm(st.km)+'<small>'+tx(KM)+'</small></b><span>'+esc(tx(st.kmL||t2('از کارخانه، خط مستقیم','from the plant, straight line')))+'</span>';
+  var ext=st.a.x?' target="_blank" rel="noopener"':'';
+  card.innerHTML=(st.img?'<img src="assets/img/'+st.img+'" alt="" loading="lazy">':'')+'<div class="gc-b"><h3>'+esc(tx(st.name))+'</h3><p class="gc-pl">'+esc(tx(st.pl))+'</p><div class="gc-stat">'+stat+'</div><a class="gc-a" href="'+st.a.h+'"'+ext+'><span>'+esc(tx(st.a.t))+'</span>'+ARR+'</a></div>';
+  cardSel=sel;
+ }
+ function aim(instant){
+  var st=SITES[sel],m;
+  if(sel===0){m=[st.ll[0]-12,st.ll[1]-6];tgt.R=R0}
+  else{m=toLL([HV[0]+st.v[0],HV[1]+st.v[1],HV[2]+st.v[2]]);tgt.R=Math.max(R0*1.15,Math.min(R0*2.2,W*.28/Math.max(st.ang,.012)))*1.35}
+  tgt.lat=m[0];tgt.lon=m[1];
+  setZoom(1);if(instant||RM){cam.lat=tgt.lat;cam.lon=tgt.lon;cam.R=zR()}
+ }
+ function select(k,fromUser){
+  if(fromUser){touched=true;stopAuto()}
+  if(k===sel)return;sel=k;
+  $$('.site',list).forEach(function(el){var on=+el.dataset.k===k;el.classList.toggle('on',on);$('.site-h',el).setAttribute('aria-expanded',on)});
+  aim(false);arcP=RM?1:0;arcS=performance.now();
+  card.classList.remove('on');clearTimeout(cardT);cardT=setTimeout(function(){fillCard();card.classList.add('on')},RM?0:650);
+  kick();
+ }
+ list.addEventListener('click',function(e){var h=e.target.closest('.site-h');if(h)select(+h.parentNode.dataset.k,true)});
+ function size(){
+  var b=wrap.getBoundingClientRect();W=Math.max(1,b.width);Hh=Math.max(1,b.height);dpr=Math.min(2,window.devicePixelRatio||1);
+  cv.width=Math.round(W*dpr);cv.height=Math.round(Hh*dpr);R0=Math.min(W,Hh)*.43;aim(true);kick();
+ }
+ wrap.addEventListener('pointerdown',function(e){if(e.target.closest('.gcard,.g-zoom'))return;pts2[e.pointerId]=[e.clientX,e.clientY];var ks=Object.keys(pts2);if(ks.length===2){var a2=pts2[ks[0]],b2=pts2[ks[1]];pinch0=Math.hypot(a2[0]-b2[0],a2[1]-b2[1])||1;uz0=uz}dragging=true;px=e.clientX;py=e.clientY;wrap.classList.add('drag');touched=true;stopAuto();try{wrap.setPointerCapture(e.pointerId)}catch(x){}});
+ wrap.addEventListener('pointermove',function(e){if(!dragging)return;if(pts2[e.pointerId])pts2[e.pointerId]=[e.clientX,e.clientY];var ks=Object.keys(pts2);if(ks.length>=2){var a2=pts2[ks[0]],b2=pts2[ks[1]];if(pinch0)setZoom(uz0*Math.hypot(a2[0]-b2[0],a2[1]-b2[1])/pinch0);px=e.clientX;py=e.clientY;lastDrag=performance.now();return}var dx=e.clientX-px,dy=e.clientY-py;px=e.clientX;py=e.clientY;drag.lon-=dx/cam.R/DEG;drag.lat=Math.max(-45,Math.min(45,drag.lat+dy/cam.R/DEG));lastDrag=performance.now();kick()});
+ function endDrag(e){if(e)delete pts2[e.pointerId];var ks=Object.keys(pts2);if(ks.length){pinch0=0;var q2=pts2[ks[0]];px=q2[0];py=q2[1];return}dragging=false;wrap.classList.remove('drag')}
+ wrap.addEventListener('pointerup',endDrag);wrap.addEventListener('pointercancel',endDrag);
+ wrap.addEventListener('click',function(e){var b=e.target.closest('.g-zoom button');if(!b)return;touched=true;stopAuto();setZoom(uz*(b.dataset.z>0?1.3:1/1.3))});
+ wrap.addEventListener('wheel',function(e){if(!e.ctrlKey)return;e.preventDefault();touched=true;stopAuto();setZoom(uz*Math.exp(-e.deltaY*.01))},{passive:false});
+ function startAuto(){if(auto||touched||RM)return;auto=setInterval(function(){if(inView&&!D.hidden)select((sel+1)%SITES.length)},6500)}
+ function stopAuto(){clearInterval(auto);auto=null}
+ function kick(){if(!raf&&inView)raf=requestAnimationFrame(frame)}
+ function proj(v,c){var x=v[0],y=v[1],z=v[2],x1=x*c.cL-z*c.sL,z1=z*c.cL+x*c.sL;return [x1,y*c.cT-z1*c.sT,y*c.sT+z1*c.cT]}
+ function frame(now){
+  raf=0;if(idleSkip&&now-last<60){raf=requestAnimationFrame(frame);return}
+  var dt=Math.min(64,now-(last||now-16));last=now;
+  var e=RM?1:1-Math.exp(-dt/420);
+  var dl=((tgt.lon-cam.lon)%360+540)%360-180;cam.lon+=dl*e;cam.lat+=(tgt.lat-cam.lat)*e;var TR=zR();cam.R+=(TR-cam.R)*e;
+  if(!dragging&&now-lastDrag>2200){var k2=1-Math.exp(-dt/700);drag.lon-=drag.lon*k2;drag.lat-=drag.lat*k2}
+  var drift=RM?0:Math.sin((now-t0)/5200)*2;
+  var lon0=(cam.lon+drag.lon+drift)*DEG,lat0=Math.max(-75,Math.min(75,cam.lat+drag.lat))*DEG;
+  var C={cL:Math.cos(lon0),sL:Math.sin(lon0),cT:Math.cos(lat0),sT:Math.sin(lat0)};
+  var R=cam.R,cx=W/2,cy=Hh/2;
+  g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,W,Hh);
+  var hal=g.createRadialGradient(cx,cy,R*.9,cx,cy,R*1.18);hal.addColorStop(0,'rgba(255,205,5,.07)');hal.addColorStop(1,'rgba(255,205,5,0)');
+  g.fillStyle=hal;g.beginPath();g.arc(cx,cy,R*1.18,0,6.2832);g.fill();
+  var sph=g.createRadialGradient(cx-R*.35,cy-R*.4,R*.05,cx,cy,R);sph.addColorStop(0,'#2B2F35');sph.addColorStop(1,'#17191C');
+  g.fillStyle=sph;g.beginPath();g.arc(cx,cy,R,0,6.2832);g.fill();
+  g.strokeStyle='rgba(255,255,255,.1)';g.lineWidth=1;g.stroke();
+  var ds=Math.max(1.2,Math.min(2.6,R/230)),hd=ds/2,cL=C.cL,sL=C.sL,cT=C.cT,sT=C.sT;
+  var pw=cv.width,ph=cv.height;
+  if(!dotC||dotC.width!==pw||dotC.height!==ph){dotC=D.createElement('canvas');dotC.width=pw;dotC.height=ph;dotG=dotC.getContext('2d');dotI=dotG.createImageData(pw,ph);dotP=new Uint32Array(dotI.data.buffer)}
+  var P32=dotP,dz=Math.max(1,Math.round(ds*dpr)),RD=R*dpr,cxd=cx*dpr,cyd=cy*dpr,hdd=dz/2,KC=Math.min(2.2,Math.pow(ds*dpr/dz,2)),mx=pw-dz,my=ph-dz;P32.fill(0);
+  for(var q=0;q<cnt;q++){
+   var X=LX[q],Y=LY[q],Z=LZ[q],z1=Z*cL+X*sL,z2=Y*sT+z1*cT;if(z2<=0)continue;
+   var px0=(cxd+(X*cL-Z*sL)*RD-hdd+.5)|0,py0=(cyd-(Y*cT-z1*sT)*RD-hdd+.5)|0;if(px0<0||py0<0||px0>mx||py0>my)continue;
+   var A=Math.min(255,((.09+.57*z2)*255*KC)|0),col=(A<<24|0xD3CDC9)>>>0;
+   for(var yy=0;yy<dz;yy++){var row=(py0+yy)*pw+px0;for(var xx=0;xx<dz;xx++){var o=row+xx;if((P32[o]>>>24)<A)P32[o]=col}}
+  }
+  dotG.putImageData(dotI,0,0);g.drawImage(dotC,0,0,W,Hh);
+  var st=SITES[sel],busy=Math.abs(dl)>.02||Math.abs(TR-cam.R)>.5||dragging||now-lastDrag<4000;
+  if(sel>0){
+   if(arcP<1){var u=Math.min(1,(now-arcS-450)/1100);arcP=u<0?0:(u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2);busy=true}
+   var w=st.ang,sw=Math.sin(w)||1e-6,steps=56,lift=Math.min(.22,w*.9),n=Math.max(1,Math.round(steps*arcP)),pts=[];
+   for(var a=0;a<=n;a++){var t=a/steps,f1=Math.sin((1-t)*w)/sw,f2=Math.sin(t*w)/sw,v=[HV[0]*f1+st.v[0]*f2,HV[1]*f1+st.v[1]*f2,HV[2]*f1+st.v[2]*f2],p=proj(v,C),h=1+lift*Math.sin(Math.PI*t);pts.push([cx+p[0]*R*h,cy-p[1]*R*h,p[2]])}
+   g.lineWidth=2;g.lineCap='round';g.strokeStyle='rgba(255,205,5,.9)';g.beginPath();
+   pts.forEach(function(p,k){if(p[2]<-.05)return;k?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1])});g.stroke();
+   var hp=pts[pts.length-1];if(arcP<1&&hp[2]>0){g.fillStyle='#FFE680';g.beginPath();g.arc(hp[0],hp[1],3,0,6.2832);g.fill()}
+  }
+  var labEls=labs.children,pos=SITES.map(function(s2){var p=proj(s2.v,C);return [cx+p[0]*R,cy-p[1]*R,p[2]]}),hp0=pos[0],sp=pos[sel],rtl=H.dir==='rtl';
+  var side=sel===0?(rtl?-1:1):(sp[0]>=hp0[0]?1:-1);
+  SITES.forEach(function(s2,k){
+   var sx=pos[k][0],sy=pos[k][1],vis=pos[k][2]>.04,key=k===0||k===sel;
+   if(vis){
+    if(key&&!RM){var ph=((now-t0)/1900+k*.37)%1;g.strokeStyle='rgba(255,205,5,'+(.55*(1-ph)).toFixed(3)+')';g.lineWidth=1.5;g.beginPath();g.arc(sx,sy,5+ph*18,0,6.2832);g.stroke()}
+    if(k===sel){var gl=g.createRadialGradient(sx,sy,0,sx,sy,26);gl.addColorStop(0,'rgba(255,205,5,.35)');gl.addColorStop(1,'rgba(255,205,5,0)');g.fillStyle=gl;g.beginPath();g.arc(sx,sy,26,0,6.2832);g.fill()}
+    g.fillStyle=key?'#FFCD05':'rgba(255,255,255,.8)';g.beginPath();g.arc(sx,sy,k===0?5:3.6,0,6.2832);g.fill();
+    if(key){g.strokeStyle='#16181B';g.lineWidth=1.5;g.stroke()}
+   }
+   var le=labEls[k];
+   if(le){
+    var lside=k===sel?side:-side,near=k===0&&sel>0&&Math.hypot(sx-sp[0],sy-sp[1])<40,cardUp=k===sel&&card.offsetParent&&card.classList.contains('on');
+    le.classList.toggle('on',vis&&key&&!near&&!cardUp);le.classList.toggle('l',lside<0);
+    le.style.transform='translate('+sx.toFixed(1)+'px,'+sy.toFixed(1)+'px)';
+   }
+   if(k===sel&&card.offsetParent){
+    var cw=card.offsetWidth,ch=card.offsetHeight,gap=34,x=side>0?sx+gap:sx-gap-cw;
+    if(x+cw>W-6)x=sx-gap-cw;if(x<6)x=Math.min(W-cw-6,sx+gap);
+    var yy=Math.max(6,Math.min(Hh-ch-6,sy-ch*.5));card.style.transform='translate('+x.toFixed(1)+'px,'+yy.toFixed(1)+'px)';
+    if(!vis)card.classList.remove('on');else if(cardSel===sel&&!card.classList.contains('on')&&!busy)card.classList.add('on');
+   }
+  });
+  idleSkip=!busy&&arcP>=1;
+  if(inView&&!D.hidden&&(!RM||busy))raf=requestAnimationFrame(frame);
+ }
+ if('IntersectionObserver' in window)new IntersectionObserver(function(es){inView=es[0].isIntersecting;if(inView){kick();startAuto()}else stopAuto()},{rootMargin:'100px 0px'}).observe(wrap);
+ else inView=true;
+ D.addEventListener('visibilitychange',kick);
+ addEventListener('resize',function(){clearTimeout(wrap._r);wrap._r=setTimeout(size,120)});
+ render();size();setTimeout(function(){card.classList.add('on')},300);
+ return {render:function(){render();kick()},select:select,state:function(){return {sel:sel,cam:cam,tgt:tgt,cnt:cnt,inView:inView}}};
+})();
+(function(){var c=$('#wcard');if(!c||!matchMedia('(hover:hover)').matches)return;var q=0,ex=0,ey=0;
+ c.addEventListener('pointermove',function(e){ex=e.clientX;ey=e.clientY;if(q)return;q=requestAnimationFrame(function(){q=0;var r=c.getBoundingClientRect();c.style.setProperty('--mx',(ex-r.left).toFixed(0)+'px');c.style.setProperty('--my',(ey-r.top).toFixed(0)+'px')})});
+})();
+D.title=tx(UI.title);setAttrs();renderChips();renderProducts();renderNews();renderSelect();setIntent('sample');calc(true);onScroll();
+})();
+</script>
+<script src="assets/login-chooser.js" defer></script>
+</body></html>

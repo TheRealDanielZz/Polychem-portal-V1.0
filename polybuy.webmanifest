@@ -1,0 +1,17 @@
+{
+  "name": "PolyBuy · Polychem",
+  "short_name": "PolyBuy",
+  "description": "Order Polychem grades by the ton, track deliveries and earn Club rewards.",
+  "start_url": "polybuy.html#/home",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#16181B",
+  "theme_color": "#16181B",
+  "lang": "fa",
+  "dir": "auto",
+  "icons": [
+    {"src": "assets/img/polybuy-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "assets/img/polybuy-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
